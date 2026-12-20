@@ -31,6 +31,7 @@ export function filtrar(libros, consulta, ctx = {}) {
   const offersFor = ctx.offersFor || (() => []);
   const ratingFor = ctx.ratingFor || (() => null);
   const rankFor = ctx.rankFor || (() => null);
+  const apart = new Set(ctx.apart || []);
   const ageDays = s => isDay(s) ? (Date.parse(today + 'T00:00:00Z') - Date.parse(s + 'T00:00:00Z')) / 86400000 : NaN;
   // «Novedades · 7 días»: fecha exacta entre hoy-6 y hoy (Madrid); mes o año sueltos no cuentan.
   const inWeek = s => { const days = ageDays(s); return days >= 0 && days < 7; };
@@ -103,11 +104,14 @@ export function filtrar(libros, consulta, ctx = {}) {
   const termOk = (b, term) => (fuzzy ? fuzzyTerm(b, term) : searchOf(b).includes(term)) || (compact(term) && compact(searchOf(b)).includes(compact(term)));
   const baseMatch = b => {
     const {lower, upper} = bounds(b);
-    return terms.every(term => termOk(b, term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'novedades' ? inWeek(b.published) : v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
+    // Portada provisional (data-no-cover): fuera del listado salvo al buscar por texto (#2582, David 20/12).
+    return (b.noCover === undefined || Boolean(v.q)) && terms.every(term => termOk(b, term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'novedades' ? inWeek(b.published) : v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
   };
   const facetValues = (b, k) => k === 'formato' ? formatsOf(b) : new Set(k === 'grupo' ? [b.group] : cats(b));
   const facetMatch = (b, k) => {
     const chosen = pick(v[k]);
+    // Grupos aparte (ctx.apart, data-catalogue-apart): sin tipo elegido no salen, salvo al buscar por texto (#2582).
+    if (k === 'grupo' && !chosen.length && apart.size) return Boolean(v.q) || !apart.has(b.group);
     if (!chosen.length) return true;
     if (k === 'grupo') return chosen.includes(b.group);
     if (k === 'formato') { const formats = formatsOf(b); return chosen.some(x => formats.has(x)); }

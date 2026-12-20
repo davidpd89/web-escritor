@@ -74,7 +74,8 @@ try {
   }));
   // La fecha del último barrido de ofertas vive en ofertas-estado.json, no en cada ficha (#1873).
   const estado = JSON.parse(await get('/recomendaciones/ofertas-estado.json'));
-  const ctx = { today, offersChecked: estado.comprobado };
+  const apart = await page.evaluate(() => (document.querySelector('[data-reading-catalogue]').dataset.catalogueApart || '').split(' ').filter(Boolean));
+  const ctx = { today, offersChecked: estado.comprobado, apart };
 
   // Carrera del 07/12: un refresh (pageshow o el intervalo de 60 s) entre `location.hash = X` y su hashchange
   // reescribía el #pagina del hash nuevo con la página vieja. Se fuerza el refresh en ese hueco y la página pedida
