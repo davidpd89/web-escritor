@@ -669,3 +669,5 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-f
 .catalogue-is-loading [data-catalogue-count]::after { content: ""; display: inline-block; width: .8em; height: .8em; margin-inline-start: .4em; vertical-align: -.1em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: catalogue-spin .8s linear infinite; }
 @keyframes catalogue-spin { to { transform: rotate(1turn); } }
 @media (prefers-reduced-motion: reduce) { .catalogue-is-loading [data-catalogue-count]::after { animation: none; } }
+/* Móvil: el selector de orden a 16 px como el resto de campos (sin zoom de iOS al tocarlo). */
+@media(max-width:900px){html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{font-size:var(--input-font-size,max(16px,1rem));}}

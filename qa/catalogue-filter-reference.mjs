@@ -63,10 +63,44 @@ export function filtrar(libros, consulta, ctx = {}) {
   const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
   // Cada palabra por separado: «allende isabel» encuentra a Isabel Allende.
   const terms = searchQuery(v.q || '').split(' ');
-  const searchOf = b => normalize(b.search || `${b.title} ${b.author} ${b.isbn || ''}`);
+  const searchOf = b => normalize(b.search || `${b.title} ${b.author} ${b.publisher || ''} ${b.isbn || ''}`);
+  // Relevancia y erratas, igual que el motor (#2556): palabra exacta > inicio de palabra; autor 3, título 2, editorial 1.
+  const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const fieldWords = b => [wordsOf(b.author), wordsOf(b.title), wordsOf(b.publisher)];
+  const FIELD_WEIGHT = [3, 2, 1];
+  const rawWords = (v.q || '').toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const relevance = b => {
+    let score = 0;
+    const fields = fieldWords(b);
+    for (const term of terms) {
+      const flat = compact(term);
+      let best = 0;
+      fields.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
+      score += best;
+    }
+    if (`${b.author || ''} ${b.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => rawWords.includes(w) && w.length >= 3)) score += 1;
+    return score;
+  };
+  const nearWord = (a, w, max) => {
+    if (Math.abs(a.length - w.length) > max) return false;
+    let prev = Array.from({length: w.length + 1}, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i];
+      for (let j = 1; j <= w.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === w[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[w.length] <= max;
+  };
+  const fuzzyTerm = (b, term) => {
+    const max = term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
+    if (searchOf(b).includes(term)) return true;
+    return Boolean(max) && fieldWords(b).some(words => words.some(w => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max))));
+  };
+  let fuzzy = false;
+  const termOk = (b, term) => (fuzzy ? fuzzyTerm(b, term) : searchOf(b).includes(term)) || (compact(term) && compact(searchOf(b)).includes(compact(term)));
   const baseMatch = b => {
     const {lower, upper} = bounds(b);
-    return terms.every(term => searchOf(b).includes(term) || (compact(term) && compact(searchOf(b)).includes(compact(term)))) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'novedades' ? inWeek(b.published) : v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
+    return terms.every(term => termOk(b, term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'novedades' ? inWeek(b.published) : v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
   };
   const facetValues = (b, k) => k === 'formato' ? formatsOf(b) : new Set(k === 'grupo' ? [b.group] : cats(b));
   const facetMatch = (b, k) => {
@@ -95,9 +129,11 @@ export function filtrar(libros, consulta, ctx = {}) {
   };
 
   const original = new Map(libros.map((b, i) => [b, i]));
-  const found = [];
   const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max);
-  const counts = new Map(FACETS.map(k => [k, new Map()]));
+  let found, counts;
+  const run = () => {
+  found = [];
+  counts = new Map(FACETS.map(k => [k, new Map()]));
   for (const b of libros) {
     const failing = FACETS.filter(k => !facetMatch(b, k));
     // Formato: con ofertas/precio sin formato fijado, cada formato se cuenta con SU oferta/precio (por edición).
@@ -112,10 +148,16 @@ export function filtrar(libros, consulta, ctx = {}) {
     if (failing.length > 1 || !facetMatch(b, 'formato')) continue;
     for (const k of failing.length ? failing : FACETS.filter(f => f !== 'formato')) { const c = counts.get(k); for (const x of facetValues(b, k)) c.set(x, (c.get(x) || 0) + 1); }
   }
+  };
+  run();
+  // Erratas: solo si lo exacto no encuentra nada y alguna palabra tiene 4 letras o más; si tampoco hay parecidos, se queda lo exacto.
+  if (!found.length && v.q && terms.some(term => term.length >= 4)) { fuzzy = true; run(); if (!found.length) { fuzzy = false; run(); } }
+  const byRelevance = Boolean(v.q) && orden === 'editorial';
+  const score = byRelevance ? new Map(found.map(b => [b, relevance(b)])) : null;
   // Mismo desempate que el motor (assets/reading-catalogue.js, #2238): ante un empate, los libros con portada real antes que los de
   // portada provisional (data-no-cover), y después el orden de hidratación. tests/test_catalogue_oracle_desempate.py lo vigila.
   const sinPortada = b => ('noCover' in b ? 1 : 0);
-  found.sort((a, b) => compare(a, b) || (sinPortada(a) - sinPortada(b)) || original.get(a) - original.get(b));
+  found.sort((a, b) => (score ? score.get(b) - score.get(a) : 0) || compare(a, b) || (sinPortada(a) - sinPortada(b)) || original.get(a) - original.get(b));
   return {
     ids: found.map(b => b.bookId),
     total: found.length,

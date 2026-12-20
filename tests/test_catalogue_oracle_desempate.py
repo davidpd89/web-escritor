@@ -14,6 +14,12 @@ MOTOR = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
 ORACULO = (ROOT / 'qa/catalogue-filter-reference.mjs').read_text(encoding='utf-8')
 
 
+# Con texto buscado y orden por defecto, ambos ordenan antes por relevancia (#2556); el resto del desempate se compara igual.
+RELEVANCIA = r'\(score \? score\.get\(b\) - score\.get\(a\) : 0\) \|\| '
+MOTOR_RE = r'\.sort\(\(a, b\) => (?:' + RELEVANCIA + r')?compare\(a, b\)(.*?)\), visible'
+ORACULO_RE = r'found\.sort\(\(a, b\) => (?:' + RELEVANCIA + r')?compare\(a, b\)(.*?)\);'
+
+
 def desempates(fuente, patron):
     m = re.search(patron, fuente)
     assert m, 'no se encontró la ordenación final'
@@ -21,9 +27,13 @@ def desempates(fuente, patron):
 
 
 class DesempateIgual(unittest.TestCase):
+    def test_ambos_ordenan_por_relevancia_o_ninguno(self):
+        con_relevancia = [bool(re.search(r'sort\(\(a, b\) => ' + RELEVANCIA, fuente)) for fuente in (MOTOR, ORACULO)]
+        self.assertEqual(con_relevancia[0], con_relevancia[1], 'solo uno de los dos ordena por relevancia')
+
     def test_ambos_ordenan_por_empate_con_portada_y_despues_orden_original(self):
-        motor = desempates(MOTOR, r'\.sort\(\(a, b\) => compare\(a, b\)(.*?)\), visible')
-        oraculo = desempates(ORACULO, r'found\.sort\(\(a, b\) => compare\(a, b\)(.*?)\);')
+        motor = desempates(MOTOR, MOTOR_RE)
+        oraculo = desempates(ORACULO, ORACULO_RE)
         self.assertIn("noCover", motor)
         self.assertIn('sinPortada', oraculo)
         self.assertIn("'noCover' in", ORACULO)
@@ -32,8 +42,8 @@ class DesempateIgual(unittest.TestCase):
         self.assertLess(oraculo.index('sinPortada'), oraculo.index('original.get'))
 
     def test_el_oraculo_no_ignora_ningun_criterio_nuevo_del_motor(self):
-        criterios_motor = len(re.findall(r'\|\|', desempates(MOTOR, r'\.sort\(\(a, b\) => compare\(a, b\)(.*?)\), visible')))
-        criterios_oraculo = len(re.findall(r'\|\|', desempates(ORACULO, r'found\.sort\(\(a, b\) => compare\(a, b\)(.*?)\);')))
+        criterios_motor = len(re.findall(r'\|\|', desempates(MOTOR, MOTOR_RE)))
+        criterios_oraculo = len(re.findall(r'\|\|', desempates(ORACULO, ORACULO_RE)))
         self.assertEqual(criterios_motor, criterios_oraculo, 'el motor y el oráculo desempatan con distinto número de criterios')
 
 

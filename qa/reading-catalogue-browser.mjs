@@ -382,6 +382,8 @@ try {
   await page.getByRole('button', { name: 'Restablecer' }).click();
   await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('zzzz');
+  // Escritura seguida (<180 ms) se aplaza un instante para no repintar a cada tecla: esperar al resultado.
+  await page.locator('[data-catalogue-empty]').waitFor({ state: 'visible' });
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 0);
   assert(await page.locator('[data-catalogue-empty]').isVisible());
   await page.goto(`${BASE}${href}`);
