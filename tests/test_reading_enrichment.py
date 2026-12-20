@@ -24,7 +24,7 @@ class EnrichmentTests(unittest.TestCase):
             for name in ('reading-authors.json','editoriales.json'):
                 (root/'data'/name).write_bytes((ROOT/'data'/name).read_bytes())
             data=catalogue_store.load(ROOT/'data/reading-catalogue.json')
-            data['libros']=[book for book in data['libros'] if book['id']=='lib-0001']
+            data['libros']=[book for book in data['libros'] if book['estado']=='publicado'][:1]
             path=root/'data/reading-catalogue.json'
             path.write_text(json.dumps(data),encoding='utf-8'); before=path.read_bytes()
             config=json.loads((ROOT/'data/reading-intake-config.json').read_text(encoding='utf-8'))

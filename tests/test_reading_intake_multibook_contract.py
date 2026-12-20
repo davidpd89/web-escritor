@@ -30,12 +30,14 @@ class MultiBookContractTests(unittest.TestCase):
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
         (self.root / "assets/reading-covers").mkdir(parents=True, exist_ok=True)
-        (self.root / "editoriales/salamandra").mkdir(parents=True, exist_ok=True)
-        (self.root / "editoriales/salamandra/index.html").write_text("<!doctype html>", encoding="utf-8")
         original = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         self.data = {"schema_version": 1, "categorias": original["categorias"],
                      "libros": [], "libro_categorias": []}
         source = original["libros"][0]
+        # La ficha de su editorial debe existir: se crea la del libro real que sirve de molde.
+        for slug in {"salamandra", source.get("editorial_slug") or "salamandra"}:
+            (self.root / "editoriales" / slug).mkdir(parents=True, exist_ok=True)
+            (self.root / "editoriales" / slug / "index.html").write_text("<!doctype html>", encoding="utf-8")
         for i in range(3):
             b = copy.deepcopy(source)
             b.pop("amazon_busqueda_isbn", None)  # el contrato exige que coincida con el ISBN de cada ficha

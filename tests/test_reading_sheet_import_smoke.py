@@ -48,25 +48,37 @@ class SheetImportReproducesCatalogue(unittest.TestCase):
             self.fail('Importación desactualizada: ' + (' '.join(differ[:50]) or 'cambian tablas fuera de libros'))
 
 
+def sheet_book():
+    """Catálogo real + un libro sintético de la hoja (la hoja real ya no tiene libros: se borró el piloto manual)."""
+    catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+    real = next(b for b in catalogue['libros'] if b['estado'] == 'publicado' and b.get('portada_local'))
+    book = dict(json.loads(json.dumps(real)), id='lib-9999', slug='libro-de-la-hoja-de-prueba', estado='borrador')
+    # Identidad propia (ISBN ficticio válido) para no chocar con el libro del que se copia.
+    book.update(isbn13='9780000000002', amazon_busqueda_isbn='https://www.amazon.es/s?k=9780000000002&tag=davidporto-21')
+    catalogue['libros'].insert(0, book)  # la importación pone primero los libros de la hoja
+    snapshot = read('data/reading-sheet-snapshot.json')
+    headers = snapshot['sheets']['01_LIBROS'][0]
+    fields = {'id': 'LIB-9999', 'slug': book['slug'], 'titulo': book['titulo'], 'autor': ' | '.join(book['autores'])}
+    snapshot['sheets']['01_LIBROS'] = [headers, [fields.get(h, '') for h in headers]]
+    review = dict(read('data/reading-import-review.json'), reviews={})
+    return catalogue, book, snapshot, review
+
+
 class MarketFieldsSurviveTheSheet(unittest.TestCase):
-    """26/11: el mercado marcó lib-0001 como `publico_amazon` infantil y la hoja lo borraba: contrato roto y cuarentena."""
+    """26/11: el mercado marcó un libro de la hoja como `publico_amazon` infantil y la hoja lo borraba: contrato roto y cuarentena."""
 
     def test_market_annotation_on_a_sheet_book_is_reproduced(self):
-        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        book = next(b for b in catalogue['libros'] if b['id'].startswith('lib-'))
+        catalogue, book, snapshot, review = sheet_book()
         book['publico_amazon'] = 'infantil'
-        data, _ = sheet.convert(read('data/reading-sheet-snapshot.json'), read('data/reading-import-review.json'),
-                                json.loads(json.dumps(catalogue)), ROOT)
+        data, _ = sheet.convert(snapshot, review, json.loads(json.dumps(catalogue)), ROOT)
         got = next(b for b in data['libros'] if b['id'] == book['id'])
         self.assertEqual(got.get('publico_amazon'), 'infantil')
 
     def test_cover_replaced_by_the_market_on_a_sheet_book_is_reproduced(self):
-        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        book = next(b for b in catalogue['libros'] if b['id'].startswith('lib-') and b.get('portada_local'))
+        catalogue, book, snapshot, review = sheet_book()
         book.update(portada_sustituida=True, portada_fuente_url='https://m.media-amazon.com/images/I/x.jpg',
                     autorizacion_o_base_uso='Portada de la ficha de Amazon', portada_fecha_revision='2026-11-26')
-        data, _ = sheet.convert(read('data/reading-sheet-snapshot.json'), read('data/reading-import-review.json'),
-                                json.loads(json.dumps(catalogue)), ROOT)
+        data, _ = sheet.convert(snapshot, review, json.loads(json.dumps(catalogue)), ROOT)
         got = next(b for b in data['libros'] if b['id'] == book['id'])
         for key in sheet.COVER_REPLACEMENT_FIELDS:
             self.assertEqual(got.get(key), book.get(key), key)
@@ -107,11 +119,9 @@ class OneBadBookDoesNotSinkTheBatch(unittest.TestCase):
     """#1370: un libro con `numero_paginas` ilegible tumbaba toda la importación sin nombrarlo."""
 
     def _convert(self, mutate):
-        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        snapshot = read('data/reading-sheet-snapshot.json')
+        catalogue, _, snapshot, review = sheet_book()
         mutate(snapshot)
-        return catalogue, sheet.convert(snapshot, read('data/reading-import-review.json'),
-                                        json.loads(json.dumps(catalogue)), ROOT)
+        return catalogue, sheet.convert(snapshot, review, json.loads(json.dumps(catalogue)), ROOT)
 
     def test_a_book_with_unreadable_pages_keeps_its_published_version_and_is_reported(self):
         target = {}

@@ -443,22 +443,27 @@ class ContractTests(unittest.TestCase):
             root = Path(tmp)
             (root / 'data').mkdir()
             source = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-            manual = copy.deepcopy(next(b for b in source['libros'] if b['slug'] == 'coraline'))
+            # Libro manual sintético (id sin ISBN) a partir de uno real de la carga: no hay manuales en el catálogo.
+            real = next(b for b in source['libros'] if b['estado'] == 'publicado' and b.get('portada_local'))
+            manual = dict(copy.deepcopy(real), id='lib-0001')
+            source['libro_categorias'] = [dict(r, libro_id='lib-0001') for r in source['libro_categorias'] if r['libro_id'] == real['id']]
             source['libros'] = [manual]
-            source['libro_categorias'] = [r for r in source['libro_categorias'] if r['libro_id'] == manual['id']]
             (root / 'data/reading-catalogue.json').write_text(json.dumps(source), encoding='utf-8')
             (root / 'data/reading-authors.json').write_text(json.dumps({'schema_version': 1, 'autores': []}), encoding='utf-8')
             shutil.copy(ROOT / 'data/editoriales.json', root / 'data/editoriales.json')
             # La portada real vive en el almacén externo; el contrato solo necesita que exista (sin red).
             for key in ('portada_local', 'audio_descripcion'):
+                if key not in manual:
+                    continue
                 target = root / manual[key].lstrip('/')
                 target.parent.mkdir(parents=True, exist_ok=True)
                 if key == 'portada_local':
                     Image.new('RGB', (manual['portada_ancho'], manual['portada_alto']), 'navy').save(target, 'WEBP')
                 else:
                     target.write_bytes((ROOT / manual[key].lstrip('/')).read_bytes())
-            publisher = root / 'editoriales/salamandra/index.html'
-            publisher.parent.mkdir(parents=True); publisher.touch()
+            for slug in {'salamandra', manual.get('editorial_slug') or 'salamandra'}:
+                publisher = root / 'editoriales' / slug / 'index.html'
+                publisher.parent.mkdir(parents=True); publisher.touch()
             url2 = URL.replace('9780140328721', '9780140449136')
             bad = URL.replace('9780140328721', '9780141187761')
             index = 'https://www.penguinlibros.com/es/'

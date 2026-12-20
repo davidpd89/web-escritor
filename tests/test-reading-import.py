@@ -17,15 +17,19 @@ discovery=module('reading_discovery_test','discover-reading-books.py')
 snapshot=json.loads((ROOT/'data/reading-sheet-snapshot.json').read_text(encoding='utf-8'))
 review=json.loads((ROOT/'data/reading-import-review.json').read_text(encoding='utf-8'))
 existing=catalogue_store.load(ROOT/'data/reading-catalogue.json')
-data,report=imp.convert(snapshot,review,existing,ROOT)
+data,report=imp.convert(snapshot,review,copy.deepcopy(existing),ROOT)
 assert data==existing
 assert len(data['libros'])==len(existing['libros']) and len(data['libro_categorias'])==len(existing['libro_categorias'])
-assert data['libros'][0]['anio_publicacion']==2009 and data['libros'][0]['fecha_publicacion']=='2009-06-01'
-assert data['libros'][0]['url_amazon_afiliada'].endswith('tag=davidporto-21')
+# La hoja real ya no tiene libros (se borró el piloto hecho a mano): una fila sintética sin revisar entra como borrador.
+headers=snapshot['sheets']['01_LIBROS'][0]
+real=next(b for b in existing['libros'] if b['estado']=='publicado')
+fields={'id':'LIB-9999','slug':'libro-de-la-hoja-de-prueba','titulo':real['titulo'],'autor':' | '.join(real['autores'])}
+sheet_snapshot=copy.deepcopy(snapshot)
+sheet_snapshot['sheets']['01_LIBROS']=[headers,[fields.get(h,'') for h in headers]]
 unapproved=copy.deepcopy(review)
 unapproved['reviews']={}
-drafts,report=imp.convert(snapshot,unapproved,existing,ROOT)
-assert drafts['libros'][0]['estado']=='borrador' and report[0]['needs_review']
+drafts,report=imp.convert(sheet_snapshot,unapproved,copy.deepcopy(existing),ROOT)
+assert drafts['libros'][0]['id']=='lib-9999' and drafts['libros'][0]['estado']=='borrador' and report[0]['needs_review']
 assert imp.builder.validate(drafts,ROOT)==[b for b in existing['libros'] if b['id'].startswith('isbn-') and b['estado']=='publicado']
 seen=set()
 payload={'searchResult':{'items':[{'asin':'8498382378','itemInfo':{'title':{'displayValue':'Coraline'}}},{'asin':'bad'}]}}

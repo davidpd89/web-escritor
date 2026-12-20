@@ -107,8 +107,8 @@ for (const vp of viewports) {
   await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
   // Las fichas hidratadas se rellenan al mostrarse: se busca Coraline y su enlace tiene que aparecer.
   await page.locator('[data-filter="q"]').fill('Coraline');
-  await page.waitForFunction(() => [...document.querySelectorAll('[data-catalogue-book]:not([hidden]) a')].some(a => a.getAttribute('href') === '/recomendaciones/libros/coraline/'), null, { timeout: 10000 }).catch(() => {});
-  check(await page.locator('[data-catalogue-book]:not([hidden]) a[href="/recomendaciones/libros/coraline/"]').count() >= 1, 'hub: Coraline URL missing');
+  await page.waitForFunction(() => [...document.querySelectorAll('[data-catalogue-book]:not([hidden]) a')].some(a => a.getAttribute('href') === '/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/'), null, { timeout: 10000 }).catch(() => {});
+  check(await page.locator('[data-catalogue-book]:not([hidden]) a[href="/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/"]').count() >= 1, 'hub: Coraline URL missing');
   await page.goto(BASE + '/cuaderno/');
   for (const slug of ['portal-fantasy-espanol', 'magia-con-coste']) {
     check(await page.locator('.cuaderno-entry a[href="/recomendaciones/' + slug + '/"]').count() === 1, 'archive: guide missing ' + slug);
