@@ -35,7 +35,7 @@ from reading_taxonomy import apply_derived, extra_categories, non_reading_reason
 from reading_catalogue_publishers import catalogue_publisher, PublisherError
 from reading_generic_source import generic_edition, generic_links, reviewed_hosts
 from reading_planeta_source import COVER_HOSTS as PLANETA_COVER_HOSTS, planeta_edition, planeta_links
-from reading_ttl_source import consulta_ttl, ttl_sinopsis, sitemap_children, sitemap_products, ttl_edition, ttl_url, typographic_cover, url_isbn
+from reading_ttl_source import consulta_ttl, ttl_sinopsis, sitemap_children, sitemap_products, ttl_edition, ttl_url, url_isbn
 from reading_titles import etiqueta_paginas, proper_words, tidy_title, titulo_legible
 from urllib.parse import urlsplit
 from reading_author_wikipedia import WikipediaSummaries, fill_missing_bios
@@ -890,7 +890,11 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                     small = cover_store.read_bytes(old_book['portada_local'].replace('.webp', '-320.webp'), root)
                     dimensions = (old_book['portada_ancho'], old_book['portada_alto'])
                 elif source['provider'] == 'todostuslibros':
-                    image, small, dimensions = typographic_cover(record)
+                    # Solo entran libros con cubierta (David, 20/12): esta fuente no la trae y la portada sería la
+                    # tipográfica. El mismo ISBN llega a la vía de Amazon por las semillas del sitemap
+                    # (catalogo_amazon.semillas_ttl), que lo publica cuando Amazon tiene la imagen.
+                    raise DeferredError('Sin portada: entra por la vía de Amazon cuando tenga cubierta',
+                                        (day + timedelta(days=30)).isoformat())
                 else:
                     image, small, dimensions = cover_bytes(http.get(record['portada_fuente_url'], ttl=30 * 86400))
                 # Un refresco conserva la ruta publicada: una portada sustituida en el almacén lleva nombre propio.

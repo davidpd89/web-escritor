@@ -1785,6 +1785,16 @@ class ReenlazarPublicados(unittest.TestCase):
         ca.relink_published(libros, self.resolver)
         self.assertEqual(ca.relink_published(libros, self.resolver), 0)
 
+    def test_aplicar_no_publica_sin_portada_real(self):
+        # Solo entran libros con cubierta (20/12): sin la de Amazon el alta se rechaza antes de crear el libro y
+        # `reencolar` la vuelve a pedir con el calendario de reintentos.
+        fuente = (Path(__file__).resolve().parents[1] / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8')
+        cuerpo = fuente[fuente.index('def aplicar('):fuente.index('def owners(')]
+        rechazo = cuerpo.index("if not real:\n                # Solo entran libros con cubierta")
+        self.assertLess(cuerpo.index('cover_for(record'), rechazo)
+        self.assertLess(rechazo, cuerpo.index("raise Rejected('sin portada')"))
+        self.assertLess(cuerpo.index("raise Rejected('sin portada')"), cuerpo.index('book = make_book('))
+
     def test_aplicar_lo_ejecuta_en_la_carga(self):
         fuente = (Path(__file__).resolve().parents[1] / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8')
         self.assertIn("repairs = reparar_local(catalogue, root, resolve=publisher_for, skip=set(added))", fuente)
