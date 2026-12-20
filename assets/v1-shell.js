@@ -101,14 +101,17 @@
       if (opener instanceof HTMLElement) {
         // Runs twice (rAF + 80ms fallback); the second pass must not pull focus
         // back if the visitor has already moved on to another control.
-        const restoreOpener = () => {
+        // The fallback only repairs a browser reset to the top: if the reader
+        // already scrolled elsewhere after closing, pulling them back is a jump.
+        const restoreOpener = (fallback) => {
           const active = document.activeElement;
           if (active && active !== document.body && active !== opener && !dialog.contains(active)) return;
-          if (Math.abs(window.scrollY - scrollBeforeOpen) > 4) window.scrollTo(0, scrollBeforeOpen);
+          const drift = Math.abs(window.scrollY - scrollBeforeOpen) > 4;
+          if (drift && (!fallback || window.scrollY <= 4)) window.scrollTo(0, scrollBeforeOpen);
           opener.focus({ preventScroll: true });
         };
-        requestAnimationFrame(restoreOpener);
-        setTimeout(restoreOpener, 80);
+        requestAnimationFrame(() => restoreOpener(false));
+        setTimeout(() => restoreOpener(true), 80);
       }
     });
 
