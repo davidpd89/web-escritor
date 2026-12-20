@@ -473,7 +473,7 @@ html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch::a
 /* Kindle y Audiolibros (20/12): botones de verdad, separados del conmutador; pulsado = vista de ese formato. */
 html.v1 .catalogue-results-head>.catalogue-views{gap:.35rem;}
 html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{border:1px solid var(--catalogue-blue,var(--color-accent));background:#fff;color:var(--catalogue-blue,var(--color-accent));font-weight:700;padding:.4rem .9rem;}
-html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format:hover{background:var(--dp-sky,#eef5fb);}
+@media(hover:hover){html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format:hover{background:var(--dp-sky,#eef5fb);}}
 html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format[aria-pressed="true"]{background:var(--catalogue-blue,var(--color-accent));color:#fff;box-shadow:none;}
 html.v1 .catalogue-views__format[aria-pressed="true"]::after{content:"\00d7";margin-left:.45rem;font-weight:800;}
 @media(forced-colors:active){html.v1 .catalogue-views__format[aria-pressed="true"]{border:3px solid Highlight;}}
@@ -481,7 +481,7 @@ html.v1 .catalogue-format-intro{order:5;flex-basis:100%;box-sizing:border-box;di
 html.v1 .catalogue-format-intro[hidden]{display:none;}
 html.v1 .catalogue-format-intro p{margin:0;}
 html.v1 .catalogue-format-intro__trial{display:inline-flex;align-items:center;min-height:44px;margin-left:.25rem;padding:0 .9rem;border-radius:999px;background:var(--color-accent);color:#fff;font-weight:700;text-decoration:none;}
-html.v1 .catalogue-format-intro__trial:hover{background:var(--color-accent-hover);}
+@media(hover:hover){html.v1 .catalogue-format-intro__trial:hover{background:var(--color-accent-hover);}}
 html.v1 .catalogue-format-intro__trial:focus-visible{outline:3px solid var(--color-accent);outline-offset:2px;}
 html.v1 .catalogue-format-intro__notice{grid-column:1/-1;color:var(--color-muted);}
 /* En la vista solo se ve la casilla de compra de su formato: el resto de formatos tiene su propia vista. */
