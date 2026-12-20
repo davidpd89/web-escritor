@@ -62,15 +62,16 @@ class FormatPagesTest(unittest.TestCase):
         self.assertIn('data-gc="kindle-compra-pagina-libro"', kindle)
 
     def test_upcoming_books_never_get_a_price_or_the_audible_trial(self):
-        anchor = builder.data_anchor(self.books)
-        for f in builder.FORMAT_PAGES:
-            for b in builder.format_page_books(self.books, f):
-                if b.get('fecha_publicacion', '') > anchor:
-                    o = builder.format_offer(b, f)
-                    action = builder._format_action(b, f, o, True)
-                    self.assertNotIn('mfpdp', action)
-                    self.assertNotIn('€', action)
-                    break
+        # Código, no datos: un libro sintético con precio en los dos formatos (los datos reales los cubre la puerta).
+        book = {'titulo': 'Libro de prueba'}
+        for f, asin in (('audiolibro', 'B0AAAAAAAA'), ('ebook', 'B0BBBBBBBB')):
+            offer = {'formato': f, 'precio_centimos': 1299, 'url': 'https://www.amazon.es/dp/' + asin + '?tag=davidporto-21'}
+            upcoming = builder._format_action(book, f, offer, True)
+            self.assertNotIn('mfpdp', upcoming)
+            self.assertNotIn('€', upcoming)
+            published = builder._format_action(book, f, offer, False)
+            self.assertIn('€', published)
+            self.assertEqual('mfpdp' in published, f == 'audiolibro')
 
     def test_pages_are_linked_from_catalogue_llms_and_map(self):
         hub = builder.render_hub(self.data, self.books, self.template)
