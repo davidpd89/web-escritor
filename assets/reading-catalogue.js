@@ -995,11 +995,11 @@ const readingOffers = (() => {
     all.addEventListener('click', clearAll);
     holder.append(list, all); restoreFocus();
   }
+  // Eliminar todos quita también el formato: desde Kindle o Audiolibros se vuelve al catálogo entero (casilla = botón).
   function clearAll() {
-    const mode = formatRoutes[''] ? formatMode(values()) : '';
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
-    for (const box of boxes) box.checked = Boolean(mode) && box.dataset.facet === 'formato' && box.value === mode;
-    currentPage = 1; apply();
+    for (const box of boxes) box.checked = false;
+    currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false;
     const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
     if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
   }
@@ -1276,7 +1276,7 @@ const readingOffers = (() => {
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
     form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
-    form.addEventListener('reset', () => { const mode = formatRoutes[''] ? formatMode(values()) : null; setTimeout(() => { if (mode !== null) for (const box of boxes) if (box.dataset.facet === 'formato') box.checked = Boolean(mode) && box.value === mode; currentPage = 1; apply(); }, 0); });
+    form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });
     window.addEventListener('hashchange', restore);
     // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
     window.addEventListener('popstate', () => { if (location.pathname !== lastPath) restore(); });

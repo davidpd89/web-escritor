@@ -1875,9 +1875,8 @@ PAPER_PAIR = ('tapa-dura', 'tapa-blanda')
 
 
 def paper_pair_cell(b, by_format, own, anchor):
-    """Tarjeta, papel. Dos formatos (tapa dura y blanda): un bloque por formato, etiqueta arriba y precio justo debajo,
-    pegados. Un solo formato: la fila habitual, etiqueta a la izquierda y precio a la derecha (como Kindle o Audible).
-    Sin ninguno, no hay fila. Cada precio es un enlace con su `data-purchase-format` (David, 15/12, móvil de 390 px)."""
+    """Tarjeta, papel: una fila por tapa (dura, blanda), etiqueta a la izquierda y precio a la derecha, como Kindle o
+    Audible. Sin ninguna, no hay fila. Cada precio es un enlace con su `data-purchase-format` (David, 15/12, móvil de 390 px)."""
     cells = []
     for f in PAPER_PAIR:
         o = by_format.get(f)
@@ -1889,12 +1888,10 @@ def paper_pair_cell(b, by_format, own, anchor):
         found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
         badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
         said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
-        cells.append(f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} (otra pestaña)</span></a>')
-    if not cells:
-        return ''
-    if len(cells) == 1:
-        return '<li data-cell-format="tapa">' + cells[0] + '</li>'
-    return '<li class="catalogue-format-pair" data-cell-format="tapa">' + ''.join(cells) + '</li>'
+        cells.append(f'<li data-cell-format="{f}"><a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} (otra pestaña)</span></a></li>')
+    # Una fila por tapa, como Kindle y Audiolibro (etiqueta a la izquierda, precio a la derecha). En dos columnas
+    # dejaban un hueco y el precio no se alineaba con el de las otras filas (David 20/12).
+    return ''.join(cells)
 
 
 # Tarjeta sin Kindle o sin audiolibro comprobado (David, 15/12): la fila no desaparece, ofrece la prueba gratuita del
@@ -2239,6 +2236,18 @@ def format_prices(b):
     return ' '.join(f"{o['formato']}:{o['precio_centimos']}" for o in amazon_prices(b))
 
 
+def in_default_view(b, anchor):
+    """¿Sale el libro en la vista por defecto (ya publicados)? Mismo criterio que el JS al hidratar: el recuento y
+    las casillas del HTML estático deben coincidir con los de la vista cargada (salía 27.758 al entrar y 25.863 tras
+    marcar y desmarcar una casilla, David 20/12)."""
+    lower = b.get('fecha_publicacion') or ''
+    if not lower and (month := b.get('fecha_publicacion_parcial')):
+        lower = month + '-01'
+    if not lower and b.get('anio_publicacion'):
+        lower = f"{b['anio_publicacion']}-01-01"
+    return not (lower and anchor and lower > anchor)
+
+
 def facet_counts(data, books, anchor):
     """Recuentos de la vista por defecto (ya publicados, sin filtros) para cada casilla, con la misma lógica que las
     fichas (grupo, categorías públicas y formatos). El catálogo completo solo se descarga al primer toque (rendimiento),
@@ -2246,12 +2255,7 @@ def facet_counts(data, books, anchor):
     counts = {}
     index = category_index(data)
     for b in books:
-        lower = b.get('fecha_publicacion') or ''
-        if not lower and (month := b.get('fecha_publicacion_parcial')):
-            lower = month + '-01'
-        if not lower and b.get('anio_publicacion'):
-            lower = f"{b['anio_publicacion']}-01-01"
-        if lower and anchor and lower > anchor:
+        if not in_default_view(b, anchor):
             continue
         cats = categories(data, b, index)
         keys = [('grupo', book_group(cats, b))] + [(c['tipo'], c['id']) for c in facet_categories(cats)]
@@ -2259,6 +2263,9 @@ def facet_counts(data, books, anchor):
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
     return counts
+
+
+FIXED_FACET_ORDER = ('grupo', 'edad', 'formato')  # = FIXED_ORDER de assets/reading-catalogue.js
 
 
 def facet_group(key, label, options, opened=False, counts=None):
@@ -2269,7 +2276,11 @@ def facet_group(key, label, options, opened=False, counts=None):
     # o el id del input se repite (pa11y, #2042) y el filtro marca dos casillas a la vez.
     seen = set()
     options = [(v, t) for v, t in options if not (v in seen or seen.add(v))]
-    boxes = ''.join(f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>' for v, t in options)
+    # Mismo orden que el JS al cargar (renderFacets: de más a menos libros, salvo tipo, edad y formato, de orden fijo).
+    # En otro orden, la lista de «Género» cambiaba a los pocos segundos de abrirla (David 20/12).
+    if counts is not None and key not in FIXED_FACET_ORDER:
+        options.sort(key=lambda o: -counts.get((key, o[0]), 0))
+    boxes =''.join(f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>' for v, t in options)
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
@@ -2658,15 +2669,23 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
     upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
-    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), [(c, len(bs)) for c, bs in genre_hubs(data, books)]).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
+    # En la vista de un formato las casillas cuentan lo que da marcarlas con ese formato (como el JS); las de formato,
+    # todo el catálogo. Con los números del catálogo entero, la lista de géneros cambiaba al cargar /kindle/.
+    counts = None
+    if page_number == 1:
+        counts = facet_counts(data, books, anchor)
+        if fmt:
+            counts = {k: n for k, n in counts.items() if k[0] == 'formato'} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != 'formato'}
+    filters = render_filters(data, group_options(groups), counts, [(c, len(bs)) for c, bs in genre_hubs(data, books)]).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if fmt:
         checkbox = f'id="formato={fmt}" name="formato" value="{fmt}" data-facet="formato">'
         require(filters.count(checkbox) == 1, 'Falta la casilla del formato de la vista')
         filters = filters.replace(checkbox, checkbox[:-1] + ' checked>')
     if page_number > 1:
         show = sort = upcoming = views = ''
-    static_count = f'{len(pool):,} libros'.replace(',', '.')
-    catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
+    # Página 1: el recuento de la vista por defecto, el mismo que da el JS al cargar; las demás son el listado completo.
+    static_count = f'{(sum(in_default_view(b, anchor) for b in pool) if page_number == 1 else len(pool)):,} libros'.replace(',', '.')
+    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     # Las vistas pertenecen a la barra de resultados, junto al contador y al orden.
