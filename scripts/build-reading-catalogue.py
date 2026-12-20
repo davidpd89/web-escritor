@@ -424,8 +424,11 @@ def validate(data, root, actual):
         book_ids.add(name)
         require(b["estado"] in {"borrador", "listo", "publicado"}, f"{name}: estado inválido")
         require(isinstance(b.get("autores"), list) and b["autores"] and all(isinstance(a, str) and a.strip() for a in b["autores"]), f"{name}: autores debe ser una lista")
-        work = (b['titulo'].strip().casefold(), tuple(sorted(a.strip().casefold() for a in b['autores'])))
-        unico(work_owner, work, name, 'obra duplicada; reunir las ediciones en una ficha')
+        # Una ficha por obra en la web: un borrador no se publica, así que la edición retirada por
+        # reading_quarantine.repair_reunir_ediciones puede seguir en los datos sin chocar con la que queda.
+        if b['estado'] != 'borrador':
+            work = (b['titulo'].strip().casefold(), tuple(sorted(a.strip().casefold() for a in b['autores'])))
+            unico(work_owner, work, name, 'obra duplicada; reunir las ediciones en una ficha')
         require(b.get('publico_amazon') in (None, 'infantil'), f"{name}: publico_amazon inválido")
         if b.get("isbn13"):
             require(valid_isbn(b["isbn13"]), f"{name}: ISBN inválido")

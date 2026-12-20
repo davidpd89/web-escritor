@@ -544,8 +544,51 @@ def repair_normalizar(books, root, today):
     return sum(reparar_en_origen.reparar(books, previos=LAST.get('previos'), recuperadores=recuperadores).values())
 
 
+def obra(book):
+    """Clave de obra del contrato (build.validate, «obra duplicada»): título y autores sin mayúsculas."""
+    autores = book.get('autores') if isinstance(book.get('autores'), list) else []
+    return ((book.get('titulo') or '').strip().casefold(),
+            tuple(sorted(a.strip().casefold() for a in autores if isinstance(a, str))))
+
+
+def _mejor_edicion(book):
+    """Orden de preferencia de la edición que se queda: española, con más formatos con precio, con portada propia."""
+    formatos = [f for f in book.get('formatos_compra') or [] if isinstance(f, dict)]
+    return (not str(book.get('isbn13') or '').startswith('97884'),
+            -sum(1 for f in formatos if f.get('precio_centimos')),
+            -len(formatos),
+            not book.get('portada_local'),
+            str(book.get('id') or ''))
+
+
+def repair_reunir_ediciones(books, root, today):
+    """«obra duplicada; reunir las ediciones en una ficha»: de dos ediciones de la misma obra queda una y la otra pasa
+    a borrador (el contrato solo exige una ficha publicada por obra; drop_retired_pages quita después su página).
+
+    Origen (20/12/2026, cargas 50456338905 y 50558766153): al limpiar títulos («(Spanish Edition)», «Edición en
+    español», tildes) dos ediciones publicadas acababan con el mismo título; la nueva versión de ambas se apartaba
+    noche tras noche (17 libros, «cuarentena estancada») y en la web seguía el título sucio. Corre la última: decide
+    con los títulos ya reparados y sin contar lo que otra reparación acaba de retirar. La alta ya no repite la obra
+    (reading_intake_pipeline compara con todo el catálogo), así que la retirada no vuelve."""
+    vistos, grupos = set(), {}
+    for book in books:
+        if not isinstance(book, dict) or book.get('id') in vistos or book.get('estado') == 'borrador':
+            continue  # un id dos veces (catálogo + su copia apartada): manda la del catálogo, que va primero
+        vistos.add(book.get('id'))
+        grupos.setdefault(obra(book), []).append(book)
+    retired = 0
+    for ediciones in grupos.values():
+        for book in sorted(ediciones, key=_mejor_edicion)[1:]:
+            book['estado'] = 'borrador'
+            book['fecha_actualizacion'] = today
+            unprice(book)
+            retired += 1
+            print(f"Reunir ediciones: {book.get('id')} a borrador (misma obra que «{book.get('titulo')}»)", flush=True)
+    return retired
+
+
 REPAIRS = (repair_catalogue_publishers, repair_retire_otra_lengua, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
-           repair_retire_vetados)
+           repair_retire_vetados, repair_reunir_ediciones)
 
 
 def retired_pages(data, root):
