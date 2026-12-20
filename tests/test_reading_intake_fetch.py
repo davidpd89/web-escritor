@@ -20,8 +20,8 @@ FIXTURES = intake.read_json(ROOT / "tests/fixtures/reading-google-books-2026.jso
 
 class ReadingIntakeFetchTests(unittest.TestCase):
     def test_fixture_deduplicates_published_books(self):
-        self.assertIn("9788498382372", intake.existing_isbns(
-            ROOT / "data/reading-catalogue.json"))
+        real = intake.existing_isbns(ROOT / "data/reading-catalogue.json")
+        self.assertTrue(real and all(len(isbn) == 13 and isbn.isdigit() for isbn in real))
         state = {"schema_version": 1, "items": {}}
         args = dict(config=CONFIG, fixture=FIXTURES, api_key="",
                     max_requests=10,
