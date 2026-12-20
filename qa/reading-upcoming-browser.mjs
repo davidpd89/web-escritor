@@ -27,11 +27,11 @@ try {
     const page = await context.newPage(), errors = [];
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(base + '/recomendaciones/', {waitUntil: 'domcontentloaded'});
-    // El antiguo enlace «Ver los próximos lanzamientos» es ahora la pestaña «Próximos» (N4, 09/12).
-    const link = page.locator('[data-catalogue-view="proximos"]');
-    await link.waitFor({state: 'visible'});
+    // «Próximos» ya no tiene pestaña (20/12: conmutador «Incluir próximamente»): se llega por el enlace profundo
+    // #estado=proximos (canales, guía), sin esperar a que el catálogo esté hidratado.
+    await page.locator('[data-catalogue-toggle]').waitFor({state: 'visible'});
     const started = Date.now();
-    await link.click();
+    await page.evaluate(() => { location.hash = 'estado=proximos'; });
     await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '1', null, {timeout: 60000});
     const elapsed = Date.now() - started;
     const first = await visible(page);
@@ -65,7 +65,7 @@ try {
     }
     assert.deepEqual(errors, []);
     results.push({viewport: viewport.width, ms: elapsed, total, pages});
-    assert.ok(elapsed < limitMs, `«Ver los próximos lanzamientos» tarda ${elapsed} ms (límite ${limitMs})`);
+    assert.ok(elapsed < limitMs, `«#estado=proximos» tarda ${elapsed} ms (límite ${limitMs})`);
     await context.close();
   }
   console.log('PASS próximos lanzamientos', JSON.stringify(results));

@@ -55,7 +55,7 @@
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
         ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para elegir tipo, género, formato y precio. Puedes marcar varios a la vez.'],
         ['[data-panel-section="precio"]', 'Precio', 'Pon cuánto quieres gastar como máximo (o como mínimo) y la lista se ajusta sola.'],
-        ['[data-catalogue-views]', 'Cambia de vista', 'Lo que ya está en librerías, lo que salió esta semana o lo que sale próximamente. Para reservar, mira «Próximamente».'],
+        ['[data-catalogue-views]', 'Próximamente, Kindle y audiolibros', 'Activa «Incluir próximamente» para ver también los libros que aún no han salido. Kindle y Audiolibros abren las páginas de cada formato.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos libros quedan con tus filtros. Copia la dirección de la página y quien la abra verá la misma búsqueda.'],
         ['nav.section-context', 'Otras formas de explorar', 'Si no sabes qué buscar, entra por géneros, autores, editoriales o por el lugar donde ocurre la historia.'],
       ],

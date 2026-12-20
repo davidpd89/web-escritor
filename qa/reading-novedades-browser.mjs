@@ -1,5 +1,6 @@
-// Vistas del catálogo (N4, 09/12): «Ya publicados · Novedades · 7 días · Próximos · Todos» como enlaces con
-// aria-current (patrón GOV.UK Service Navigation, no tabs ARIA).
+// Vistas del catálogo. Desde el 20/12 la barra es un conmutador «Incluir próximamente» (role=switch: alterna
+// publicados ↔ todos) más los accesos a las páginas de Kindle y audiolibros. Novedades y próximos siguen como
+// enlaces profundos (#estado=novedades|proximos) que gobierna el select oculto «Mostrar».
 //
 // Oráculo independiente del JS de producción: tras hidratar se leen las fechas de TODAS las fichas (data-dates o
 // data-published) y Node calcula qué libros caen en [hoy-6, hoy]. El reloj del navegador se congela en un día con al
@@ -32,7 +33,13 @@ const extract = cards => cards.map(card => ({
 const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract);
 // Todo el catálogo sale del índice: en el DOM solo está la página visible (#2383).
 const allCards = async page => extract(await fichasDelIndice(page));
-const current = page => page.$$eval('[data-catalogue-view][aria-current="true"]', links => links.map(a => a.dataset.catalogueView));
+// Vista efectiva: la del select oculto (vacío = publicados, o todos si hay búsqueda).
+const current = page => page.evaluate(() => [document.querySelector('[data-filter="estado"]').value || (document.querySelector('[data-filter="q"]')?.value.trim() ? 'todos' : 'publicados')]);
+const toggle = page => page.locator('[data-catalogue-toggle]');
+const switchOn = async page => (await toggle(page).getAttribute('aria-checked')) === 'true';
+const waitView = (page, v) => page.waitForFunction(v => (document.querySelector('[data-filter="estado"]')?.value || (document.querySelector('[data-filter="q"]')?.value.trim() ? 'todos' : 'publicados')) === v, v);
+// Novedades y próximos ya no tienen enlace en la barra: se llega por hash, conservando los demás parámetros.
+const goView = async (page, v) => { await page.evaluate(v => { const p = new URLSearchParams(location.hash.slice(1)); p.set('estado', v); if (v === 'novedades') p.delete('orden'); location.hash = p.toString(); }, v); await waitView(page, v); };
 const count = async page => Number(((await page.locator('[data-catalogue-count]').innerText()).match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, ''));
 const byText = (a, b) => String(a).localeCompare(String(b));
 const weekOf = (book, today) => book.dates.filter(d => validDay(d) && d >= shift(today, -6) && d <= today).sort(byText).pop() || '';
@@ -86,33 +93,45 @@ try {
     const nav = page.getByRole('navigation', {name: 'Vistas del catálogo'});
     assert.equal(await nav.getByRole('tab').count(), 0, `${label}: enlaces, no tabs ARIA`);
     assert.deepEqual(await current(page), ['publicados'], `${label}: al entrar, la vista actual es «Ya publicados»`);
+    assert.equal(await switchOn(page), false, `${label}: «Incluir próximamente» apagado al entrar`);
+    assert.equal(await toggle(page).getAttribute('role'), 'switch', `${label}: el conmutador es role=switch`);
     assert.ok((await visible(page)).length > 0, `${label}: el catálogo por defecto no está vacío`);
     assert.equal(await nav.evaluate(n => getComputedStyle(n).visibility), 'visible', `${label}: la barra se ve al hidratar`);
     assert.equal(await page.locator('[data-catalogue-upcoming]').count(), 0, `${label}: sin enlace duplicado a próximos`);
     assert.equal(await page.locator('[data-catalogue-count]').getAttribute('role'), 'status');
+    for (const path of ['/recomendaciones/kindle/', '/recomendaciones/audiolibros/']) assert.equal(await nav.locator(`a[href="${path}"]`).count(), 1, `${label}: acceso a ${path} en la barra`);
     // La barra salta de línea (no se desplaza): la página no desborda, nada se recorta y cada enlace es pulsable (≥ 44 px).
     const layout = await page.evaluate(() => ({over: document.documentElement.scrollWidth - innerWidth, inner: (n => n.scrollWidth - n.clientWidth)(document.querySelector('[data-catalogue-views]')),
-      heights: [...document.querySelectorAll('[data-catalogue-view]')].map(a => a.getBoundingClientRect().height)}));
+      heights: [...document.querySelectorAll('[data-catalogue-views] a')].map(a => a.getBoundingClientRect().height)}));
     assert.ok(layout.over <= 1, `${label}: la página desborda ${layout.over}px`);
     assert.ok(layout.inner <= 1, `${label}: la barra de vistas no cabe y se recorta (${layout.inner}px)`);
     assert.ok(layout.heights.every(h => h >= 44), `${label}: enlaces de vista bajos ${layout.heights}`);
 
+    // El conmutador conserva los demás filtros (orden) y solo cambia el estado.
     await setOrden(page, 'fecha_asc');
-    await page.waitForFunction(() => /orden=fecha_asc/.test(document.querySelector('[data-catalogue-view="proximos"]')?.getAttribute('href') || ''));
-    assert.equal(new URLSearchParams((await page.locator('[data-catalogue-view="novedades"]').getAttribute('href')).slice(1)).get('orden'), null, `${label}: el enlace a Novedades vuelve al orden por fecha reciente`);
-    // Teclado: Enter sobre Novedades activa la vista y el foco se queda en el enlace.
-    const fresh = page.locator('[data-catalogue-view="novedades"]');
-    await fresh.scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => /orden=fecha_asc/.test(document.querySelector('[data-catalogue-toggle]')?.getAttribute('href') || ''));
+    assert.equal(new URLSearchParams((await toggle(page).getAttribute('href')).slice(1)).get('estado'), 'todos', `${label}: apagado, el conmutador lleva a «todos»`);
+    // Teclado: Espacio enciende el conmutador, el foco se queda y la página no salta.
+    await toggle(page).scrollIntoViewIfNeeded();
     const scrollBefore = await page.evaluate(() => scrollY);
-    await fresh.focus();
+    await toggle(page).focus();
+    await page.keyboard.press('Space');
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-toggle]')?.getAttribute('aria-checked') === 'true');
+    assert.deepEqual(await current(page), ['todos'], `${label}: encendido = todos`);
+    assert.equal(await toggle(page).evaluate(a => document.activeElement === a), true, `${label}: el foco sigue en el conmutador`);
+    assert.match(page.url(), /estado=todos/);
+    assert.equal(await page.locator('[data-filter="orden"]').inputValue(), 'fecha_asc', `${label}: el conmutador no cambia el orden`);
+    assert.ok(Math.abs(await page.evaluate(() => scrollY) - scrollBefore) < 2, `${label}: cambiar de vista no salta arriba`);
+    assert.equal(new URLSearchParams((await toggle(page).getAttribute('href')).slice(1)).get('estado'), null, `${label}: encendido, el conmutador vuelve a publicados`);
+    // Intro lo apaga otra vez (un enlace con role=switch responde a las dos teclas).
     await page.keyboard.press('Enter');
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-view="novedades"]')?.getAttribute('aria-current') === 'true');
-    assert.deepEqual(await current(page), ['novedades'], `${label}: aria-current solo en Novedades`);
-    assert.equal(await fresh.evaluate(a => document.activeElement === a), true, `${label}: el foco sigue en Novedades`);
-    assert.match(page.url(), /estado=novedades/);
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-toggle]')?.getAttribute('aria-checked') === 'false');
+    assert.deepEqual(await current(page), ['publicados'], `${label}: apagado = publicados`);
+
+    await goView(page, 'novedades');
+    assert.equal(await switchOn(page), false, `${label}: Novedades no enciende «Incluir próximamente»`);
     assert.equal(await page.locator('[data-filter="estado"]').inputValue(), 'novedades', `${label}: el selector «Mostrar» sigue a la vista`);
     assert.equal(await page.locator('[data-filter="orden"]').inputValue(), 'editorial', `${label}: Novedades ordena de la más reciente`);
-    assert.ok(Math.abs(await page.evaluate(() => scrollY) - scrollBefore) < 2, `${label}: cambiar de vista no salta arriba`);
     // Recuento exacto contra el oráculo y pertenencia por cualquier edición.
     assert.equal(await count(page), expected.length, `${label}: Novedades [${since}, ${today}] debe traer ${expected.length}`);
     const books = await visible(page);
@@ -131,43 +150,27 @@ try {
       assert.ok(tail.length && tail.every(b => weekOf(b, today)), `${label}: la última página se sale de la semana: ` + JSON.stringify(tail.slice(-3)));
     }
 
-    // Pulsar la vista actual no hace nada: ni orden, ni página, ni historial.
-    await setOrden(page, 'fecha_asc');
-    await page.waitForFunction(() => /orden=fecha_asc/.test(location.hash));
-    const urlBefore = page.url(), historyBefore = await page.evaluate(() => history.length);
-    await fresh.click();
-    assert.equal(await page.locator('[data-filter="orden"]').inputValue(), 'fecha_asc', `${label}: pulsar la vista actual no reinicia el orden`);
-    assert.equal(page.url(), urlBefore, `${label}: pulsar la vista actual no cambia la URL`);
-    assert.equal(await page.evaluate(() => history.length), historyBefore, `${label}: pulsar la vista actual no añade historial`);
-    // Abrirla en otra pestaña (Ctrl+clic) da el mismo estado: el href de la vista actual conserva el orden.
-    assert.equal(new URLSearchParams((await fresh.getAttribute('href')).slice(1)).get('orden'), 'fecha_asc', `${label}: el enlace de la vista actual conserva el orden`);
-
-    // Los enlaces de vista conservan los demás filtros (orden) y solo cambian el estado.
-    const href = new URLSearchParams((await page.locator('[data-catalogue-view="proximos"]').getAttribute('href')).slice(1));
-    assert.equal(href.get('estado'), 'proximos'); assert.equal(href.get('orden'), 'fecha_asc');
-    assert.equal(new URLSearchParams((await page.locator('[data-catalogue-view="publicados"]').getAttribute('href')).slice(1)).get('estado'), null);
-
-    await page.locator('[data-catalogue-view="proximos"]').click();
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-view="proximos"]')?.getAttribute('aria-current') === 'true');
+    await goView(page, 'proximos');
+    assert.equal(await switchOn(page), true, `${label}: Próximos enciende «Incluir próximamente»`);
     const upcoming = await visible(page);
     // Puede no haber próximos, pero el recuento debe ser el del oráculo (un filtro que no devuelve nada no aprueba).
     assert.equal(await count(page), expectedUpcoming.length, `${label}: Próximos debe traer ${expectedUpcoming.length}`);
     assert.ok(upcoming.every(b => b.dates.some(d => validDay(d) ? d > today : (d || b.month || b.year) >= today.slice(0, (d || b.month || b.year).length))), `${label}: Próximos solo trae lo que no ha salido`);
     // Atrás vuelve a Novedades (cada cambio de vista deja historial) y Adelante a Próximos.
     await page.goBack();
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-view="novedades"]')?.getAttribute('aria-current') === 'true');
+    await waitView(page, 'novedades');
     assert.match(page.url(), /estado=novedades/);
     await page.goForward();
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-view="proximos"]')?.getAttribute('aria-current') === 'true');
+    await waitView(page, 'proximos');
 
     // Con una búsqueda y sin estado, se mira todo: la vista actual es «Todos», no «Ya publicados».
     await page.goto(base + '/recomendaciones/#q=a', {waitUntil: 'domcontentloaded'});
     await ready(page);
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-view="todos"]')?.getAttribute('aria-current') === 'true');
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-toggle]')?.getAttribute('aria-checked') === 'true');
     assert.deepEqual(await current(page), ['todos'], `${label}: búsqueda sin estado = vista «Todos»`);
-    // «Ya publicados» con búsqueda lo restringe de verdad (estado=publicados).
-    await page.locator('[data-catalogue-view="publicados"]').click();
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-view="publicados"]')?.getAttribute('aria-current') === 'true');
+    // Apagar el conmutador con búsqueda la restringe de verdad (estado=publicados).
+    await toggle(page).click();
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-toggle]')?.getAttribute('aria-checked') === 'false');
     assert.match(page.url(), /estado=publicados/);
     const released = await visible(page);
     assert.ok(released.length > 0 && released.every(b => b.dates.some(d => validDay(d) ? d <= today : !(d || b.month || b.year) || (d || b.month || b.year) <= today.slice(0, (d || b.month || b.year).length))), `${label}: «Ya publicados» con búsqueda trae próximos`);
@@ -183,14 +186,14 @@ try {
     // Enlace directo (compartido) a la vista y Tab / Mayús+Tab entre enlaces.
     await page.goto(base + '/recomendaciones/#estado=novedades', {waitUntil: 'domcontentloaded'});
     await ready(page);
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-view="novedades"]')?.getAttribute('aria-current') === 'true');
+    await waitView(page, 'novedades');
     assert.equal(await page.locator('[data-filter="estado"]').inputValue(), 'novedades');
-    await page.locator('[data-catalogue-view="proximos"]').focus();
+    await toggle(page).focus();
+    assert.notEqual(await toggle(page).evaluate(a => getComputedStyle(a).outlineStyle), 'none', `${label}: foco visible`);
     await page.keyboard.press('Tab');
-    assert.equal(await page.evaluate(() => document.activeElement?.dataset.catalogueView), 'todos', `${label}: Tab recorre las vistas en orden`);
-    assert.notEqual(await page.locator('[data-catalogue-view="todos"]').evaluate(a => getComputedStyle(a).outlineStyle), 'none', `${label}: foco visible`);
+    assert.equal(await page.evaluate(() => document.activeElement?.getAttribute('href')), '/recomendaciones/kindle/', `${label}: Tab pasa del conmutador a Kindle`);
     await page.keyboard.press('Shift+Tab');
-    assert.equal(await page.evaluate(() => document.activeElement?.dataset.catalogueView), 'proximos', `${label}: Mayús+Tab vuelve atrás`);
+    assert.equal(await page.evaluate(() => document.activeElement?.hasAttribute('data-catalogue-toggle')), true, `${label}: Mayús+Tab vuelve al conmutador`);
     assert.deepEqual(errors, [], `${label}: errores de página`);
     results.push({viewport: label, novedades: expected.length, proximos: upcoming.length});
     await context.close();
@@ -202,7 +205,7 @@ try {
   const {context, page, errors} = await newPage({width: 1280, height: 900}, 'Europe/Madrid', {install: midnight - 30000});
   await page.goto(base + '/recomendaciones/#estado=novedades', {waitUntil: 'domcontentloaded'});
   await ready(page);
-  await page.waitForFunction(() => document.querySelector('[data-catalogue-view="novedades"]')?.getAttribute('aria-current') === 'true');
+  await waitView(page, 'novedades');
   assert.equal(await count(page), prevExpected.length, `medianoche: antes, novedades de [${shift(since, -1)}, ${shift(today, -1)}]`);
   // Por identificador, no solo por recuento: si sale un libro y entra otro el número no cambia (GPT r2). Los que
   // entran llevan fecha de hoy y van primero; si caben en la primera página, deben aparecer tras la medianoche.
@@ -226,7 +229,7 @@ try {
   const utc = await newPage({width: 1280, height: 900}, 'UTC', {fixed: midnight + 30 * 60000});
   await utc.page.goto(base + '/recomendaciones/#estado=novedades', {waitUntil: 'domcontentloaded'});
   await ready(utc.page);
-  await utc.page.waitForFunction(() => document.querySelector('[data-catalogue-view="novedades"]')?.getAttribute('aria-current') === 'true');
+  await waitView(utc.page, 'novedades');
   assert.equal(await count(utc.page), expected.length, `UTC 00:30 Madrid: la semana es [${since}, ${today}]`);
   assert.deepEqual(utc.errors, [], 'UTC: errores de página');
   await utc.context.close();

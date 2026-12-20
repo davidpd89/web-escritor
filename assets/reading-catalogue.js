@@ -491,6 +491,10 @@ const readingOffers = (() => {
   const isFresh = card => card.dataset.dates === undefined ? inWeek(card.dataset.published) : cardDates(card).some(inWeek);
 
   const effectiveView = v => v.estado || (v.q && v.q.trim() ? 'todos' : 'publicados');
+  // Conmutador «Incluir próximamente» (20/12): encendido con todos o próximos; al pulsarlo alterna publicados ↔ todos.
+  const isToggle = a => a.hasAttribute('data-catalogue-toggle'), toggleOn = view => view === 'todos' || view === 'proximos';
+  const viewTarget = (a, view) => isToggle(a) ? (toggleOn(view) ? 'publicados' : 'todos') : a.dataset.catalogueView;
+  const markView = (a, view) => { if (isToggle(a)) a.setAttribute('aria-checked', String(toggleOn(view))); else if (a.dataset.catalogueView === view) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); };
   const estadoOk = (card, v) => { const view = effectiveView(v); return view === 'todos' || (view === 'novedades' ? isFresh(card) : view === 'proximos' ? hasUpcoming(card) : hasReleased(card)); };
 
   const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
@@ -767,8 +771,8 @@ const readingOffers = (() => {
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
 
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
-        const view = a.dataset.catalogueView, current = view === effectiveView(v);
-        if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+        const shown = effectiveView(v), view = viewTarget(a, shown), current = !isToggle(a) && view === shown;
+        markView(a, shown);
         const hash = stateHash({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
         if (a.getAttribute('href') !== href) a.setAttribute('href', href);
       }
@@ -1062,14 +1066,16 @@ const readingOffers = (() => {
   if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => {   }); refresh();
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
+  // Un role=switch se acciona también con Espacio (en un enlace solo responde Intro).
+  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle]')) { event.preventDefault(); event.target.click(); } });
   if (!hydrated) {
 
     enableControls(true);
     // Hasta que llega el índice las pestañas ya reflejan el hash: sin esto «Próximos» seguía marcando «Ya publicados» durante toda la carga y parecía no responder.
     const previewView = () => {
       const p = new URLSearchParams(location.hash.slice(1)), links = [...root.querySelectorAll('[data-catalogue-view]')], asked = p.get('estado') || (p.get('q')?.trim() ? 'todos' : 'publicados');
-      const view = links.some(l => l.dataset.catalogueView === asked) ? asked : 'publicados';
-      for (const l of links) { if (l.dataset.catalogueView === view) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); }
+      const view = ['publicados', 'novedades', 'proximos', 'todos'].includes(asked) ? asked : 'publicados';
+      for (const l of links) { markView(l, view); if (isToggle(l)) l.setAttribute('href', '#estado=' + viewTarget(l, view)); }
     };
     previewView(); window.addEventListener('hashchange', previewView);
 
@@ -1087,7 +1093,7 @@ const readingOffers = (() => {
         // El aviso de carga cambia el recuento y desplaza la fila de pestañas entre pointerdown y click:
         // el click caía en la cabecera y el primer toque en «Próximos» se perdía (19/12). La pestaña se elige ya aquí.
         const tab = event.type === 'pointerdown' && event.button === 0 && !(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) ? event.target.closest?.('a[data-catalogue-view]') : null;
-        if (tab && tab.getAttribute('aria-current') !== 'true') location.hash = new URL(tab.href, location.href).hash;
+        if (tab && (isToggle(tab) || tab.getAttribute('aria-current') !== 'true')) location.hash = new URL(tab.href, location.href).hash;
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
@@ -1153,7 +1159,7 @@ const readingOffers = (() => {
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-catalogue-view]'), select = root.querySelector('[data-filter="estado"]');
       if (!a || !select || select.disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      const view = a.dataset.catalogueView, orden = root.querySelector('[data-filter="orden"]');
+      const view = viewTarget(a, select.value || (root.querySelector('[data-filter="q"]')?.value.trim() ? 'todos' : 'publicados')), orden = root.querySelector('[data-filter="orden"]');
       event.preventDefault(); if (a.getAttribute('aria-current') === 'true') return;
       select.value = view === 'publicados' && !root.querySelector('[data-filter="q"]')?.value.trim() ? '' : view;
       if (view === 'novedades' && orden) orden.value = 'editorial';

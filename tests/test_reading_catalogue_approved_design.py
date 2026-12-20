@@ -39,7 +39,14 @@ def test_views_are_in_results_bar_and_channels_keep_real_invitations():
     row = ''
     assert 'data-catalogue-view=' not in re.search(r'<header class="catalogue-heading">(.*?)</header>', page).group(1)
     bar = page.split('<div class="catalogue-results-head">', 1)[1].split('<ul class="catalogue-grid">', 1)[0]
-    assert re.findall('data-catalogue-view="([^"]+)"', bar) == ['publicados', 'novedades', 'proximos', 'todos']
+    # 20/12: la barra es el conmutador «Incluir próximamente» (role=switch) más Kindle y Audiolibros.
+    assert re.findall('data-catalogue-view="([^"]+)"', bar) == ['todos']
+    assert re.search(r'<a [^>]*role="switch" aria-checked="false"[^>]*data-catalogue-toggle', bar)
+    assert 'Incluir próximamente' in bar
+    assert 'href="/recomendaciones/kindle/"' in bar and 'href="/recomendaciones/audiolibros/"' in bar
+    nav = re.search(r'<nav class="catalogue-views"[^>]*>(.*?)</nav>', bar, re.S).group(1)
+    for gone in ('>Ya publicados<', '>Novedades<', '>Próximamente<', '>Todos<'):
+        assert gone not in nav
     assert 'data-catalogue-count' in bar
     assert 'Más recientes' in bar
     heading = re.search(r'<header class="catalogue-heading">(.*?)</header>', page).group(1)

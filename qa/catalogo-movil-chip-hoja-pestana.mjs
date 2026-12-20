@@ -92,7 +92,7 @@ await check('hoja de género: sube sobre el teclado y mantiene el campo visible'
 });
 
 // 3. «Próximos» al primer toque: la pestaña cambia al instante aunque el índice tarde (4G lento y CPU 4x).
-await check('pestaña Próximos: responde al primer toque sin esperar al índice', async () => {
+await check('conmutador «Incluir próximamente»: responde al primer toque sin esperar al índice', async () => {
   const ctx = await ctxNew(), page = await ctx.newPage();
   const cdp = await ctx.newCDPSession(page);
   await cdp.send('Emulation.setCPUThrottlingRate', {rate: 4});
@@ -101,22 +101,22 @@ await check('pestaña Próximos: responde al primer toque sin esperar al índice
   let documents = 0;
   page.on('load', () => documents++);
   await page.goto(URL_CATALOGO, {waitUntil: 'commit'});
-  await page.waitForSelector('[data-catalogue-view="proximos"]', {state: 'attached'});
+  await page.waitForSelector('[data-catalogue-toggle]', {state: 'attached'});
   await page.waitForFunction(() => document.querySelector('[data-catalogue-views]')?.hasAttribute('data-ready'), null, {timeout: 60000});
   const before = documents;
-  const current = () => page.evaluate(() => [...document.querySelectorAll('[data-catalogue-view]')].find(a => a.getAttribute('aria-current') === 'true')?.textContent.trim());
-  await page.tap('[data-catalogue-view="proximos"]');
+  const current = () => page.evaluate(() => document.querySelector('[data-catalogue-toggle]')?.getAttribute('aria-checked'));
+  await page.tap('[data-catalogue-toggle]');
   await page.waitForTimeout(1200);
   const quick = await current();
-  assert.equal(quick, 'Próximamente', 'a los 1,2 s del primer toque la pestaña marcada es «' + quick + '»');
+  assert.equal(quick, 'true', 'a los 1,2 s del primer toque el conmutador sigue en aria-checked=' + quick);
   // Mientras llega el índice la lista anterior no puede parecer el resultado: atenuada y ocupada (18/12).
   const busy = await page.evaluate(() => { const r = document.querySelector('[data-reading-catalogue]'); return {ready: !!r.dataset.catalogueReady, loading: r.classList.contains('catalogue-is-loading'), aria: r.querySelector('.catalogue-grid')?.getAttribute('aria-busy')}; });
   if (!busy.ready) assert.ok(busy.loading && busy.aria === 'true', 'cargando el índice sin aviso: ' + JSON.stringify(busy));
-  await page.waitForFunction(() => /Próximos/.test(document.querySelector('[data-catalogue-count]')?.textContent || '') || document.querySelector('[data-catalogue-count]')?.textContent.match(/^\d/), null, {timeout: 90000});
+  await page.waitForFunction(() => document.querySelector('[data-catalogue-count]')?.textContent.match(/^\d/), null, {timeout: 90000});
   await page.waitForFunction(() => document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady, null, {timeout: 90000});
-  assert.equal(await current(), 'Próximamente', 'al terminar la carga la pestaña volvió a otra');
+  assert.equal(await current(), 'true', 'al terminar la carga el conmutador se apagó');
   assert.ok(await page.evaluate(() => { const r = document.querySelector('[data-reading-catalogue]'); return !r.classList.contains('catalogue-is-loading') && !r.querySelector('.catalogue-grid')?.hasAttribute('aria-busy'); }), 'la lista sigue atenuada tras cargar');
-  assert.match(await page.evaluate(() => location.hash), /estado=proximos/);
+  assert.match(await page.evaluate(() => location.hash), /estado=todos/);
   notes.push('     cargas de documento tras el toque: ' + (documents - before));
   await ctx.close();
 });
@@ -128,7 +128,7 @@ await check('página 1: al hidratar no recorta los libros que pinta el servidor'
   const shown = () => page.evaluate(() => [...document.querySelectorAll('[data-catalogue-book]')].filter(c => !c.hidden && c.offsetParent !== null).length);
   const before = await shown();
   await page.waitForFunction(() => document.querySelector('[data-catalogue-views]')?.hasAttribute('data-ready'), null, {timeout: 60000});
-  const todos = page.locator('[data-catalogue-view="todos"]:visible').first();
+  const todos = page.locator('[data-catalogue-toggle]:visible').first();
   await todos.tap();
   await page.waitForFunction(() => document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady, null, {timeout: 90000});
   await page.waitForTimeout(500);

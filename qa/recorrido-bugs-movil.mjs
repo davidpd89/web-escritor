@@ -34,7 +34,8 @@ const ESTADO = () => {
   const texto = root.querySelector('[data-catalogue-count]')?.textContent || '';
   const total = Number((texto.match(/([\d.]+)/) || [])[1]?.replace(/\./g, '') || 0);
   const tarjetas = [...root.querySelectorAll('[data-catalogue-book]')].filter((c) => !c.hidden && c.getClientRects().length);
-  const vista = root.querySelector('[data-catalogue-view][aria-current]')?.dataset.catalogueView || null;
+  // Vista efectiva: la del select oculto «Mostrar» (20/12: la barra es un conmutador, no pestañas).
+  const vista = (r => (r.querySelector('[data-filter=estado]')?.value || (r.querySelector('input[data-filter=q]')?.value.trim() ? 'todos' : 'publicados')))(root);
   const generoBtn = root.querySelector('[data-genres-open] strong')?.textContent?.trim() || null;
   const q = root.querySelector('input[data-filter=q]')?.value || '';
   const generosTarjeta = tarjetas.map((c) => (c.dataset.genero || '').toLowerCase());
@@ -90,7 +91,7 @@ async function recorrer(nombreDisp) {
       const r = document.querySelector('[data-reading-catalogue]');
       if (!r) return true;
       const m = /estado=(\w+)/.exec(location.hash);
-      const v = r.querySelector('[data-catalogue-view][aria-current]')?.dataset.catalogueView;
+      const v = (r.querySelector('[data-filter=estado]')?.value || (r.querySelector('input[data-filter=q]')?.value.trim() ? 'todos' : 'publicados'));
       return /\d/.test(r.querySelector('[data-catalogue-count]')?.textContent || '') && (v === (m ? m[1] : 'publicados') || r.querySelector('input[data-filter=q]')?.value);
     }, null, { timeout: 12000 }).catch(() => null);
     const s = await estado();
@@ -115,16 +116,18 @@ async function recorrer(nombreDisp) {
     if (inicial.vista !== 'publicados') bug('vista-inicial', 'media', `vista inicial «${inicial.vista}»`, LISTADO);
 
     // ---- pestañas al primer toque ----
-    for (const v of ['proximos', 'novedades', 'todos', 'publicados']) {
+    for (const v of ['proximos', 'novedades', 'todos']) {
       const ctx2 = await navegador.newContext({ ...devices[nombreDisp] });
       const p2 = await ctx2.newPage();
       await p2.addInitScript(() => { try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ } });
       await p2.goto(BASE + LISTADO, { waitUntil: 'load' });
       await p2.waitForTimeout(800); // primer toque real: sin esperar a la hidratacion completa
       const t0 = Date.now();
-      await p2.locator(`a[data-catalogue-view=${v}]`).tap();
-      // hasta 15 s a que la pestana tocada quede activa; el primer toque debe valer
-      await p2.waitForFunction((x) => document.querySelector('[data-catalogue-view][aria-current]')?.dataset.catalogueView === x, v, { timeout: 15000 }).catch(() => null);
+      // «todos» y «publicados» se alcanzan tocando el conmutador; novedades y próximos, por su enlace profundo.
+      if (v === 'todos') await p2.locator('[data-catalogue-toggle]').tap();
+      else await p2.evaluate((x) => { location.hash = 'estado=' + x; }, v);
+      // hasta 15 s a que la vista pedida quede activa; el primer toque debe valer
+      await p2.waitForFunction((x) => { const r = document.querySelector('[data-reading-catalogue]'); return (r.querySelector('[data-filter=estado]')?.value || (r.querySelector('input[data-filter=q]')?.value.trim() ? 'todos' : 'publicados')) === x; }, v, { timeout: 15000 }).catch(() => null);
       await p2.waitForFunction(LISTO, null, { timeout: 20000 }).catch(() => null);
       await p2.waitForTimeout(600);
       const s = await p2.evaluate(ESTADO);
