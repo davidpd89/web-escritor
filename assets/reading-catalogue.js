@@ -312,12 +312,14 @@ const readingOffers = (() => {
   const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
   const fieldWords = card => card.fieldWords ?? (card.fieldWords = [wordsOf(card.dataset.author), wordsOf(card.dataset.title), wordsOf(card.dataset.publisher)]);
   const FIELD_WEIGHT = [3, 2, 1];
-  const relevance = (card, terms, raw = []) => {
+  const relevance = (card, terms, raw = [], fuzzy = false) => {
     let score = 0;
     const fieldsOfCard = fieldWords(card);
     for (const [term, flat] of terms) {
       let best = 0;
-      fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
+      // Con erratas, la palabra parecida («alanna» → Alana) también puntúa, con el peso de su campo.
+      const max = fuzzy ? fuzzyMax(term) : 0;
+      fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? 1 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
     // Desempate: la palabra escrita tal cual (con su ñ o su tilde) en el autor o el título va antes que la que solo casa al plegar acentos.
@@ -336,10 +338,12 @@ const readingOffers = (() => {
     }
     return prev[b.length] <= max;
   };
+  const fuzzyMax = term => term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
+  const nearTerm = (term, w, max) => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max));
   const fuzzyTerm = (card, term) => {
-    const max = term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
+    const max = fuzzyMax(term);
     if (!max) return searchOf(card).includes(term);
-    return searchOf(card).includes(term) || fieldWords(card).some(words => words.some(w => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max))));
+    return searchOf(card).includes(term) || fieldWords(card).some(words => words.some(w => nearTerm(term, w, max)));
   };
   let fuzzyQuery = null;
   const indexCards = list => {
@@ -717,11 +721,17 @@ const readingOffers = (() => {
 
     if (fuzzyQuery !== v.q) fuzzyQuery = null;
     let hits = cards.filter(card => matches(card, v));
-    if (!hits.length && v.q && fuzzyQuery !== v.q && queryOf(v).some(([term]) => term.length >= 4)) { fuzzyQuery = v.q; hits = cards.filter(card => matches(card, v)); if (!hits.length) fuzzyQuery = null; }
+    const fuzzyWorth = v.q && fuzzyQuery !== v.q && queryOf(v).some(([term]) => term.length >= 4);
+    if (fuzzyWorth && !hits.length) { fuzzyQuery = v.q; hits = cards.filter(card => matches(card, v)); if (!hits.length) fuzzyQuery = null; }
+    else if (fuzzyWorth && queryOf(v).some(([term]) => /\p{L}/u.test(term)) && !hits.some(card => relevance(card, queryOf(v)) > 0)) {
+      // Lo exacto solo casa pegando palabras («alanna» dentro de «…al Anna…»): si las erratas traen una palabra parecida de verdad, mandan ellas.
+      fuzzyQuery = v.q; const near = cards.filter(card => matches(card, v));
+      if (near.some(card => relevance(card, queryOf(v), [], true) > 0)) hits = near; else fuzzyQuery = null;
+    }
     // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
-    const score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords)])) : null;
+    const score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q)])) : null;
     const grid = root.querySelector('.catalogue-grid'), found = hits.sort((a, b) => (score ? score.get(b) - score.get(a) : 0) || compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
 
     const job = ++facetJob;

@@ -75,7 +75,8 @@ export function filtrar(libros, consulta, ctx = {}) {
     for (const term of terms) {
       const flat = compact(term);
       let best = 0;
-      fields.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
+      const max = fuzzy ? fuzzyMax(term) : 0;
+      fields.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? 1 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
     if (`${b.author || ''} ${b.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => rawWords.includes(w) && w.length >= 3)) score += 1;
@@ -91,10 +92,12 @@ export function filtrar(libros, consulta, ctx = {}) {
     }
     return prev[w.length] <= max;
   };
+  const fuzzyMax = term => term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
+  const nearTerm = (term, w, max) => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max));
   const fuzzyTerm = (b, term) => {
-    const max = term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
+    const max = fuzzyMax(term);
     if (searchOf(b).includes(term)) return true;
-    return Boolean(max) && fieldWords(b).some(words => words.some(w => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max))));
+    return Boolean(max) && fieldWords(b).some(words => words.some(w => nearTerm(term, w, max)));
   };
   let fuzzy = false;
   const termOk = (b, term) => (fuzzy ? fuzzyTerm(b, term) : searchOf(b).includes(term)) || (compact(term) && compact(searchOf(b)).includes(compact(term)));
@@ -152,6 +155,8 @@ export function filtrar(libros, consulta, ctx = {}) {
   run();
   // Erratas: solo si lo exacto no encuentra nada y alguna palabra tiene 4 letras o más; si tampoco hay parecidos, se queda lo exacto.
   if (!found.length && v.q && terms.some(term => term.length >= 4)) { fuzzy = true; run(); if (!found.length) { fuzzy = false; run(); } }
+  // Lo exacto solo casa pegando palabras (ninguna palabra puntúa): mandan las erratas si traen una palabra parecida de verdad.
+  else if (v.q && terms.some(term => term.length >= 4) && terms.some(term => /\p{L}/u.test(term)) && !found.some(b => relevance(b) > 0)) { fuzzy = true; run(); if (!found.some(b => relevance(b) > 0)) { fuzzy = false; run(); } }
   const byRelevance = Boolean(v.q) && orden === 'editorial';
   const score = byRelevance ? new Map(found.map(b => [b, relevance(b)])) : null;
   // Mismo desempate que el motor (assets/reading-catalogue.js, #2238): ante un empate, los libros con portada real antes que los de
