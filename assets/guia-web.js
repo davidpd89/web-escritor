@@ -54,6 +54,8 @@
         ['#catalogue-refine', 'Afina la búsqueda', '¿Buscas novela negra en bolsillo por menos de 10 €? Marca tipo, género, formato y precio a la vez: se suman.'],
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
         ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para elegir tipo, género, formato y precio. Puedes marcar varios a la vez.'],
+        // Secciones aparte (20/12): solo si el bloque está a la vista (en móvil va dentro del cajón y se salta).
+        ['[data-catalogue-apart-options]', 'Secciones aparte', 'Manuales, economía y derecho, religión, infantil, juvenil y cómic no salen en la lista general. Marca una para ver solo esa sección: la web lo recuerda la próxima vez.'],
         ['[data-panel-section="precio"]', 'Precio', 'Pon cuánto quieres gastar como máximo (o como mínimo) y la lista se ajusta sola.'],
         ['[data-catalogue-views]', 'Próximamente, Kindle y audiolibros', 'Activa «Incluir próximamente» para ver también los libros que aún no han salido. Kindle y Audiolibros abren las páginas de cada formato.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos libros quedan con tus filtros. Copia la dirección de la página y quien la abra verá la misma búsqueda.'],
@@ -398,9 +400,15 @@
 
   // Se comprueba antes y después de esperar el CSS: en ese rato pueden abrir la guía o cambiar la pantalla.
   const puedeOfrecer = () => !aviso && !activa && !abriendo && !noOfrecer() && pasosVisibles().length >= 2;
+  // Nunca aparece mientras se usa la página: salía bajo el cursor entre pointerdown y pointerup y el clic de una
+  // casilla de filtros acababa en <body> (la casilla no se marcaba, 20/12). Espera a 2,5 s sin tocar ni desplazar.
+  let ultimoUso = 0;
+  'pointerdown pointerup keydown wheel touchstart scroll'.split(' ').forEach((t) => addEventListener(t, () => { ultimoUso = Date.now(); }, { capture: true, passive: true }));
+  const enUso = () => Date.now() - ultimoUso < 2500;
   let ofreciendo = false;
   async function ofrecer() {
     if (ofreciendo || !puedeOfrecer()) return;
+    if (enUso()) { setTimeout(() => { void ofrecer(); }, 1500); return; }
     // Sin su CSS el aviso no es fijo: medirlo antes daría una caja falsa y luego taparía el foco sin enterarse.
     ofreciendo = true;
     try {
@@ -409,6 +417,7 @@
       ofreciendo = false;
     }
     if (!puedeOfrecer()) return;
+    if (enUso()) { setTimeout(() => { void ofrecer(); }, 1500); return; }
     aviso = document.createElement('aside');
     aviso.className = 'dp-guia-aviso';
     aviso.setAttribute('aria-label', 'Guía de esta página');
@@ -533,7 +542,7 @@
     // espera: si el banner de analítica sigue abierto, se ofrece en cuanto se cierre.
     const probar = () => {
       if (noOfrecer()) return;
-      if (hayOtroAviso()) {
+      if (hayOtroAviso() || enUso()) {
         setTimeout(probar, 2000);
         return;
       }

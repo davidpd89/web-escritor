@@ -143,13 +143,21 @@ with tempfile.TemporaryDirectory() as tmp:
     assert m.book_group([{'id': 'cocina'}]) == 'cocina' and m.book_group([{'id': 'adultos'}, {'id': 'fantasia'}]) == 'novela'
     assert m.book_group([{'id': 'cocina'}, {'id': 'desarrollo-personal'}]) == 'cocina' and m.book_group([{'id': 'adultos'}]) == 'ensayo'
     assert m.book_group([{'id': 'poesia'}]) == 'poesia' and m.book_group([{'id': 'tema-viajes'}]) == 'viajes'
-    assert m.book_group([{'id': 'biografias-y-memorias'}]) == 'ensayo' and m.book_group([{'id': 'tema-amor-y-pareja'}]) == 'novela'
+    assert m.book_group([{'id': 'biografias-y-memorias'}]) == 'historia' and m.book_group([{'id': 'tema-amor-y-pareja'}]) == 'novela'
+    # «Ensayo, historia y memorias» desglosado (David, 20/12): historia, religión, manuales e infantil/juvenil propios.
+    assert m.book_group([{'id': 'historia'}]) == 'historia' and m.book_group([{'id': 'ensayo'}]) == 'ensayo'
+    assert m.book_group([{'id': 'derecho'}]) == 'manuales' and m.book_group([{'id': 'economia-y-empresa'}]) == 'manuales'
+    assert m.book_group([{'id': 'religion-y-espiritualidad'}]) == 'religion' and m.book_group([{'id': 'desarrollo-personal'}]) == 'crecimiento'
+    assert m.book_group([{'id': 'infantil'}]) == 'infantil' and m.book_group([{'id': 'narrativa-juvenil'}]) == 'juvenil'
+    # Vista por defecto: fuera los grupos aparte, los próximos y los de portada provisional (mismo criterio que el JS).
+    assert set(m.APART_GROUPS) == {'manuales', 'religion', 'infantil', 'juvenil', 'comic'}
+    assert set(m.APART_GROUPS) <= {g for g, _, _ in m.BOOK_GROUPS}
     # Cómic: grupo propio y con prioridad (antes caía en «Ensayo»); también por título si la fuente no lo etiquetó.
     # Ficción con un tema de no ficción es novela; relatos es novela y teatro va con la poesía (09/12).
     assert m.book_group([{'id': 'narrativa'}, {'id': 'tema-poder-y-politica'}]) == 'novela'
     assert m.book_group([{'id': 'ciencia-ficcion'}, {'id': 'historia'}]) == 'novela'
     assert m.book_group([{'id': 'relatos'}]) == 'novela' and m.book_group([{'id': 'teatro'}]) == 'poesia'
-    assert m.book_group([{'id': 'narrativa'}, {'id': 'biografias-y-memorias'}]) == 'ensayo'
+    assert m.book_group([{'id': 'narrativa'}, {'id': 'biografias-y-memorias'}]) == 'historia'
     assert m.book_group([{'id': 'humor'}, {'id': 'ensayo'}]) == 'ensayo'
     assert m.book_group([{'id': 'comic-y-novela-grafica'}, {'id': 'historia'}]) == 'comic'
     assert m.book_group([{'id': 'comic-y-novela-grafica'}, {'id': 'infantil'}]) == 'comic'
@@ -159,7 +167,7 @@ with tempfile.TemporaryDirectory() as tmp:
     # La palabra suelta no es formato (Codex, #1846): infantil de «Manga por Hombro», novela ligera de colección «… Manga».
     assert m.book_group([{'id': 'infantil'}], {'titulo': 'El reino de Manga por Hombro (Busca y encuentra en el castillo)'}) == 'infantil'
     assert m.book_group([{'id': 'fantasia'}], {'titulo': 'Gryphoon (novela ligera)', 'coleccion': 'Kitsune Manga'}) == 'novela'
-    assert m.book_group([{'id': 'historia'}], {'titulo': 'Breve historia del cómic'}) == 'ensayo'
+    assert m.book_group([{'id': 'historia'}], {'titulo': 'Breve historia del cómic'}) == 'historia'
     assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Berserk: manga'}) == 'comic'
     assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Akira (edición en manga)'}) == 'comic'
     assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Astro Royale 1 (Shônen): Universo Manga'}) == 'comic'
