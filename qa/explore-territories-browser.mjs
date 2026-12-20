@@ -79,6 +79,9 @@ try {
       assert(await page.locator('[data-explore-open]').isVisible(), `${width}/${closeWith}: opener must stay reachable`);
       // Continue scrolling while focus is still on the restored opener.
       await page.evaluate(() => window.scrollTo(0, 900));
+      // The 80 ms restore fallback must not yank a reader who already scrolled on.
+      await page.waitForTimeout(150);
+      assert(await page.evaluate(() => window.scrollY > 800), `${width}/${closeWith}: scrolling right after closing is kept (actual ${await page.evaluate(() => window.scrollY)})`);
       await page.waitForFunction(() => document.documentElement.classList.contains('lrb-compact'));
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.waitForFunction(() => !document.documentElement.classList.contains('lrb-compact'), null, { timeout: 2000 });
