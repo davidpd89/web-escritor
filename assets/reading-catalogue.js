@@ -357,8 +357,10 @@ const readingOffers = (() => {
   // Resalta lo buscado en título, autor y editorial como un Ctrl+F (<mark> ya trae el amarillo del navegador).
   const HIT_SELECTOR = 'h3, .catalogue-author, .catalogue-byline';
   const foldChar = ch => { const n = normalize(ch); return n.length === 1 ? n : ch.toLocaleLowerCase('es'); };
-  const markHits = (els, terms) => {
+  // Con erratas («alanna» → «19 libros parecidos») se marca la palabra parecida que trajo el libro (20/12).
+  const markHits = (els, terms, fuzzy = false) => {
     const words = [...new Set(terms.map(([term]) => term).filter(t => t.length >= 2))];
+    const near = fuzzy ? words.map(w => [w, fuzzyMax(w)]).filter(([, max]) => max) : [];
     for (const el of els) {
       for (const old of el.querySelectorAll('mark.catalogue-hit')) old.replaceWith(old.textContent);
       if (!words.length) continue;
@@ -371,6 +373,7 @@ const readingOffers = (() => {
           if (flat.length !== text.length) continue;
           const ranges = [];
           for (const w of words) for (let at = flat.indexOf(w); at >= 0; at = flat.indexOf(w, at + w.length)) ranges.push([at, at + w.length]);
+          if (near.length) for (const m of flat.matchAll(/[\p{L}\p{N}]+/gu)) if (near.some(([w, max]) => nearTerm(w, m[0], max))) ranges.push([m.index, m.index + m[0].length]);
           if (!ranges.length) continue;
           ranges.sort((a, b) => a[0] - b[0]);
           const out = document.createDocumentFragment(); let pos = 0;
@@ -757,7 +760,7 @@ const readingOffers = (() => {
     // Con tarjetas sin HTML, la paginación espera a que se pinten.
     const paint = ++paintJob;
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
-    const highlight = () => { if (grid) markHits(page.map(elementOf), terms); };
+    const highlight = () => { if (grid) markHits(page.map(elementOf), terms, fuzzyQuery === v.q); };
     if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');

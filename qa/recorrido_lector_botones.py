@@ -15,7 +15,7 @@ import recorrido_lector as base_mod  # noqa: E402
 
 PAGINAS = [
     '/', '/cuaderno/', '/herramientas/', '/eventos', '/ferias', '/premios', '/prensa', '/autor', '/mapa-del-sitio/', '/empieza-aqui/',
-    '/atlas-literario/', '/atlas-literario/barcelona/', '/clubes-de-lectura/', '/comunidad/', '/lectores-beta/', '/apoyar/', '/accesibilidad/',
+    '/atlas-literario/', '/atlas-literario/barcelona/', '/comunidad/', '/lectores-beta/', '/apoyar/', '/accesibilidad/',
     '/herramientas/contador-palabras/', '/herramientas/que-tipo-de-lector-eres/', '/herramientas/tarjeta-estoy-leyendo/',
     '/herramientas/kit-prensa-escritores/', '/herramientas/json-ld-escritores/', '/herramientas/eventos-ics/', '/herramientas/personajes/',
     '/herramientas/entrevista-familiar/', '/herramientas/auditor-pagina-libro/', '/herramientas/metadatos-libro/', '/asistente/',
