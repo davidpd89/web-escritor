@@ -70,6 +70,7 @@ CONTENT_GLOBS = (
     'data/reading-pinterest-state.json',
     'data/reading-quarantine.json',
     'data/reading-reglas-por-reparar.json',
+    'data/reading-author-retirements.json',
     'data/reading-works.json',
     'data/reading-texts/*.json',
     'data/reading-author-texts/*.json',

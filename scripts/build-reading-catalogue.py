@@ -1325,9 +1325,11 @@ def title_siblings(data, b):
     def group():
         groups = {}
         for x in published_books(data):
-            groups.setdefault(x['autores'][0] if x.get('autores') else None, []).append(x)
+            groups.setdefault(author_stub(x['autores'][0]) if x.get('autores') else None, []).append(x)
         return groups
-    return cached(data, 'by_lead_author', group).get(b['autores'][0] if b.get('autores') else None, [])
+    # Por la forma corta del primer firmante: dos firmas distintas que se abrevian igual («Departamento de Documentación
+    # Iberley» / «… de Iberley» → «Departamento de…») también pueden chocar (20/12, carga 50567045622).
+    return cached(data, 'by_lead_stub', group).get(author_stub(b['autores'][0]) if b.get('autores') else None, [])
 
 
 def book_title(b, books=()):
@@ -1344,6 +1346,10 @@ def book_title(b, books=()):
     # anteriores: Cuerpo de Profesores…, Neurocomunicación y neuromarketing…, Libros de Cámara del Concejo).
     lead_clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] and b['autores']
                   and x['autores'][0] == b['autores'][0] and x['autores'] != b['autores']}
+    # La forma corta «Departamento de…» es la misma para firmantes distintos que empiezan igual: el corte con ella no puede
+    # repetir el de ninguno (20/12, carga 50567045622: dos «Supuestos prácticos…» de Iberley con el mismo <title>).
+    stub_clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] and b['autores']
+                  and author_stub(x['autores'][0]) == author_stub(b['autores'][0])}
     names = short_titles(b['titulo'])
     # 08/12: el <title> llevaba el paréntesis de colección o campaña de Amazon («(Best Seller | Ficción)») siempre que
     # cupiera. Va primero el título limpio, el del H1, salvo que otra ficha del mismo autor quede con el mismo.
@@ -1370,7 +1376,7 @@ def book_title(b, books=()):
     # se abrevia en vez de perder el autor, que es lo que se busca (la carga apartaba estos libros por «sin autor en el título»).
     stub = ' · ' + author_stub(b['autores'][0])
     cut = b['titulo'][:74-len(stub)].rsplit(' ', 1)[0].rstrip(' -–—:.,')
-    if len(cut) >= 12 and not any(t.startswith(cut.casefold()) for t in clash | lead_clash):
+    if len(cut) >= 12 and not any(t.startswith(cut.casefold()) for t in clash | lead_clash | stub_clash):
         return cut + '…' + stub
     suffix = ' · ' + (b.get('isbn13') or hashlib.sha256(b['id'].encode()).hexdigest()[:8])
     # Con hermanos de título casi idéntico y firma larga, la forma corta del autor acompaña al ISBN: nunca queda sin autor.

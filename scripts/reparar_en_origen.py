@@ -386,10 +386,13 @@ def titulos_de(libros, titulo_de):
     """{id: <title>} de las fichas publicadas. `titulo_de(libro, hermanos)` es builder.book_title; se agrupa por primer
     firmante una vez (la cola «Autor y otros» es común a firmas distintas; por libro sería cuadrático)."""
     publicados = [b for b in libros if b.get('estado') == 'publicado']
+    # Clave: la forma corta del primer firmante (builder.author_stub), como title_siblings: firmas distintas que se
+    # abrevian igual comparten la cola «Departamento de…» (20/12, carga 50567045622).
+    corta = getattr(titulo_de, '__globals__', {}).get('author_stub') or (lambda nombre: nombre)
     firmas = {}
     for b in publicados:
-        firmas.setdefault(b['autores'][0], []).append(b)
-    return {b['id']: titulo_de(b, firmas[b['autores'][0]]) for b in publicados}
+        firmas.setdefault(corta(b['autores'][0]), []).append(b)
+    return {b['id']: titulo_de(b, firmas[corta(b['autores'][0])]) for b in publicados}
 
 
 def titulos_repetidos(titulos):
