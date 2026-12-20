@@ -2,7 +2,6 @@
 
 Usa datos/plantillas reales. No hace peticiones HTTP y no modifica `main`.
 """
-import copy
 import importlib.util
 import unittest
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
@@ -45,8 +44,9 @@ class AffiliateNavigationTest(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         cls.books = builder.validate(cls.data, ROOT)
-        cls.coraline = next(b for b in cls.books if b["id"] == "lib-0001")  # skipcq: PTC-W0063 - test: si falta lib-0001 debe romper
         cls.imported = next(b for b in cls.books if b["id"].startswith("isbn-"))
+        # Segundo libro de la carga, con fecha de publicación (no hay libros hechos a mano).
+        cls.dated = next(b for b in cls.books if b["id"] != cls.imported["id"] and b.get("fecha_publicacion"))
 
     @staticmethod
     def links(html):
@@ -68,22 +68,8 @@ class AffiliateNavigationTest(unittest.TestCase):
         self.assertIn("sponsored", candidate[0]["attrs"]["rel"])
         self.assertIn("tag=davidporto-21", candidate[0]["attrs"]["href"])
 
-    def test_manual_coraline_preserves_verified_direct_link(self):
-        b = self.coraline
-        html = builder.render_book(self.data, b, self.template)
-        cover = [x for x in self.links(html) if x["attrs"].get("aria-label", "").startswith("Comprar en Amazon:")]
-        self.assertEqual(len(cover), 1)
-        href = cover[0]["attrs"]["href"]
-        # Mismo producto que el enlace verificado; el barrido de precios puede traer su detailPageURL (#1101).
-        self.assertEqual(href, builder.amazon_destination(b))
-        self.assertEqual(builder.amazon_asin(href), builder.amazon_asin(b["url_amazon_afiliada"]))
-        self.assertIn("tag=davidporto-21", href)
-        swept = copy.deepcopy(b)
-        swept["formatos_compra"][0]["url"] = b["url_amazon_afiliada"] + "&linkCode=ogi&th=1&psc=1"
-        self.assertEqual(builder.amazon_asin(builder.amazon_destination(swept)), builder.amazon_asin(href))
-
     def test_cards_offer_ficha_and_amazon_separately(self):
-        books = [self.coraline, self.imported]
+        books = [self.dated, self.imported]
         html = builder.render_hub(self.data, books, self.template)
         links = self.links(html)
         for b in books:
@@ -106,10 +92,10 @@ class AffiliateNavigationTest(unittest.TestCase):
         self.assertEqual(builder.age_phrase(''), '')
 
     def test_cards_keep_categories_and_human_readable_edition_metadata(self):
-        books = [self.coraline, self.imported]
+        books = [self.dated, self.imported]
         html = builder.render_hub(self.data, books, self.template)
         self.assertGreaterEqual(html.count('class="catalogue-tags'), 2)
-        self.assertEqual(builder.publication_date_label(self.coraline), "1 de junio de 2009")
+        self.assertRegex(builder.publication_date_label(self.dated), r"^\d{1,2} de [a-záéíóú]+ de \d{4}$")
         self.assertIn('<p class="catalogue-byline" title="', html)  # 14/12: texto completo en title (una línea con puntos suspensivos)
         self.assertNotIn('catalogue-facts', html)
         self.assertIn(self.imported["editorial"], html)

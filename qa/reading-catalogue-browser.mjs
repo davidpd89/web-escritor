@@ -277,19 +277,19 @@ try {
     assert((await visibleIds()).includes(multipleAuthors.id), 'Las comas entre autores no deben impedir la búsqueda');
     await context.close();
   }
-  // Real pilot: same purchase component and optional sections as other books.
+  // Libro real de la carga automática (sin libros hechos a mano): mismo componente de compra que los demás.
   {
     const context = await browser.newContext({ viewport: { width: 390, height: 900 } });
     const page = await context.newPage();
-    await page.goto(`${BASE}/recomendaciones/libros/coraline/`);
+    await page.goto(`${BASE}/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/`);
     assert.match(await page.locator('main h1').innerText(), /^Coraline( · .+)?$/); // homónimo: el H1 añade el autor
     await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     const coverLink = page.locator('.catalogue-cover-panel > a');
-    assert.equal(await coverLink.getAttribute('href'), await page.locator('a[data-purchase-format="tapa-blanda"]').getAttribute('href'));
+    assert((await page.locator('a[data-purchase-format]').evaluateAll(as => as.map(a => a.getAttribute('href')))).includes(await coverLink.getAttribute('href')), 'la portada lleva a uno de los formatos de compra');
     assert.match(await coverLink.getAttribute('rel'), /sponsored/);
     await coverLink.focus();
     assert(await coverLink.evaluate(a => a === document.activeElement));
-    assert.equal(await page.locator('[data-purchase-format]').count(), 4);
+    assert(await page.locator('[data-purchase-format]').count() >= 1);
     assert.equal(await page.locator('audio,[data-catalogue-speak],.catalogue-fragment').count(), 0, 'No non-scalable audio or sample UI');
     const reviews = page.locator('details').filter({ has: page.locator('summary', { hasText: 'Opiniones y referencias externas' }) });
     assert.equal(await reviews.getAttribute('open'), null);
@@ -303,7 +303,7 @@ try {
   for (const width of [320, 390, 768]) {
     const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
     const page = await context.newPage();
-    for (const route of ['/recomendaciones/', '/recomendaciones/libros/coraline/', '/recomendaciones/autores/neil-gaiman/']) {
+    for (const route of ['/recomendaciones/', '/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/', '/recomendaciones/autores/neil-gaiman/']) {
       for (const css of ['html{font-size:200%!important}', '*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}', 'html{font-size:200%!important}*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}']) {
         await page.goto(`${BASE}${route}`);
         await page.addStyleTag({ content: css });

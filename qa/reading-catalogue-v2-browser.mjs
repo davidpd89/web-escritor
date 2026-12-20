@@ -220,7 +220,7 @@ try {
     await openFilters(page);
     assert(await page.locator('[data-filter="desde"]').isVisible());
     await page.screenshot({path:`${out}/hub-${width}.png`,fullPage:true});
-    await page.goto(base+'/recomendaciones/libros/coraline/',{waitUntil:'networkidle'});
+    await page.goto(base+'/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/',{waitUntil:'networkidle'});
     assert.equal(await page.locator('audio,.catalogue-fragment,[data-catalogue-speak]').count(),0);
     assert(await page.locator('.catalogue-book-layout > div > a.catalogue-buy-link').isVisible());
     // «Comprar» en la primera pantalla, sin scroll (D2, ficha tipo Penguin): el botón entero dentro del alto visible.

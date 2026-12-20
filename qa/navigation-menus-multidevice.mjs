@@ -61,7 +61,7 @@ const PAGES = [
   '/clubes-de-lectura/samuel-entre-mundos/', '/autor', '/premios', '/al-otro-lado/', '/cuaderno/',
   '/cuaderno/que-es-el-portal-fantasy/', '/lectores-beta/', '/lectores-beta/enviar-manuscrito/',
   '/recomendaciones/', '/recomendaciones/autores/', '/recomendaciones/autores/stephen-king/',
-  '/recomendaciones/libros/coraline/', '/recomendaciones/editoriales/', '/editoriales/', '/editoriales/minotauro/',
+  '/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/', '/recomendaciones/editoriales/', '/editoriales/', '/editoriales/minotauro/',
   '/metodologia-editorial/', '/atlas-literario/', '/atlas-literario/praga/', '/convocatorias-escritores/',
   '/herramientas/', '/herramientas/manuscrito/', '/herramientas/metadatos-libro/', '/clubes-de-lectura/preparar-sesion/',
   '/recursos/ficha-historia-objeto-heredado/', '/prensa', '/eventos', '/ferias',

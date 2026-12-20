@@ -24,9 +24,10 @@ BOOK = {'id': 'lib-1', 'titulo': 'El volumen del tiempo', 'autores': ['Solvej Ba
 
 class FormatBoxTest(unittest.TestCase):
     def test_trial_line_is_inside_formats_before_the_purchase_button(self):
-        # lib-0001: render de ficha completa sin requerir todas las portadas del checkout.
+        # Libro real de la carga sin ebook: render de ficha completa sin requerir todas las portadas del checkout.
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        original = next(b for b in data['libros'] if b['id'] == 'lib-0001')
+        original = next(b for b in data['libros'] if b['estado'] == 'publicado'
+                        and not any(f.get('formato') == 'ebook' for f in b.get('formatos_compra', [])))
         book = {**original, 'formatos_compra': [*original.get('formatos_compra', []), {
             'formato': 'ebook', 'url': URL, 'precio_centimos': 999}]}
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
