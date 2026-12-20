@@ -216,6 +216,40 @@ class FormatBoxTest(unittest.TestCase):
             self.assertEqual(m.audible_trial_url({'url': url}, 'davidporto-21'),
                              m.AUDIBLE_TRIAL + '&tag=davidporto-21', url)
 
+    def test_every_amazon_link_in_every_format_combination_keeps_tag_and_promotion_codes(self):
+        # 20/12 (David): todo enlace con davidporto-21; Audible con el actionCode de la promoción (bonus 10/15 €);
+        # Kindle Unlimited por su página de alta (3 €); el actionCode nunca en papel ni Kindle; el precio del
+        # audiolibro sigue en su /dp (el precio mostrado es el de destino) y la prueba va a mfpdp/<ASIN>.
+        import itertools
+        asins = {'tapa-dura': '84339290AA', 'tapa-blanda': '8433929000', 'ebook': 'B0TEST1234', 'audiolibro': 'B0AUDIO123'}
+        checked = 0
+        for present in itertools.product((None, 'sin-precio', 'con-precio'), repeat=4):
+            formats = [{'formato': f, 'url': URL.replace('B0TEST1234', asins[f]), **({'precio_centimos': 1500} if state == 'con-precio' else {})}
+                       for f, state in zip(asins, present) if state]
+            book = {**BOOK, 'formatos_compra': formats, 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788433929000&tag=davidporto-21'}
+            for compact in (False, True):
+                html = m.format_box(book, compact=compact).replace('&amp;', '&')
+                for href in re.findall(r'href="([^"]+)"', html):
+                    u = urlparse(href)
+                    if u.hostname != 'www.amazon.es':
+                        continue
+                    checked += 1
+                    q = parse_qs(u.query)
+                    self.assertEqual(q.get('tag'), ['davidporto-21'], href)
+                    if u.path.startswith('/hz/audible/'):
+                        self.assertEqual(q.get('actionCode'), ['AMSTM1450129210001'], href)
+                        self.assertIn(u.path, ('/hz/audible/mlp/mdp/discovery', '/hz/audible/mlp/mfpdp/B0AUDIO123'), href)
+                    else:
+                        self.assertNotIn('actionCode', q, href)
+                    if u.path.startswith('/kindle-dbs/'):
+                        self.assertEqual(u.path, '/kindle-dbs/hz/signup', href)
+                audio = dict(zip(asins, present))['audiolibro']
+                if audio == 'con-precio':
+                    self.assertIn('data-purchase-format="audiolibro" href="https://www.amazon.es/dp/B0AUDIO123?', html)
+                    if not compact:
+                        self.assertIn('/hz/audible/mlp/mfpdp/B0AUDIO123?actionCode=AMSTM1450129210001&tag=davidporto-21', html)
+        self.assertGreater(checked, 300)
+
     def test_card_byline_keeps_the_full_text_in_title(self):
         book = {**BOOK, 'editorial': 'Editorial con un nombre larguísimo', 'numero_paginas': 321}
         self.assertIn('title="Editorial con un nombre larguísimo · 321 páginas"', m.byline(book))
