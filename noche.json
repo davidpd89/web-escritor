@@ -1,41 +1,17 @@
 {
- "dia": "2026-12-19",
+ "dia": "2026-12-20",
  "intentos": [
   {
-   "run": 50417350574,
+   "run": 50558766153,
    "intento": 1,
-   "sha": "5b7a00a6ec72cc1565f388f0e5784db3f283390e",
+   "sha": "b7cc32cd2e262ee8efad5f65b4cb874cf3668672",
    "motivo": "respaldo",
-   "inicio": "2026-12-19T00:33:10Z",
-   "fin": "2026-12-19T00:33:31Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "main rojo: tests/test-pagefind-artifact-corruption.py, tests/test_barrido_precios_plazo.py",
-   "codigo": "ab1cbc81f0025534a151810e05c6b2c90da60811"
-  },
-  {
-   "run": 50427799769,
-   "intento": 1,
-   "sha": "27842f6fac50584cbf8d1a354ce12b19c29d9093",
-   "motivo": "respaldo",
-   "inicio": "2026-12-19T02:39:15Z",
-   "fin": "2026-12-19T06:19:36Z",
-   "resultado": "aplazado",
+   "inicio": "2026-12-20T00:45:09Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "c777aeb611f5c3c8ea356653c0594b606a121382"
-  },
-  {
-   "run": 50456338905,
-   "intento": 1,
-   "sha": "a468729789003437247b07a161e36e5196afbc15",
-   "motivo": "manual",
-   "inicio": "2026-12-19T07:35:38Z",
-   "fin": "2026-12-19T11:25:35Z",
-   "resultado": "aplazado",
-   "clase": null,
-   "firma": null,
-   "codigo": "ef458196cf6f9fc567c47bd9b1edecc2e144f77c"
+   "codigo": "5bdfc7d7756429dbe7e32a83394db64093af772f"
   }
  ]
 }
