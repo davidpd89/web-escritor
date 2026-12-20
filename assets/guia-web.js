@@ -16,7 +16,7 @@
   const DRIVER_JS = '/assets/vendor/driver/driver.js.iife.js?v=1';
   const DRIVER_CSS = '/assets/vendor/driver/driver.css?v=1';
   // Estilos en fichero aparte: el CSP (style-src 'self') bloquea un <style> inyectado.
-  const GUIA_CSS = '/assets/guia-web.css?v=2';
+  const GUIA_CSS = '/assets/guia-web.css?v=3';
   // Promesa que se cumple cuando la hoja ya se aplica (o falla): quien mide posiciones espera a tener estilos.
   const enlazarCss = (href) => {
     let link = document.querySelector(`link[href="${href}"]`);
