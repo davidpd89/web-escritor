@@ -1819,29 +1819,6 @@ def amazon_es(link):
     return link + ('&' if '?' in link else '?') + 'language=es_ES'
 
 
-SEARCH_INDEX = {'ebook': 'digital-text', 'audiolibro': 'audible', 'tapa-dura': 'stripbooks', 'tapa-blanda': 'stripbooks'}
-
-
-@functools.lru_cache(maxsize=None)
-def _search_query(raw, words):
-    """(k, tag) ya codificados como los deja urlencode; None sin etiqueta. Se calcula una vez por libro, no por formato."""
-    tag = (parse_qs(urlparse(raw).query).get('tag') or [''])[0]
-    return (quote_plus(words), quote_plus(tag)) if tag else None
-
-
-# Texto discreto del enlace de un formato sin precio comprobado (antes un «Buscar» suelto): el nombre de la tienda.
-MISSING_LABEL = {'ebook': 'En Kindle', 'audiolibro': 'En Audible', 'tapa-dura': 'En Amazon', 'tapa-blanda': 'En Amazon'}
-
-
-def amazon_format_search(b, f):
-    """Búsqueda etiquetada por título y autor en la sección del formato: no se afirma que exista ni que falte."""
-    words = ' '.join([b.get('titulo', '')] + list(b.get('autores', [])[:1])).strip()
-    parts = _search_query(b.get('amazon_busqueda_isbn') or '', words)
-    if not parts:
-        return None
-    return f'https://www.amazon.es/s?k={parts[0]}&i={quote_plus(SEARCH_INDEX[f])}&tag={parts[1]}'
-
-
 # Bonus fijo del plan de Afiliados (ratePlan y afiliados.amazon.es/promotion/audible, 20/12/2026): 10 € por alta en
 # la prueba gratis de Audible y 15 € por suscripción de quien ya la tuvo, una sola vez, si se registra en la sesión de
 # 24 h abierta por un enlace de estas páginas. General: mdp/discovery (Amazon la redirige a membership/plus y conserva
@@ -1934,8 +1911,9 @@ def book_tag(b, by_format):
     return ''
 
 
-def card_trial_cell(f, tag):
+def card_trial_cell(f, tag, where='tarjeta'):
     name, base, gc = CARD_TRIALS[f]
+    gc = gc.replace('-tarjeta', '-' + where)
     return (f'<li><a class="catalogue-format is-trial" data-trial-format="{f}" data-gc="{gc}" href="{esc(base + quote_plus(tag))}" '
             f'target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{name}</span> <strong>Prueba gratis</strong>'
             f'<span class="sr-only"> (suscripción de Amazon que se renueva de pago; otra pestaña)</span></a></li>')
@@ -1974,16 +1952,13 @@ def format_box(b, compact=False, anchor=None, trial=True):
             badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
             cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} en Amazon (otra pestaña)</span></a></li>')
-        elif compact:
-            # En la tarjeta, Kindle y audiolibro sin precio comprobado ofrecen la prueba del servicio (15/12, David);
-            # las tapas sin precio no ocupan hueco (14/12).
-            if f in CARD_TRIALS and (tag := book_tag(b, by_format)):
-                cells.append(card_trial_cell(f, tag))
-            continue
-        elif (search := amazon_format_search(b, f)):
-            cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{MISSING_LABEL[f]}</strong><span class="sr-only">, sin precio comprobado (otra pestaña)</span></a></li>')
         else:
-            cells.append(f'<li><span class="catalogue-format is-missing" data-missing-format="{f}"><span>{FORMATS[f]}</span> <strong aria-hidden="true">—</strong><span class="sr-only">: sin precio comprobado en Amazon</span></span></li>')
+            # Tarjeta y ficha igual: Kindle y audiolibro sin precio comprobado ofrecen la prueba del servicio (15/12,
+            # David); las tapas sin precio no ocupan hueco (14/12). La ficha llevaba antes a una búsqueda genérica de
+            # Amazon por título en la sección del formato (David, 20/12: «no has transferido el funcionamiento»).
+            if f in CARD_TRIALS and (tag := book_tag(b, by_format)):
+                cells.append(card_trial_cell(f, tag, 'tarjeta' if compact else 'casilla-sin-formato-ficha'))
+            continue
     if compact:
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
