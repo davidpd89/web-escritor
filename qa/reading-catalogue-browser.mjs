@@ -292,11 +292,13 @@ try {
     assert(await page.locator('[data-purchase-format]').count() >= 1);
     assert.equal(await page.locator('audio,[data-catalogue-speak],.catalogue-fragment').count(), 0, 'No non-scalable audio or sample UI');
     const reviews = page.locator('details').filter({ has: page.locator('summary', { hasText: 'Opiniones y referencias externas' }) });
-    assert.equal(await reviews.getAttribute('open'), null);
-    await reviews.locator('summary').click();
-    assert(await reviews.locator('a').first().isVisible());
+    if (await reviews.count()) { // solo las fichas con opiniones lo tienen: cerrado de inicio y abre al pulsar
+      assert.equal(await reviews.getAttribute('open'), null);
+      await reviews.locator('summary').click();
+      assert(await reviews.locator('a').first().isVisible());
+    }
     assert(!/Voz sintética|Esta comprobación no implica|compras adscritas/.test(await page.locator('main').innerText()));
-    await page.screenshot({ path: `${OUT}/coraline-mobile.png`, fullPage: true });
+    await page.screenshot({ path: `${OUT}/ficha-mobile.png`, fullPage: true });
     await context.close();
   }
   // Large text and custom spacing must preserve all content on narrow screens.
