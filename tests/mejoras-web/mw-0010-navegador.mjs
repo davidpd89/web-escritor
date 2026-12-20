@@ -58,7 +58,7 @@ try {
     }
   });
 
-  await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+  await page.goto(`${ORIGIN}/david-porto-diaz/`, { waitUntil: 'load' });
   await page.waitForFunction(() =>
     document.documentElement.dataset.homeEditorialV3 === 'true'
   );

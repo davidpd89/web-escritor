@@ -64,7 +64,7 @@ async function assertGeneralFlow(context, spec) {
   await page.close();
 }
 
-const browser = await chromium.launch({ headless: true });
+const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 try {
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
 
@@ -110,7 +110,7 @@ try {
   // guards against that wiring regressing again.
   {
     const { page, requests } = await pageWithWorker(context);
-    const response = await page.goto(`${ORIGIN}/`, { waitUntil: 'networkidle' });
+    const response = await page.goto(`${ORIGIN}/david-porto-diaz/`, { waitUntil: 'networkidle' });
     assert.ok(response?.ok(), 'Home: page must load');
     // The intro overlay (video + "Entrar") covers the whole page until
     // dismissed -- same wait pattern as qa/home-map-interaction.mjs, needed

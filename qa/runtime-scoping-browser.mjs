@@ -238,7 +238,7 @@ try {
   {
     const context = await browser.newContext();
     const page = await context.newPage();
-    await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+    await page.goto(`${ORIGIN}/david-porto-diaz/`, { waitUntil: 'load' });
     await page.locator('.back-to-top').waitFor({ state: 'attached' });
     assert.equal(await page.locator('.back-to-top').count(), 1, 'Home V3 debe tener una sola instancia de volver arriba');
     await context.close();

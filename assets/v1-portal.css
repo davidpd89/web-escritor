@@ -204,6 +204,11 @@ html.v1 .portal__ayuda a{
 /* Menú de caminos: tres bloques en lugar de los seis territorios. */
 html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list{justify-content:center;gap:clamp(1.5rem,4vw,3.5rem)}
 html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list>li>a{font-size:.8rem;letter-spacing:.08em}
+/* Reflow (WCAG 1.4.10, zoom 400 % + espaciado): las tres entradas envuelven
+   en lugar de salirse; a tamaño normal caben y no cambia nada. */
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list{flex-wrap:wrap;row-gap:0}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list>li{min-width:0;max-width:100%}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list>li>a{white-space:normal;overflow-wrap:anywhere;text-align:center}
 html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item.is-camino>a{color:#1d4f96;box-shadow:inset 0 -2px 0 #b8860b}
 /* Los tres paneles miden lo mismo y salen centrados bajo el menú (no bajo
    cada entrada): el <li> es estático y la lista es la referencia. */
