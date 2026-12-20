@@ -2711,8 +2711,8 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
         if fmt:
             meta = FORMAT_PAGES[fmt]
             title = meta['title'] + ' | David Porto Díaz'
-            description = (f'{len(pool):,}'.replace(',', '.') + ' libros recomendados en ' + meta['thing'] + ' con precio en Amazon: novedades y próximos lanzamientos, '
-                           'con filtros de género, edad y precio. ' + ('Prueba Kindle Unlimited gratis o compra cada libro directamente.' if fmt == 'ebook' else 'Prueba Audible gratis o compra cada audiolibro directamente.'))
+            description = (f'{len(pool):,}'.replace(',', '.') + ' libros en ' + meta['thing'] + ' con precio en Amazon: novedades y próximos lanzamientos. '
+                           + ('Prueba Kindle Unlimited gratis o compra cada libro directamente.' if fmt == 'ebook' else 'Prueba Audible gratis o compra cada audiolibro directamente.'))
             page = page.replace('<h1>Catálogo</h1>', f'<h1>{esc(meta["heading"])}</h1>')
             page = page.replace('<li aria-current="page">Libros recomendados</li>', f'<li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">{esc(meta["name"])}</li>')
         else:
