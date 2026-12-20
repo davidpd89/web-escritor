@@ -44,20 +44,29 @@ class FormatBoxTest(unittest.TestCase):
         audio = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]}
         box = m.format_box(audio)
-        self.assertIn('data-gc="audible-prueba-ficha"', box)
+        # 20/12 (máximo bonus): la casilla del audiolibro es la prueba de Audible de ese título; la compra, línea aparte.
+        self.assertIn('data-gc="audible-prueba-casilla-ficha"', box)
+        self.assertIn('data-gc="audiolibro-compra-ficha"', box)
+        self.assertIn('>Comprar el audiolibro por 19,99 €<', box)
+        self.assertIn('href="https://www.amazon.es/dp/B0AUDIO123?tag=davidporto-21', box)
+        self.assertIn('Escúchalo con Audible', box)
         # 20/12: plantilla oficial por audiolibro (mfpdp/<ASIN>), el alta desde ese libro cobra el bonus.
         self.assertIn('href="https://www.amazon.es/hz/audible/mlp/mfpdp/B0AUDIO123?actionCode=AMSTM1450129210001&amp;tag=davidporto-21"', box)
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', box)
-        self.assertNotIn('audible-prueba-ficha', m.format_box(audio, compact=True))
+        card = m.format_box(audio, compact=True)
+        self.assertIn('data-gc="audible-prueba-casilla-tarjeta"', card)
+        self.assertIn('>Prueba Audible<', card)
+        self.assertNotIn('audiolibro-compra-ficha', card)
         no_price = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123')}]}
-        self.assertNotIn('audible-prueba-ficha', m.format_box(no_price))
+        self.assertNotIn('audible-prueba', m.format_box(no_price))
+        self.assertNotIn('mfpdp', m.format_box(no_price))
 
     def test_kindle_unlimited_trial_only_with_a_checked_kindle_and_notice(self):
         box = m.format_box(BOOK)
         self.assertIn('href="https://www.amazon.es/kindle-dbs/hz/signup?tag=davidporto-21"', box)
         self.assertIn('data-gc="kindle-unlimited-prueba-ficha"', box)
-        self.assertIn('>Prueba Kindle Unlimited<', box)
+        self.assertIn('>Prueba Kindle Unlimited gratis<', box)
         self.assertNotIn('Prueba Audible', box)
         self.assertIn('se renuevan de pago', box)
         self.assertIn('Enlaces de afiliado', box)
@@ -66,8 +75,9 @@ class FormatBoxTest(unittest.TestCase):
         self.assertNotIn('kindle-unlimited-prueba-ficha', m.format_box(no_kindle))
         both = m.format_box({**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]})
-        self.assertIn('>Prueba Audible<', both)
+        self.assertIn('Escúchalo con Audible', both)
         self.assertEqual(both.count('rel="sponsored nofollow noopener noreferrer"'), 5)
+        self.assertEqual(both.count('tag=davidporto-21'), 5)
 
     def test_four_formats_always_in_the_same_order_with_price_or_cross(self):
         box = m.format_box(BOOK)
@@ -245,9 +255,11 @@ class FormatBoxTest(unittest.TestCase):
                         self.assertEqual(u.path, '/kindle-dbs/hz/signup', href)
                 audio = dict(zip(asins, present))['audiolibro']
                 if audio == 'con-precio':
-                    self.assertIn('data-purchase-format="audiolibro" href="https://www.amazon.es/dp/B0AUDIO123?', html)
+                    # La casilla abre la prueba de Audible del título (tarjeta y ficha); la ficha añade la compra directa.
+                    self.assertIn('data-purchase-format="audiolibro" data-gc="audible-prueba-casilla-' + ('tarjeta' if compact else 'ficha')
+                                  + '" href="https://www.amazon.es/hz/audible/mlp/mfpdp/B0AUDIO123?actionCode=AMSTM1450129210001&tag=davidporto-21"', html)
                     if not compact:
-                        self.assertIn('/hz/audible/mlp/mfpdp/B0AUDIO123?actionCode=AMSTM1450129210001&tag=davidporto-21', html)
+                        self.assertIn('href="https://www.amazon.es/dp/B0AUDIO123?tag=davidporto-21', html)
         self.assertGreater(checked, 300)
 
     def test_card_byline_keeps_the_full_text_in_title(self):

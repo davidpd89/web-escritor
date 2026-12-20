@@ -1873,16 +1873,19 @@ def _trial_tag(o):
 
 
 def trial_links(b, by_format):
-    """Enlaces secundarios, discretos, bajo los formatos: «Prueba Kindle Unlimited» solo si el libro tiene versión
-    Kindle y «Prueba Audible» solo si su audiolibro está comprobado (con precio). Llevan la etiqueta de afiliado de los
-    enlaces de compra del propio libro; sin etiqueta no se ofrece nada. El aviso dice que son pruebas que se renuevan."""
+    """Líneas secundarias, discretas, bajo los formatos de la ficha (20/12, plan de máximo bonus):
+    - «Prueba Kindle Unlimited gratis» si el libro tiene Kindle con precio (3 € por alta; la casilla Kindle sigue
+      siendo la compra, 5 %). Se nombra el servicio, no se afirma que este libro esté en Kindle Unlimited.
+    - «Comprar el audiolibro por X €» si su audiolibro tiene precio: la casilla del audiolibro ya lleva a la prueba
+      de Audible de ese título (10-15 €), y esta línea deja la compra directa a quien ya es socio.
+    Llevan la etiqueta de afiliado de los enlaces del propio libro; sin etiqueta no se ofrece nada."""
     links = []
     ebook, audio = by_format.get('ebook'), by_format.get('audiolibro')
     if ebook and ebook.get('precio_centimos') and _trial_tag(ebook):
         links.append(('kindle-unlimited-prueba-ficha', KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(_trial_tag(ebook)),
-                      'Prueba Kindle Unlimited'))
+                      'Prueba Kindle Unlimited gratis'))
     if audio and audio.get('precio_centimos') and _trial_tag(audio):
-        links.append(('audible-prueba-ficha', audible_trial_url(audio, _trial_tag(audio)), 'Prueba Audible'))
+        links.append(('audiolibro-compra-ficha', amazon_es(audio['url']), 'Comprar el audiolibro por ' + money(audio['precio_centimos'])))
     if not links:
         return ''
     anchors = ' · '.join('<a href="' + esc(href) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" '
@@ -1957,7 +1960,14 @@ def format_box(b, compact=False, anchor=None, trial=True):
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
-        if o:
+        if o and f == 'audiolibro' and o.get('precio_centimos') and (atag := _trial_tag(o)):
+            # Audiolibro comprobado: la casilla abre la prueba de Audible de este título (mfpdp, bonus de 10-15 € frente
+            # al 5 % de la compra). El precio sigue a la vista para el lector de pantalla y, en la ficha, en la línea
+            # «Comprar el audiolibro por X €» de trial_links.
+            label = 'Prueba Audible' if compact else 'Escúchalo con Audible'
+            where = 'tarjeta' if compact else 'ficha'
+            cells.append(f'<li><a class="catalogue-format is-trial{" is-primary" if f == main else ""}" data-purchase-format="audiolibro" data-gc="audible-prueba-casilla-{where}" href="{esc(audible_trial_url(o, atag))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{label}</strong><span class="sr-only">: prueba gratuita de Audible que después se renueva de pago; el audiolibro cuesta {money(o["precio_centimos"])} en Amazon (otra pestaña)</span></a></li>')
+        elif o:
             price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver precio'
             found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
             # Porcentaje rojo junto al precio; el navegador lo muestra solo si la comprobación sigue vigente.
@@ -2151,6 +2161,7 @@ def render_llms_index(data, books, authors, publishers, parts=None):
              f'- Autores del catálogo ({len(authors)}): {SITE}/recomendaciones/autores/',
              f'- Editoriales del catálogo ({len(publishers)}): {SITE}/recomendaciones/editoriales/',
              f'- Libros que salen esta semana en España, por día: {SITE}{WEEK_URL}',
+             *(f'- {FORMAT_PAGES[f]["h1"]}: {SITE}{FORMAT_PAGES[f]["url"]}' for f in FORMAT_PAGES if format_page_books(books, f)),
              *([f'- Novedades y próximos lanzamientos por género ({len(hubs)}): {SITE}{GENRES_BASE}'] if (hubs := genre_hubs(data, books)) else []),
              *(f'  - {c["nombre"]} ({len(selected)}): {SITE}{genre_url(c)}' for c, selected in hubs),
              f'- Política de recomendaciones: {SITE}/recomendaciones/politica-de-recomendaciones/', '',
@@ -2618,13 +2629,15 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<select hidden aria-label="Vista del catálogo" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>'
-    # Vistas del catálogo como enlaces (no tabs ARIA, patrón GOV.UK Service Navigation): filtran con JS y conservan los demás filtros;
-    # sin JS no filtran, por eso la barra queda oculta hasta que el catálogo está listo. La barra salta de línea, no se desplaza.
+    # Barra de vistas (20/12, David): un conmutador «Incluir próximamente» (role=switch sobre un enlace con hash: el JS
+    # alterna publicados ↔ todos y conserva los demás filtros) y los accesos a las páginas de Kindle y audiolibros, que
+    # son páginas propias indexables. Novedades y próximos siguen como enlaces profundos (#estado=…) del select oculto.
+    # Sin JS el conmutador no filtra: la barra queda oculta hasta que el catálogo está listo.
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
-             '<a href="#" data-catalogue-view="publicados" aria-current="true">Ya publicados</a>'
-             '<a href="#estado=novedades" data-catalogue-view="novedades" aria-label="Novedades · 7 días" title="Publicados en los últimos 7 días">Novedades<span class="catalogue-views__long"> · 7 días</span></a>'
-             '<a href="#estado=proximos" data-catalogue-view="proximos">Próximamente</a>'
-             '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>')
+             '<a href="#estado=todos" role="switch" aria-checked="false" data-catalogue-view="todos" data-catalogue-toggle '
+             'title="Añade los libros que todavía no han salido"><span class="catalogue-views__switch" aria-hidden="true"></span>Incluir próximamente</a>'
+             f'<a href="{FORMAT_PAGES["ebook"]["url"]}" data-gc="vista-kindle">Kindle</a>'
+             f'<a href="{FORMAT_PAGES["audiolibro"]["url"]}" data-gc="vista-audiolibros">Audiolibros</a></nav>')
     # Sin enlace «Ver los próximos»: la pestaña «Próximamente» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
     upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'
@@ -4362,6 +4375,131 @@ def render_week_page(books, data, template, hubs):
     return page.replace('</head>', feed + '\n</head>', 1)
 
 
+# Páginas por formato (20/12): todo el catálogo con Kindle o audiolibro comprobado, para quien solo lee en Kindle o
+# solo escucha. Cada libro enlaza el formato de la página (no el principal de la ficha): en Kindle, la compra (5 %);
+# en audiolibros, la prueba de Audible desde ese título (10-15 € por alta) y, debajo, la compra directa para socios.
+FORMAT_PAGES = {
+    'ebook': {'url': '/recomendaciones/kindle/', 'name': 'Kindle', 'title': 'Libros en Kindle',
+              'h1': 'Libros en Kindle: novedades y próximos lanzamientos', 'eyebrow': 'Kindle · Libros recomendados',
+              'thing': 'ebook Kindle', 'slug': 'kindle'},
+    'audiolibro': {'url': '/recomendaciones/audiolibros/', 'name': 'Audiolibros', 'title': 'Audiolibros',
+                   'h1': 'Audiolibros: novedades y próximos lanzamientos', 'eyebrow': 'Audiolibros · Libros recomendados',
+                   'thing': 'audiolibro', 'slug': 'audiolibros'},
+}
+FORMAT_PAGE_LIMIT = 24  # libros por sección; el resto, en el catálogo filtrado por formato
+
+
+def format_offer(b, f):
+    """Oferta de ese formato que se enlaza: con precio, o la de la propia edición; None si el libro no la tiene."""
+    return next((o for o in purchase_formats(b) if o.get('formato') == f and o.get('url')), None)
+
+
+def format_page_books(books, f):
+    return [b for b in books if format_offer(b, f)]
+
+
+def _format_action(b, f, o, upcoming):
+    title = display_title(b['titulo'])
+    attrs = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
+    tag = _trial_tag(o)
+    if f == 'audiolibro' and o.get('precio_centimos') and tag and not upcoming:
+        price = money(o['precio_centimos'])
+        return ('<p class="catalogue-list-actions"><a class="catalogue-list-buy" data-purchase-format="audiolibro" data-gc="audible-prueba-pagina-libro" href="' + esc(audible_trial_url(o, tag)) + '"' + attrs
+                + ' aria-label="Escuchar «' + esc(title) + '» con la prueba gratis de Audible (otra pestaña)">Escúchalo con Audible <span aria-hidden="true">↗</span></a>'
+                + '<a class="catalogue-list-ficha" data-gc="audiolibro-compra-pagina-libro" href="' + esc(amazon_es(o['url'])) + '"' + attrs
+                + ' aria-label="Comprar el audiolibro «' + esc(title) + '» por ' + price + ' (otra pestaña)">Comprar por ' + price + '</a></p>')
+    label = FORMAT_PAGES[f]['name'] if f == 'ebook' else 'Audiolibro'
+    text = (label + ' · ' + money(o['precio_centimos']) + ' en Amazon') if o.get('precio_centimos') and not upcoming else ('Ver ' + label.lower() + ' en Amazon')
+    return ('<p class="catalogue-list-actions"><a class="catalogue-list-buy" data-purchase-format="' + f + '" data-gc="' + FORMAT_PAGES[f]['slug'] + '-compra-pagina-libro" href="' + esc(amazon_es(o['url'])) + '"' + attrs
+            + ' aria-label="' + esc(text) + ': «' + esc(title) + '» (otra pestaña)">' + esc(text) + ' <span aria-hidden="true">↗</span></a></p>')
+
+
+def _format_items(selected, f, anchor):
+    """Libro en una página de formato: portada y título abren la ficha propia; el botón, el formato de la página."""
+    items = ''
+    for b in selected:
+        o = format_offer(b, f)
+        upcoming = b.get('fecha_publicacion', '') > anchor
+        metadata = ' · '.join(str(v) for v in (', '.join(b['autores']), publication_date_label(b), b.get('editorial')) if v)
+        items += ('<li><a href="' + url(b) + '">' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span></a><p>' + esc(metadata) + '</p>'
+                  + _format_action(b, f, o, upcoming) + '</li>')
+    return items
+
+
+def format_trial_block(f):
+    tag = AUTHOR_TAG
+    if f == 'audiolibro':
+        href, gc, text = AUDIBLE_TRIAL + '&tag=' + quote_plus(tag), 'audible-prueba-pagina', 'Prueba Audible gratis'
+        lead = 'Con la prueba de Audible escuchas el primer audiolibro sin pagar; cada libro de esta página abre su prueba desde ese título.'
+    else:
+        href, gc, text = KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(tag), 'kindle-unlimited-prueba-pagina', 'Prueba Kindle Unlimited gratis'
+        lead = 'Kindle Unlimited da acceso a una parte del catálogo Kindle mientras dure la suscripción; no todos los libros de esta página están incluidos.'
+    return ('<section class="catalogue-format-trial" aria-labelledby="format-trial"><h2 id="format-trial">' + text + '</h2><p>' + esc(lead) + '</p>'
+            '<p><a class="text-action" href="' + esc(href) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="' + gc + '">' + text
+            + ' <span aria-hidden="true">↗</span><span class="sr-only"> (otra pestaña)</span></a></p><p><small>' + esc(TRIAL_NOTICE) + '</small></p></section>')
+
+
+def render_format_page(f, books, data, template):
+    """Página indexable de un formato (Kindle o audiolibros): próximos lanzamientos, recién publicados y autores."""
+    anchor = data_anchor(books)
+    selected = format_page_books(books, f)
+    if not anchor or not selected:
+        return None
+    meta = FORMAT_PAGES[f]
+    canonical = SITE + meta['url']
+    dated = [b for b in selected if b.get('fecha_publicacion')]
+    upcoming = sorted((b for b in dated if b['fecha_publicacion'] > anchor), key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold(), b['id']))
+    published = sorted((b for b in dated if b['fecha_publicacion'] <= anchor), key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold(), b['id']), reverse=True)
+    priced = sum(1 for b in selected if (format_offer(b, f) or {}).get('precio_centimos'))
+    per_author = {}
+    for b in selected:
+        for name in b['autores']:
+            if name not in COLLECTIVE_AUTHORS:
+                per_author[name] = per_author.get(name, 0) + 1
+    top_authors = sorted(per_author.items(), key=lambda kv: (-kv[1], kv[0].casefold()))[:12]
+    filtered = '/recomendaciones/#formato=' + f + '&estado=todos'
+    summary = (str(len(selected)) + (' libro' if len(selected) == 1 else ' libros') + ' del catálogo en ' + ('Kindle' if f == 'ebook' else 'audiolibro')
+               + (', ' + str(priced) + ' con precio comprobado en Amazon' if priced else '')
+               + (' y ' + str(len(upcoming)) + ' por salir' if upcoming else '') + ': próximos lanzamientos, recién publicados y autores.')
+    shown_up, shown_pub = upcoming[:FORMAT_PAGE_LIMIT], published[:FORMAT_PAGE_LIMIT]
+    sections = ''
+    if shown_up:
+        sections += ('<section aria-labelledby="format-upcoming"><h2 id="format-upcoming">Próximamente en ' + esc(meta['name'].lower() if f == 'audiolibro' else meta['name']) + '</h2>'
+                     '<ul class="catalogue-author-books">' + _format_items(shown_up, f, anchor) + '</ul></section>')
+    if shown_pub:
+        sections += ('<section aria-labelledby="format-published"><h2 id="format-published">Recién publicados</h2>'
+                     '<ul class="catalogue-author-books">' + _format_items(shown_pub, f, anchor) + '</ul></section>')
+    sections += ('<p class="catalogue-end"><a class="text-action" href="' + esc(filtered) + '">Ver los ' + str(len(selected)) + ' libros en ' + esc(meta['thing'])
+                 + ' con filtros de género, edad y precio</a></p>')
+    if top_authors:
+        sections += ('<section aria-labelledby="format-authors"><h2 id="format-authors">Autores con más libros en ' + esc(meta['thing']) + '</h2><p>'
+                     + ' · '.join(esc(n) + ' (' + str(c) + ')' for n, c in top_authors) + '</p></section>')
+    faq = [('¿Qué ' + ('libros hay en Kindle' if f == 'ebook' else 'audiolibros hay') + ' en el catálogo?',
+            summary + (' Por ejemplo: ' + '; '.join('«' + display_title(b['titulo']) + '», de ' + ', '.join(b['autores']) for b in (shown_pub or shown_up)[:3]) + '.' if (shown_pub or shown_up) else ''))]
+    if upcoming:
+        faq.append(('¿Qué ' + ('ebooks' if f == 'ebook' else 'audiolibros') + ' salen próximamente?',
+                    '; '.join('«' + display_title(b['titulo']) + '» (' + publication_date_label(b) + ')' for b in upcoming[:3]) + '.'))
+    if f == 'audiolibro':
+        faq.append(('¿Puedo escuchar un audiolibro gratis?', 'Sí, con la prueba gratuita de Audible, que después se renueva de pago hasta que la canceles.'))
+    else:
+        faq.append(('¿Están estos libros en Kindle Unlimited?', 'Algunos sí y otros no: el enlace de cada libro lleva a su ficha en Amazon, donde se indica si está incluido.'))
+    faq_html = '<section aria-labelledby="format-faq"><h2 id="format-faq">Preguntas frecuentes</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
+    other = 'audiolibro' if f == 'ebook' else 'ebook'
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">' + esc(meta['name']) + '</li></ol></nav>'
+            '<header class="catalogue-author-hero"><p class="eyebrow">' + esc(meta['eyebrow']) + '</p><h1>' + esc(meta['h1']) + '</h1><p>' + esc(summary) + '</p></header>'
+            + format_trial_block(f) + sections + faq_html
+            + '<div class="catalogue-end"><a class="text-action" href="' + FORMAT_PAGES[other]['url'] + '">' + esc(FORMAT_PAGES[other]['name']) + '</a> · <a class="text-action" href="' + WEEK_URL + '">Novedades de la semana</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    shown = shown_up + shown_pub
+    item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': meta['title'], 'numberOfItems': len(shown),
+                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(shown)]}
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': meta['h1'], 'description': summary,
+         'inLanguage': 'es', 'dateModified': min(genre_modified(selected, anchor), anchor), 'mainEntity': {'@id': canonical + '#lista'}},
+        item_list,
+        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (meta['name'], meta['url'])])]}
+    return render_detail_page(template, main, canonical, meta['h1'] + ' | David Porto Díaz', summary, schema, (shown or selected)[0])
+
+
 def first_sentence(text, limit=160):
     sentence = re.split(r'(?<=[.!?])\s+', text, 1)[0]
     return sentence if len(sentence) <= limit else sentence[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:') + '…'
@@ -4909,7 +5047,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, genre
     if publisher_links:
         block += '<details class="directory-reading-books"><summary>Ver editoriales del catálogo</summary><ul class="directory-list">' + publisher_links + '</ul></details>'
     if genres:
-        genre_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li><li><a href="' + GENRES_BASE + '">Libros por género</a></li>' + ''.join(f'<li><a href="{genre_url(c)}">Libros de {esc(_genre_label(c))}</a></li>' for c in genres)
+        genre_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li>' + ''.join('<li><a href="' + FORMAT_PAGES[f]['url'] + '">' + esc(FORMAT_PAGES[f]['title']) + '</a></li>' for f in FORMAT_PAGES if format_page_books(books, f)) + '<li><a href="' + GENRES_BASE + '">Libros por género</a></li>' + ''.join(f'<li><a href="{genre_url(c)}">Libros de {esc(_genre_label(c))}</a></li>' for c in genres)
         block += '<details class="directory-reading-books"><summary>Ver géneros del catálogo</summary><ul class="directory-list">' + genre_links + '</ul></details>'
     block += '</section>' + end + '\n'
     require('</main>' in original, 'Mapa del sitio sin main')
@@ -5013,6 +5151,11 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template, seasons)
     if week_page := render_week_page(books, data, template, hubs):
         outputs[WEEK_URL.lstrip('/') + 'index.html'] = week_page
+    format_pages = {}
+    for f in FORMAT_PAGES:
+        if page := render_format_page(f, books, data, template):
+            format_pages[f] = page
+            outputs[FORMAT_PAGES[f]['url'].lstrip('/') + 'index.html'] = page
     outputs[ICS_PATH] = render_release_ics(books)
     outputs[DEALS_PATH] = render_deals(books)
     outputs[OFFERS_STATE_PATH] = json.dumps({'schema_version': 1, 'comprobado': OFFERS_SWEEP}) + '\n'
@@ -5045,6 +5188,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         registry['entries'] += [{'id': 'reading-index-generos', 'url': GENRES_BASE, 'label': 'Libros por género', 'shortLabel': 'Géneros', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': GENRES_BASE.lstrip('/') + 'index.html'}]
     if week_page:
         registry['entries'] += [{'id': 'reading-index-novedades-semana', 'url': WEEK_URL, 'label': 'Libros que salen esta semana', 'shortLabel': 'Novedades de la semana', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': WEEK_URL.lstrip('/') + 'index.html'}]
+    registry['entries'] += [{'id': 'reading-index-formato-' + FORMAT_PAGES[f]['slug'], 'url': FORMAT_PAGES[f]['url'], 'label': FORMAT_PAGES[f]['h1'], 'shortLabel': FORMAT_PAGES[f]['name'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': FORMAT_PAGES[f]['url'].lstrip('/') + 'index.html'} for f in format_pages]
     registry['entries'] += [{'id':f'reading-page-{n}','url':catalogue_page_url(n),'label':f'Libros recomendados: página {n}','shortLabel':f'Página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':catalogue_page_url(n).lstrip('/')+'index.html'} for n in range(2, max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)) + 1)]
     registry['entries'].append({'id':'reading-autores-creditos-fotos','url':PHOTO_CREDITS_URL,'label':'Créditos de las fotos de autores','shortLabel':'Créditos de fotos','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':PHOTO_CREDITS_URL.lstrip('/')+'index.html'})
     registry['entries'] += [{'id':f'reading-page-autores-{n}','url':authors_page_url(n),'label':f'Autores: página {n}','shortLabel':f'Autores · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':authors_page_url(n).lstrip('/')+'index.html'} for n in range(2, author_pages + 1)]
