@@ -61,7 +61,7 @@ try {
   {
     const context = await browser.newContext();
     const page = await context.newPage();
-    await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+    await page.goto(`${ORIGIN}/david-porto-diaz/`, { waitUntil: 'load' });
     await page.waitForTimeout(1500);
     const state = await homeState(page);
     assert.equal(state.homeEditorialV3Attr, 'true', 'healthy load: buildFlow() should complete well before the 5s safety net');
@@ -76,7 +76,7 @@ try {
     const context = await browser.newContext();
     const page = await context.newPage();
     await page.route('**/assets/editorial-public-facts.mjs*', (route) => route.abort());
-    await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+    await page.goto(`${ORIGIN}/david-porto-diaz/`, { waitUntil: 'load' });
     await page.waitForTimeout(1500);
     const beforeTimeout = await homeState(page);
     assert.equal(beforeTimeout.riverVisibility, 'hidden', 'editorial-public-facts.mjs blocked: fallback must still be hidden before the safety net fires (no premature flash)');
@@ -92,7 +92,7 @@ try {
     const context = await browser.newContext();
     const page = await context.newPage();
     await page.route('**/assets/v1-home-editorial-v3.js*', (route) => route.abort());
-    await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+    await page.goto(`${ORIGIN}/david-porto-diaz/`, { waitUntil: 'load' });
     await page.waitForTimeout(6000);
     const state = await homeState(page);
     assert.equal(state.riverVisibility, 'visible', 'v1-home-editorial-v3.js blocked: safety net must reveal the static fallback after 5s');

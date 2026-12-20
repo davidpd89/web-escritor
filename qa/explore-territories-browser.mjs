@@ -1,5 +1,5 @@
 // Browser contract for the five stable Explorar territories and effective
-// findability of both published works. Books are children of Obras, not
+// findability of both published works. Books are children of the author camino, not
 // top-level territories, but remain direct static links in the global footer
 // and in /libros/ so JS is not required to discover or navigate to them.
 import assert from 'node:assert/strict';
@@ -30,12 +30,12 @@ const browser = await chromium.launch({
   ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}),
 });
 
+// Portada por caminos (#2552): Explorar abre con los tres caminos y las
+// obras cuelgan de «David Porto Díaz».
 const TOP_LEVEL = [
-  ['/libros/', 'Obras'],
-  ['/autor', 'Autor'],
-  ['/recomendaciones/', 'Libros recomendados'],
-  ['/herramientas/', 'Herramientas'],
-  ['/prensa', 'Prensa'],
+  ['/herramientas/', 'Soy escritor'],
+  ['/recomendaciones/', 'Busco libros para leer'],
+  ['/david-porto-diaz/', 'David Porto Díaz'],
 ];
 const WORKS = [
   '/las-manecillas-del-recuerdo/',
@@ -67,7 +67,10 @@ try {
       else if (closeWith === 'Escape') await page.keyboard.press('Escape');
       else {
         const bounds = await page.locator('[data-explore-dialog]').boundingBox();
-        if (bounds.x + bounds.width < width - 2) await page.mouse.click(width - 2, 450);
+        // Click the middle of the visible backdrop: with a modal open the page
+        // keeps a stable scrollbar gutter, and its last pixels belong to <html>.
+        const freeRight = await page.evaluate(() => document.documentElement.clientWidth);
+        if (bounds.x + bounds.width < freeRight - 8) await page.mouse.click((bounds.x + bounds.width + freeRight) / 2, 450);
         else await page.locator('[data-explore-dialog]').evaluate(el => el.dispatchEvent(new MouseEvent('click', { bubbles: true })));
       }
       await page.waitForFunction(() => !document.querySelector('[data-explore-dialog]').open);
@@ -119,7 +122,7 @@ try {
       href: await rows.nth(0).getAttribute('href'),
       label: (await rows.nth(0).locator('strong').textContent())?.trim(),
     };
-    assert.deepEqual(first, { href: '/libros/', label: 'Obras' }, `la primera fila debe ser Obras: ${JSON.stringify(first)}`);
+    assert.deepEqual(first, { href: '/herramientas/', label: 'Soy escritor' }, `la primera fila debe ser Soy escritor: ${JSON.stringify(first)}`);
     const firstFive = [];
     for (let i = 0; i < TOP_LEVEL.length; i++) {
       firstFive.push({
@@ -152,11 +155,12 @@ try {
       'el foco debe volver al trigger tras Escape',
     );
 
-    // Obras is the stable territory entry; one tap reaches its hub.
+    // Obras cuelga del camino «David Porto Díaz»: desplegar y un toque llega al hub.
     await trigger.click();
-    await page.locator('.explore-list a.explore-row[href="/libros/"]').click();
+    await page.locator('[data-camino="author"] .explore-row__toggle').click();
+    await page.locator('#explore-children-author a[href="/libros/"]').click();
     await page.waitForLoadState('load');
-    assert.equal(new URL(page.url()).pathname, '/libros/', 'Obras debe navegar a /libros/ con un toque');
+    assert.equal(new URL(page.url()).pathname, '/libros/', 'Obras debe navegar a /libros/ desde el camino del autor');
     await assertVisibleDirectWorkLinks(page, 'main');
 
     // Each canonical work is navigable from the Obras hub with a real anchor.
@@ -183,7 +187,7 @@ try {
   }
 
   // 320px + 200% text zoom: opening Explorar must not create horizontal
-  // overflow and its top-level Obras destination remains reachable.
+  // overflow and its author camino remains reachable.
   {
     const context = await browser.newContext({ viewport: { width: 320, height: 900 }, reducedMotion: 'reduce' });
     const page = await context.newPage();
@@ -199,7 +203,7 @@ try {
     }));
     assert(dimensions.documentScroll <= dimensions.documentClient + 1, `320px/200%: overflow documento ${JSON.stringify(dimensions)}`);
     assert(dimensions.dialogScroll <= dimensions.dialogClient + 1, `320px/200%: overflow diálogo ${JSON.stringify(dimensions)}`);
-    assert(await page.locator('.explore-list a.explore-row[href="/libros/"]').isVisible(), '320px/200%: Obras debe seguir visible en Explorar');
+    assert(await page.locator('.explore-list a.explore-row[href="/david-porto-diaz/"]').isVisible(), '320px/200%: el camino del autor debe seguir visible en Explorar');
     await page.keyboard.press('Escape');
     await context.close();
   }

@@ -70,7 +70,7 @@ html.v1 .explore-children a:hover,html.v1 .explore-children a:focus-visible{colo
 html.v1 .explore-utilities{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:clamp(1.25rem,2.5vw,2rem);padding-top:1rem;border-top:1px solid var(--color-border)}html.v1 .explore-utilities a{display:inline-flex;align-items:center;min-height:44px;font-family:var(--font-ui);font-size:.86rem;font-weight:600;color:var(--color-text);text-decoration:underline;text-decoration-color:var(--color-border);text-underline-offset:.25em}html.v1 .explore-utilities a:hover,html.v1 .explore-utilities a:focus-visible{color:var(--color-accent-strong);text-decoration-color:currentColor}
 html.v1 .explore-subscribe{margin-top:clamp(1.5rem,3vw,2.5rem);padding-top:clamp(1.5rem,3vw,2.5rem);border-top:1px solid var(--color-border);max-width:32rem}
 html.v1 .explore-subscribe .form-row{display:flex;gap:.6rem;flex-wrap:wrap}
-html.v1 .explore-subscribe .form-input{flex:1;min-width:12rem}
+html.v1 .explore-subscribe .form-input{flex:1;min-width:min(12rem,100%)}
 html.v1 .explore-subscribe .form-consent{margin-top:.6rem;font-size:.8rem}
 /* Pie de página: banda oscura a todo el ancho (tinta + latón, la paleta de
    marca) con la firma centrada, las redes como botones circulares idénticos,
@@ -170,3 +170,6 @@ html.v1 .explore-unete__btn svg{width:20px;height:20px;fill:currentColor;flex:no
 html.v1 .explore-unete__btn--telegram{background:#2481cc}
 html.v1 .explore-unete__btn--discord{background:#5865f2}
 html.v1 .explore-unete__btn:hover,html.v1 .explore-unete__btn:focus-visible{filter:brightness(.9);color:#fff}
+/* Reflow (WCAG 1.4.10, 320 px + texto 200 %): las etiquetas de utilidades parten la palabra antes que salirse del panel. */
+html.v1 .explore-utilities--iconos a.explore-util{min-width:0}
+html.v1 .explore-util span{min-width:0;overflow-wrap:anywhere}

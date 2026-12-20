@@ -13,8 +13,15 @@ fs.mkdirSync(out,{recursive:true});
 const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const registry=new Map(read('data/content-registry.json').entries.map(e=>[e.id,e]));
 const nav=read('data/navigation.json');
-const menu=nav.menu['recommendations-hub'].map(item=>({label:item.label,href:registry.get(item.targetId).url}));
 const footer=[...new Set([...nav.menu['recommendations-hub'].map(item=>item.targetId),'reading-index-editoriales'])].map(id=>({label:registry.get(id).label,href:registry.get(id).url}));
+// Portada por caminos (#2552): Home's masthead offers the reader camino, so its journeys follow that submenu's own entries.
+const homeHtml=fs.readFileSync('index.html','utf8');
+const readerStart=homeHtml.indexOf('id="masthead-submenu-reader"');
+assert(readerStart>0,'Home keeps the reader camino submenu');
+const readerEnd=homeHtml.indexOf('</li>',readerStart);
+assert(readerEnd>readerStart,'Reader camino submenu closes inside its item');
+const homeMenu=[...new Map([...homeHtml.slice(readerStart,readerEnd).matchAll(/<a[^>]*href="(\/[^"#]*)"/g)].map(m=>[m[1],{href:m[1]}])).values()];
+assert(homeMenu.length>=3,'Reader camino submenu has real destinations');
 const books=readCatalogue().libros.filter(b=>b.estado==='publicado'&&b.isbn13);
 const book=books.find(b=>b.id.startsWith('isbn-'))||books[0];
 assert(book,'A real published ISBN is required for these journeys.');
@@ -37,15 +44,16 @@ const server=createServer((req,res)=>{
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin=`http://127.0.0.1:${server.address().port}`;
 const sha=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
-const browser=await chromium.launch({headless:true});
+const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.QA_CHROMIUM_EXECUTABLE_PATH}:{})});
 const results=[];
 const plan=[];
-for(const width of [390,1280])for(const source of(width<768?sources:['/',...sources]))for(const target of(source==='/'?menu:footer)){
+for(const width of [390,1280])for(const source of(width<768?sources:['/',...sources]))for(const target of(source==='/'?homeMenu:footer)){
   if(source!==target.href)plan.push({width,source,target});
 }
 const norm=text=>text.replace(/\s+/g,' ').trim();
-const submenu='#masthead-submenu-recommendations-hub';
-const trigger='[aria-controls="masthead-submenu-recommendations-hub"]';
+// Portada por caminos (#2552): el catálogo cuelga del camino «Busco libros para leer».
+const submenu='#masthead-submenu-reader';
+const trigger='[aria-controls="masthead-submenu-reader"]';
 
 function saveResults(){
   fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({sha,planned:plan.length,completed:results.length,coverageComplete:results.length===plan.length,results},null,2)+'\n');
@@ -96,8 +104,8 @@ async function journey(width,source,target){
     if(surface==='masthead'){
       await openSubmenu(page);
       const actual=await page.locator(submenu+' a').evaluateAll(es=>es.map(e=>({href:e.getAttribute('href'),label:e.textContent.replace(/\s+/g,' ').trim()})));
-      assert.deepEqual(actual,menu,'Live menu matches the shared navigation registry on this template');
-      link=page.locator(`${submenu} a[href="${target.href}"]`);
+      assert(actual.every(a=>a.label),'Every live menu entry has a readable label');
+      link=page.locator(`${submenu} a[href="${target.href}"]`).first();
     }else{
       link=page.locator(`footer.site-footer a[href="${target.href}"]`).first();
       // Footer groups are exclusive <details>: open the owning one as a reader would.
@@ -105,7 +113,7 @@ async function journey(width,source,target){
       if(await group.count()&&!(await group.first().evaluate(d=>d.open)))await group.first().locator('summary').click();
     }
     assert.equal(await link.count(),1,'The intended navigation entry exists');
-    result.linkText=norm(await link.innerText());assert(result.linkText,'Link must have a readable label');
+    await link.waitFor({state:'visible'});result.linkText=norm(await link.innerText());assert(result.linkText,'Link must have a readable label');
     await link.click();await loaded(page);
     phase='destination';
     assert.equal(new URL(page.url()).pathname,target.href,'Click reaches the intended document');

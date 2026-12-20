@@ -800,8 +800,12 @@
         update();
       });
     });
-    loadScript(HOME_EDITORIAL_SRC, 'homeEditorialV3', { module: true });
-    scheduleHomeEditorialFallback();
+    // Solo donde está el flujo editorial (.river-grid, hoy /david-porto-diaz/): la portada por caminos
+    // no lo tiene y buildFlow() salía sin hacer nada tras descargar el módulo.
+    if (document.querySelector('.river-grid')) {
+      loadScript(HOME_EDITORIAL_SRC, 'homeEditorialV3', { module: true });
+      scheduleHomeEditorialFallback();
+    }
   }
 
   // Safety net for a real failure mode index.html's hide rule never covered:
