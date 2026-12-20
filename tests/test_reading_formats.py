@@ -81,7 +81,9 @@ class FormatBoxTest(unittest.TestCase):
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]})
         self.assertIn('Escúchalo con Audible', both)
         self.assertEqual(both.count('rel="sponsored nofollow noopener noreferrer"'), 5)
-        self.assertEqual(both.count('tag=davidporto-21'), 5)
+        # 5 enlaces más la compra del audiolibro guardada en data-buy-href (la vista Audiolibros la usa): todos con el tag.
+        self.assertEqual(both.count('tag=davidporto-21'), 6)
+        self.assertEqual(both.count('data-buy-href="https://www.amazon.es/'), 1)
 
     def test_formats_keep_their_order_and_missing_digital_ones_become_a_trial(self):
         # 20/12 (David): la ficha como la tarjeta; tapa sin precio no se pinta, digital sin precio = prueba gratis.
