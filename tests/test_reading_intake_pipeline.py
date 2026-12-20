@@ -367,7 +367,7 @@ class ContractTests(unittest.TestCase):
             self.assertEqual(second['stats']['accepted'], 0)
             self.assertEqual(second['stats']['already_published'], 1)
 
-    def test_amazon_isbns_enter_through_bookshop_sheet_with_own_cover(self):
+    def test_bookshop_sheet_without_cover_waits_for_amazon_cover(self):
         from test_reading_ttl_source import ISBN, PAGE, document as ttl_document
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -393,18 +393,19 @@ class ContractTests(unittest.TestCase):
             config['author_wikipedia']['enabled'] = False
             with patch.object(pipeline, 'CachedHTTP', FakeHTTP):
                 result = pipeline.ingest(config, root, root / '.cache', apply=True, today='2026-11-02', isbns=[ISBN, '9788433951670'])
-            self.assertEqual(result['stats']['accepted'], 1, result['state'])
-            book = catalogue_store.load(root / 'data/reading-catalogue.json')['libros'][0]
-            self.assertEqual((book['isbn13'], book['fuente_bibliografica_url'], book['pvp_centimos']), (ISBN, PAGE, 1990))
-            self.assertEqual(book['titulo'], 'El destape gay')
-            with Image.open(root / book['portada_local'].lstrip('/')) as cover:
-                self.assertEqual((cover.format, cover.size), ('WEBP', (800, 1200)))
+            # Solo entran libros con cubierta (20/12): la ficha de librería no la trae, así que el alta se aplaza
+            # sin publicar y el ISBN entra por la vía de Amazon cuando Amazon tenga la imagen.
+            self.assertEqual(result['stats']['accepted'], 0, result['state'])
+            self.assertEqual(catalogue_store.load(root / 'data/reading-catalogue.json')['libros'], [])
+            item = result['state']['items']['isbn13:' + ISBN]
+            self.assertEqual(item['retry_after'], '2026-12-02', item)
 
     def test_bookshop_sitemap_discovers_new_isbns_and_defers_out_of_window_without_rereading(self):
         from test_reading_ttl_source import ISBN, PAGE, document as ttl_document
         index = 'https://www.todostuslibros.com/sitemap.xml'
         sheet = 'https://www.todostuslibros.com/sitemap/7.xml'
-        for today, accepted in (('2026-11-02', 1), ('2028-01-01', 0)):
+        # Dentro de la ventana la ficha tampoco publica: sin cubierta se aplaza 30 días (vía de Amazon).
+        for today, retry in (('2026-11-02', '2026-12-02'), ('2028-01-01', '2028-12-31')):
             with self.subTest(today), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 (root / 'data').mkdir()
@@ -429,10 +430,9 @@ class ContractTests(unittest.TestCase):
                 with patch.object(pipeline, 'CachedHTTP', FakeHTTP):
                     result = pipeline.ingest(config, root, root / '.cache', apply=True, today=today)
                 self.assertEqual(calls, [index, sheet, PAGE])
-                self.assertEqual(result['stats']['accepted'], accepted, result['state'])
-                if not accepted:
-                    item = result['state']['items']['isbn13:' + ISBN]
-                    self.assertEqual((item['retry_after'], 'datos' in item), ('2028-12-31', False))
+                self.assertEqual(result['stats']['accepted'], 0, result['state'])
+                item = result['state']['items']['isbn13:' + ISBN]
+                self.assertEqual(item['retry_after'], retry, item)
 
     def test_work_dedupe_preserves_series_volume(self):
         self.assertEqual(work_key('Obra (edición especial)', ['Autora']), work_key('Obra', ['Autora']))

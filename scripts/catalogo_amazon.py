@@ -1900,10 +1900,13 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
             publisher = publisher_for(record['editorial'])
             record['editorial'] = publisher['name']
             image, small, dimensions, real = cover_for(record, fetch_image, amazon_cover_bytes, typographic_cover)
+            if not real:
+                # Solo entran libros con cubierta (David, 20/12): sin ella el alta no se publica y `reencolar` la
+                # vuelve a pedir con el calendario de reintentos hasta que Amazon publique la imagen.
+                raise Rejected('sin portada')
             path = '/assets/reading-covers/isbn-' + record['isbn13'] + '.webp'
             book = make_book(record, publisher, tag, day, path, dimensions)
-            if real:
-                book['portada_sustituida'] = True
+            book['portada_sustituida'] = True
             if not publisher['slug']:
                 book.pop('editorial_slug', None)
             offers = []
