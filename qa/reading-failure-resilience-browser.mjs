@@ -13,6 +13,7 @@ const books=catalogue.libros.filter(b=>b.estado==='publicado');
 const staticIds=new Set([...((await fs.readFile('recomendaciones/index.html','utf8')).matchAll(/data-book-id="([^"]+)"/g))].map(m=>m[1]));
 const selected=books.find(b=>b.isbn13&&staticIds.has(b.id));
 assert(selected,'The real catalogue must contain an ISBN to exercise search.');
+const outside=books.find(b=>b.isbn13&&!staticIds.has(b.id));
 const sha=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
 await fs.mkdir(out,{recursive:true});
 const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.QA_CHROMIUM_EXECUTABLE_PATH}:{})});
@@ -67,8 +68,14 @@ async function runCase(width,mode){
       assert(await page.locator('[data-filter="q"]').isDisabled(),'Unavailable search must not pretend to work');
     }else{
       await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
-      assert.equal(await page.locator('[data-catalogue-book]').count(),books.length,'Enhanced search uses the complete real catalogue');
+      // Desde el índice paginado el DOM pinta una página; el catálogo completo se mide por el total y buscando fuera de ella.
+      assert.equal(Number(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total')),books.length,'Enhanced search uses the complete real catalogue');
+      assert.equal(await page.locator('[data-catalogue-book]').count(),Math.min(PAGE_SIZE,books.length),'Enhanced catalogue paints one page of cards');
       await page.waitForFunction(()=>document.querySelector('[data-filter="q"]'));
+      if(outside){
+        await page.locator('[data-filter="q"]').fill(outside.isbn13);
+        await page.waitForFunction(id=>[...document.querySelectorAll('[data-catalogue-book]')].some(e=>e.dataset.bookId===id&&e.offsetParent),outside.id);
+      }
       // The request remains pending until the user has changed both controls.
       await page.locator('[data-filter="q"]').fill(selected.isbn13);
       await page.locator('[data-filter="orden"]').selectOption('fecha_asc');
