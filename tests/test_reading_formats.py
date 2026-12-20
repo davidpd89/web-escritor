@@ -81,7 +81,9 @@ class FormatBoxTest(unittest.TestCase):
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]})
         self.assertIn('Escúchalo con Audible', both)
         self.assertEqual(both.count('rel="sponsored nofollow noopener noreferrer"'), 5)
-        self.assertEqual(both.count('tag=davidporto-21'), 5)
+        # 5 enlaces más la compra del audiolibro guardada en data-buy-href (la vista Audiolibros la usa): todos con el tag.
+        self.assertEqual(both.count('tag=davidporto-21'), 6)
+        self.assertEqual(both.count('data-buy-href="https://www.amazon.es/'), 1)
 
     def test_formats_keep_their_order_and_missing_digital_ones_become_a_trial(self):
         # 20/12 (David): la ficha como la tarjeta; tapa sin precio no se pinta, digital sin precio = prueba gratis.
@@ -167,13 +169,13 @@ class FormatBoxTest(unittest.TestCase):
         self.assertNotIn('data-trial-format', m.format_box({**BOOK, 'formatos_compra': [], 'amazon_busqueda_isbn': None}))
 
     def test_card_paper_prices_share_one_line_with_a_dash_when_one_is_missing(self):
-        # 14/12 (samuel32): tapa dura y blanda en una sola fila; la tarjeta no crece cuando falta uno.
+        # 20/12 (David): tapa dura y blanda, una fila cada una como Kindle y Audiolibro (antes, dos columnas con hueco).
         both = {**BOOK, 'formatos_compra': [
             {**BOOK['formatos_compra'][0], 'formato': 'tapa-dura', 'precio_centimos': 2000},
             {**BOOK['formatos_compra'][0], 'formato': 'tapa-blanda', 'precio_centimos': 1200}]}
         box = m.format_box(both, compact=True)
-        self.assertEqual(box.count('class="catalogue-format-pair"'), 1)
-        self.assertRegex(box, r'data-purchase-format="tapa-dura"[^>]*><span>Tapa dura</span> <strong>20,00 €</strong>.*data-purchase-format="tapa-blanda"[^>]*><span>Tapa blanda</span> <strong>12,00 €</strong>')
+        self.assertNotIn('catalogue-format-pair', box)
+        self.assertRegex(box, r'<li data-cell-format="tapa-dura"><a [^>]*data-purchase-format="tapa-dura"[^>]*><span>Tapa dura</span> <strong>20,00 €</strong>.*</li><li data-cell-format="tapa-blanda"><a [^>]*><span>Tapa blanda</span> <strong>12,00 €</strong>')
         only_soft = {**both, 'formatos_compra': both['formatos_compra'][1:], 'formato_edicion': None, 'amazon_busqueda_isbn': None}
         box = m.format_box(only_soft, compact=True)
         # 15/12 (David): con una sola tapa, fila normal (etiqueta a la izquierda, precio a la derecha), sin guion.

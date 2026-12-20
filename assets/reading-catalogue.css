@@ -470,6 +470,23 @@ html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch{ba
 html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch::after{transform:translateX(.9rem);background:#fff;}
 @media(prefers-reduced-motion:reduce){html.v1 .catalogue-views__switch::after{transition:none;}}
 @media(forced-colors:active){html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch{background:Highlight;border-color:Highlight;}html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch::after{background:Canvas;}}
+/* Kindle y Audiolibros (20/12): botones de verdad, separados del conmutador; pulsado = vista de ese formato. */
+html.v1 .catalogue-results-head>.catalogue-views{gap:.35rem;}
+html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{border:1px solid var(--catalogue-blue,var(--color-accent));background:#fff;color:var(--catalogue-blue,var(--color-accent));font-weight:700;padding:.4rem .9rem;}
+@media(hover:hover){html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format:hover{background:var(--dp-sky,#eef5fb);}}
+html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format[aria-pressed="true"]{background:var(--catalogue-blue,var(--color-accent));color:#fff;box-shadow:none;}
+html.v1 .catalogue-views__format[aria-pressed="true"]::after{content:"\00d7";margin-left:.45rem;font-weight:800;}
+@media(forced-colors:active){html.v1 .catalogue-views__format[aria-pressed="true"]{border:3px solid Highlight;}}
+html.v1 .catalogue-format-intro{order:5;flex-basis:100%;box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:.5rem 1rem;margin:0 0 1rem;padding:.8rem 1rem;border:1px solid var(--color-border);border-left:4px solid var(--catalogue-blue,var(--color-accent));border-radius:6px;background:#fff;font:500 .9rem/1.45 var(--font-ui);}
+html.v1 .catalogue-format-intro[hidden]{display:none;}
+html.v1 .catalogue-format-intro p{margin:0;}
+html.v1 .catalogue-format-intro__trial{display:inline-flex;align-items:center;min-height:44px;margin-left:.25rem;padding:0 .9rem;border-radius:999px;background:var(--color-accent);color:#fff;font-weight:700;text-decoration:none;}
+@media(hover:hover){html.v1 .catalogue-format-intro__trial:hover{background:var(--color-accent-hover);}}
+html.v1 .catalogue-format-intro__trial:focus-visible{outline:3px solid var(--color-accent);outline-offset:2px;}
+html.v1 .catalogue-format-intro__notice{grid-column:1/-1;color:var(--color-muted);}
+/* En la vista solo se ve la casilla de compra de su formato: el resto de formatos tiene su propia vista. */
+html.v1 .reading-catalogue[data-format-mode="ebook"] .catalogue-formats--card li:not([data-cell-format="ebook"]),
+html.v1 .reading-catalogue[data-format-mode="audiolibro"] .catalogue-formats--card li:not([data-cell-format="audiolibro"]){display:none;}
 html.v1 .catalogue-view-row .catalogue-shortcuts{display:flex;align-items:center;gap:.5rem;margin:0;font-size:.8rem;}
 html.v1 .catalogue-view-row .catalogue-views__week{font:500 .8rem/1.3 var(--font-ui);color:var(--color-muted);text-decoration:none;margin-right:.5rem;}
 html.v1 .catalogue-view-row .catalogue-views__week:hover{text-decoration:underline;}
@@ -668,9 +685,6 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:100%;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>*{flex:0 1 auto;min-width:0;overflow-wrap:anywhere;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>[aria-hidden]{display:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card{margin-top:auto;padding-top:.35rem;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;padding:.3rem .5rem;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format-pair .catalogue-format{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;height:auto;min-height:24px;padding:0;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format-pair .catalogue-format strong{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:0 .3em;white-space:normal;}
 
 /* Filtro pulsado antes de tener el catálogo completo: la lista anterior se atenúa hasta que llega. */
 .catalogue-is-loading .catalogue-grid { opacity: .45; transition: opacity .2s; pointer-events: none; }

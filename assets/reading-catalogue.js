@@ -142,9 +142,12 @@ const readingOffers = (() => {
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
 
-  const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || '', 10);
-  const continuation = pageCount > 1
-    ? Array.from({length: pageCount - 1}, (_, i) => ({href: `${BASE.slice(0, -1)}/pagina/${i + 2}/`}))
+  // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
+  // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
+  const formatPage = /^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
+  const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
+  const continuation = pageCount > 1 || (formatPage && pageCount > 0)
+    ? Array.from({length: formatPage ? pageCount : pageCount - 1}, (_, i) => ({href: formatPage && !i ? BASE : `${BASE.slice(0, -1)}/pagina/${i + (formatPage ? 1 : 2)}/`}))
     : [...new Map([...(staticNav?.querySelectorAll('a[data-catalogue-page]') || [])].map(a => [a.href, a])).values()];
 
   const MARK = '<li class="catalogue-card" data-catalogue-book';
@@ -165,7 +168,7 @@ const readingOffers = (() => {
   };
   const readPage = async (link, attempt = 0) => {
     const url = new URL(link.href, location.href);
-    if (url.origin !== location.origin || !(url.pathname.startsWith(BASE + 'pagina/') && /^[1-9]\d*\/$/.test(url.pathname.slice(BASE.length + 7))) || url.search || url.hash) throw new Error('Invalid catalogue page');
+    if (url.origin !== location.origin || !((formatPage && url.pathname === BASE) || url.pathname.startsWith(BASE + 'pagina/') && /^[1-9]\d*\/$/.test(url.pathname.slice(BASE.length + 7))) || url.search || url.hash) throw new Error('Invalid catalogue page');
     try {
       const response = await fetch(url.href, { cache: 'no-cache', signal: AbortSignal.timeout(30000) });
       if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) throw new Error('Catalogue unavailable');
@@ -224,13 +227,13 @@ const readingOffers = (() => {
     }
     return card.el = el;
   };
-  const cardsFromIndex = data => {
+  const cardsFromIndex = (data, start = data.page_size) => {
     const keys = data.cols.map(camel);
-    return data.rows.slice(data.page_size).map((row, k) => {
+    return data.rows.slice(start).map((row, k) => {
       const dataset = {};
       for (let c = 0; c < keys.length; c++) if (row[c] !== '') dataset[keys[c]] = keys[c] === 'noCover' ? '' : String(row[c]);
       const card = new Card(dataset);
-      lazyCards.set(card, {page: Math.floor((k + data.page_size) / data.page_size) + 1});
+      lazyCards.set(card, {page: Math.floor((k + start) / data.page_size) + 1});
       return card;
     });
   };
@@ -239,7 +242,7 @@ const readingOffers = (() => {
   const pageHtml = page => {
     let job = pageCache.get(page);
     if (!job) {
-      job = readPage({href: `${BASE.slice(0, -1)}/pagina/${page}/`}).then(result => {
+      job = readPage({href: formatPage && page === 1 ? BASE : `${BASE.slice(0, -1)}/pagina/${page}/`}).then(result => {
         if (result.version !== root.dataset.catalogueVersion) { stale(result.version); throw new Error('Catalogue changed'); }
         return new Map(result.cards.map(({attrs, html}) => [attrs.find(([name]) => name === 'data-book-id')?.[1], html]));
       });
@@ -257,9 +260,9 @@ const readingOffers = (() => {
       let parts = null, data = null;
       if (root.dataset.catalogueIndex) { try { data = await readIndex(); } catch { data = null; } }
       // Un índice de otra versión o total no se usa: se lee de las páginas.
-      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || cards.length !== Math.min(data.page_size, data.rows.length))) data = null;
+      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && cards.length !== Math.min(data.page_size, data.rows.length)))) data = null;
       if (data) {
-        parts = cardsFromIndex(data);
+        parts = cardsFromIndex(data, formatPage ? 0 : data.page_size);
       } else {
         const pages = await Promise.all(continuation.map(link => readPage(link)));
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
@@ -274,9 +277,18 @@ const readingOffers = (() => {
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
       const original = cards;
-      const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
-      if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
-      fullCards = [...original, ...parts];
+      if (formatPage) {
+        // Vista de formato: el catálogo entero llega leído; las tarjetas ya pintadas sustituyen a las suyas.
+        const shown = new Map(original.map(card => [card.dataset.bookId, card]));
+        parts = parts.map(card => shown.get(card.dataset.bookId) || card);
+        const ids = new Set(parts.map(card => card.dataset.bookId));
+        if (ids.has(undefined) || ids.size !== parts.length || ids.size !== Number(root.dataset.catalogueTotal) || original.some(card => !ids.has(card.dataset.bookId))) throw new Error('Incomplete catalogue');
+        fullCards = parts;
+      } else {
+        const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
+        if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
+        fullCards = [...original, ...parts];
+      }
       cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
@@ -474,6 +486,89 @@ const readingOffers = (() => {
   const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : outOfRange(f) ? '' : f.value.trim();
   const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
   const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
+  // Vistas Kindle y Audiolibros (20/12, David): pulsar «Kindle» arriba es exactamente marcar solo Kindle en el panel.
+  // El modo es «un solo formato marcado que tiene vista propia»: URL, título, h1, cabecera y enlaces pasan a los de esa vista.
+  const formatRoutes = (() => {
+    try {
+      const raw = JSON.parse(root.dataset.catalogueFormatRoutes || '{}'), out = {};
+      for (const k of ['', 'ebook', 'audiolibro']) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string') out[k] = r; }
+      return out[''] ? out : {};
+    } catch { return {}; }
+  })();
+  const formatMode = v => { const f = v.formato || []; return f.length === 1 && f[0] && formatRoutes[f[0]] ? f[0] : ''; };
+  const modeOfPath = path => Object.keys(formatRoutes).find(k => k && formatRoutes[k].url === path) || '';
+  const routeFor = mode => mode ? formatRoutes[mode].url : modeOfPath(location.pathname) ? formatRoutes[''].url : location.pathname;
+  const hashOf = v => stateHash(formatMode(v) ? {...v, formato: []} : v);
+  const priceField = () => fields.find(f => f.dataset.filter === 'precio_formato');
+  // El orden por precio de otro formato no tiene sentido dentro de una vista: vuelve al de por defecto.
+  const fitMode = () => {
+    const mode = formatMode(values());
+    if (!mode) return;
+    if (sortField && /^precio_/.test(sortField.value) && sortField.value !== 'precio_' + mode) sortField.value = 'editorial';
+    const pf = priceField(); if (pf && pf.value && pf.value !== mode) pf.value = '';
+  };
+  const syncMode = v => {
+    if (!formatRoutes['']) return;
+    const mode = formatMode(v);
+    for (const a of root.querySelectorAll('[data-format-view]')) {
+      const f = a.dataset.formatView, on = f === mode;
+      if (!formatRoutes[f]) continue;
+      if (a.getAttribute('aria-pressed') !== String(on)) a.setAttribute('aria-pressed', String(on));
+      // Pulsado: sale al catálogo con los demás filtros. Sin pulsar: entra en su vista con los demás filtros.
+      const orden = !on && /^precio_/.test(v.orden || '') && v.orden !== 'precio_' + f ? 'editorial' : v.orden;
+      const hash = stateHash({...v, formato: [], precio_formato: on ? v.precio_formato : '', orden}), href = (on ? formatRoutes[''].url : formatRoutes[f].url) + (hash.size ? '#' + hash : '');
+      if (a.getAttribute('href') !== href) a.setAttribute('href', href);
+    }
+    const route = formatRoutes[mode];
+    if (document.title !== route.title) document.title = route.title;
+    const h1 = document.querySelector('.catalogue-heading h1'); if (h1 && h1.textContent !== route.h1) h1.textContent = route.h1;
+    const canonical = document.querySelector('link[rel=canonical]'); if (canonical) { const href = new URL(route.url, canonical.href).href; if (canonical.href !== href) canonical.href = href; }
+    if (mode) { if (root.dataset.formatMode !== mode) root.dataset.formatMode = mode; } else delete root.dataset.formatMode;
+    for (const intro of root.querySelectorAll('[data-format-intro]')) { const hide = intro.dataset.formatIntro !== mode; if (intro.hidden !== hide) intro.hidden = hide; }
+    // Dentro de la vista solo se ofrece el precio y el orden por precio de su formato.
+    const pf = priceField();
+    for (const o of [...(sortField?.options || [])].filter(o => /^precio_/.test(o.value)).concat([...(pf?.options || [])].filter(o => o.value))) {
+      const value = o.value.replace(/^precio_/, ''), off = Boolean(mode) && value !== mode;
+      if (o.hidden !== off) { o.hidden = off; o.disabled = off; }
+    }
+  };
+  // En la vista, la tarjeta lleva a la compra de ese formato: portada, título y botón; el audiolibro, a la compra (la prueba
+  // de Audible va una vez, arriba); «Ver ficha», a los formatos de la ficha. Al salir de la vista se restaura.
+  const MODE_BUY = {ebook: 'Comprar en Kindle', audiolibro: 'Comprar el audiolibro'}, modeSaved = new WeakMap();
+  const modeCards = (els, mode) => {
+    for (const el of els) {
+      let saved = modeSaved.get(el);
+      if ((saved?.mode ?? '') === mode) continue;
+      if (saved) for (const [node, s] of saved.nodes) {
+        node.setAttribute('href', s.href);
+        if (s.label == null) node.removeAttribute('aria-label'); else node.setAttribute('aria-label', s.label);
+        if (s.html != null) { node.className = s.cls; node.innerHTML = s.html; if (s.gc == null) delete node.dataset.gc; else node.dataset.gc = s.gc; }
+      }
+      saved = {mode, nodes: new Map()}; modeSaved.set(el, saved);
+      if (!mode) continue;
+      const keep = (node, html = false) => { if (!saved.nodes.has(node)) saved.nodes.set(node, {href: node.getAttribute('href'), label: node.getAttribute('aria-label'), cls: node.className, html: html ? node.innerHTML : null, gc: node.dataset.gc ?? null}); return node; };
+      const ficha = el.querySelector('.catalogue-card__ficha');
+      if (ficha?.getAttribute('href')) keep(ficha).setAttribute('href', ficha.getAttribute('href').split('#')[0] + '#formatos');
+      const cell = el.querySelector('.catalogue-formats--card [data-purchase-format="' + mode + '"]');
+      const buy = cell && (cell.dataset.buyHref || cell.getAttribute('href'));
+      if (!buy) continue;
+      for (const node of el.querySelectorAll('.catalogue-card__cover, h3 a')) if (/\bsponsored\b/.test(node.rel)) keep(node).setAttribute('href', buy);
+      const cta = el.querySelector('.catalogue-card__buy');
+      if (cta) {
+        const label = cta.getAttribute('aria-label') || '';
+        keep(cta, true).setAttribute('href', buy);
+        const arrow = document.createElement('span'); arrow.setAttribute('aria-hidden', 'true'); arrow.textContent = '\u2197';
+        cta.replaceChildren(MODE_BUY[mode] + ' ', arrow);
+        if (label.includes(':')) cta.setAttribute('aria-label', MODE_BUY[mode] + label.slice(label.indexOf(':')));
+      }
+      if (cell.dataset.buyHref) {
+        keep(cell, true).setAttribute('href', cell.dataset.buyHref);
+        cell.classList.remove('is-trial'); cell.dataset.gc = 'audiolibro-compra-vista';
+        const strong = cell.querySelector('strong'); if (strong && cell.dataset.buyPrice) strong.textContent = cell.dataset.buyPrice;
+        const sr = cell.querySelector('.sr-only'); if (sr) sr.textContent = cell.dataset.buyPrice ? ': ' + cell.dataset.buyPrice + ' en Amazon (otra pestaña)' : ' en Amazon (otra pestaña)';
+      }
+    }
+  };
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
 
   let memo = new Map();
@@ -603,7 +698,7 @@ const readingOffers = (() => {
   let dateLimits = {low: '', high: ''}, syncDates = () => {};
   function renderFacets(v) {
     if (!form) return;
-    const typed = pick(v.grupo).length > 0;
+    const typed = pick(v.grupo).length > 0, viewMode = formatRoutes[''] ? formatMode(v) : '';
 
     const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
 
@@ -654,7 +749,7 @@ const readingOffers = (() => {
         const total = totals.has(box.value);
         const count = counts.get(box.value) || 0, label = box.closest('label');
 
-        const hide = (!total || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
+        const hide = (!total || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
         if (label.hidden !== hide) label.hidden = hide;
         const badge = label.querySelector('[data-facet-count]'), text = '(' + fmt(count) + ')';
         if (badge.textContent !== text) badge.textContent = text;
@@ -698,7 +793,7 @@ const readingOffers = (() => {
       if (chosen) group.open = true;
     }
   }
-  let facetJob = 0, restoredHash = null;
+  let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
     const v = values();
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
@@ -764,7 +859,8 @@ const readingOffers = (() => {
     // Con tarjetas sin HTML, la paginación espera a que se pinten.
     const paint = ++paintJob;
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
-    const highlight = () => { if (grid) markHits(page.map(elementOf), terms, fuzzyQuery === v.q); };
+    const mode = form && formatRoutes[''] ? formatMode(v) : '';
+    const highlight = () => { if (grid) { const els = page.map(elementOf); markHits(els, terms, fuzzyQuery === v.q); if (formatRoutes['']) modeCards(els, mode); } };
     if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
@@ -773,20 +869,21 @@ const readingOffers = (() => {
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
         const shown = effectiveView(v), view = viewTarget(a, shown), current = !isToggle(a) && view === shown;
         markView(a, shown);
-        const hash = stateHash({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
+        const hash = hashOf({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
         if (a.getAttribute('href') !== href) a.setAttribute('href', href);
       }
       const daily = root.querySelector('[data-catalogue-daily]'); if (daily) daily.hidden = effectiveView(v) !== 'novedades';
-      if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && fieldValue(f) && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
+      syncMode(v);
+      if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && fieldValue(f) && !f.disabled).length + boxes.filter(b => b.checked && !(mode && b.dataset.facet === 'formato' && b.value === mode)).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
-      if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
+      if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeFor(mode) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
       else if (!held && location.hash === restoredHash) {
 
 
-        const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null;
-        if (hash.get('pagina') !== page && (hash.has('pagina') || page)) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', location.pathname + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; }
+        const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null, path = formatRoutes[''] ? routeFor(mode) : location.pathname;
+        if ((hash.get('pagina') !== page && (hash.has('pagina') || page)) || path !== location.pathname) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', path + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; lastPath = location.pathname; }
       }
     }
   }
@@ -815,7 +912,9 @@ const readingOffers = (() => {
       out.push({text, clear: () => { setField(f, ''); }, without: s => ({...s, [k]: ''})});
     }
 
-    for (const box of boxes) if (box.checked) { const k = box.dataset.facet; out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
+    // En la vista Kindle o Audiolibros su formato no es un filtro que quitar: se sale con el botón de arriba.
+    const mode = formatRoutes[''] ? formatMode(v) : '';
+    for (const box of boxes) if (box.checked && !(mode && box.dataset.facet === 'formato' && box.value === mode)) { const k = box.dataset.facet; out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
     return out;
   }
 
@@ -896,10 +995,11 @@ const readingOffers = (() => {
     all.addEventListener('click', clearAll);
     holder.append(list, all); restoreFocus();
   }
+  // Eliminar todos quita también el formato: desde Kindle o Audiolibros se vuelve al catálogo entero (casilla = botón).
   function clearAll() {
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
     for (const box of boxes) box.checked = false;
-    currentPage = 1; apply();
+    currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false;
     const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
     if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
   }
@@ -910,6 +1010,10 @@ const readingOffers = (() => {
     currentPage = pageFromHash(params.get('pagina'));
     for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
+    // La ruta de la vista (/recomendaciones/kindle/) es su formato: la URL no lo repite en el hash.
+    const pathMode = formatRoutes[''] && !params.getAll('formato').length ? modeOfPath(location.pathname) : '';
+    if (pathMode) for (const box of boxes) if (box.dataset.facet === 'formato' && box.value === pathMode) box.checked = true;
+    lastPath = location.pathname;
 
     const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
 
@@ -932,7 +1036,7 @@ const readingOffers = (() => {
       button.textContent = label;
       if (/Anterior|Siguiente/.test(label)) button.className = 'catalogue-pagination__step';
       if (disabled) button.setAttribute('aria-disabled', 'true');
-      else { const hash = stateHash(values()); if (page > 1) hash.set('pagina', String(page)); button.href = BASE + (hash.size ? '#' + hash : ''); }
+      else { const v = values(), hash = hashOf(v); if (page > 1) hash.set('pagina', String(page)); button.href = (formatRoutes[''] ? routeFor(formatMode(v)) : BASE) + (hash.size ? '#' + hash : ''); }
       button.addEventListener('click', event => {
         if (disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
@@ -1067,7 +1171,15 @@ const readingOffers = (() => {
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
   // Un role=switch se acciona también con Espacio (en un enlace solo responde Intro).
-  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle]')) { event.preventDefault(); event.target.click(); } });
+  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle], [data-format-view]')) { event.preventDefault(); event.target.click(); } });
+  // La vista estática (/recomendaciones/kindle/) queda, antes de hidratar, igual que tras pulsar el botón: menú, CTA y ficha.
+  if (form && formatRoutes[''] && !hydrated) {
+    const v0 = values(), m0 = formatMode(v0);
+    if (m0) {
+      syncMode(v0); modeCards(cards.map(card => card.el).filter(Boolean), m0);
+      for (const box of boxes) if (box.dataset.facet === 'formato' && box.value !== m0 && !box.checked) { const label = box.closest('label'); if (label) label.hidden = true; }
+    }
+  }
   if (!hydrated) {
 
     enableControls(true);
@@ -1148,8 +1260,10 @@ const readingOffers = (() => {
     }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
-      if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; }
-      currentPage = 1; apply();
+      if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
+      // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
+      const before = lastPath;
+      currentPage = 1; pushNext = b.dataset.facet === 'formato' && formatRoutes[''] && routeFor(formatMode(values())) !== before; apply(); pushNext = false;
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
@@ -1160,7 +1274,25 @@ const readingOffers = (() => {
       }
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
-    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); }); form.addEventListener('reset', () => setTimeout(() => { currentPage = 1; apply(); }, 0)); window.addEventListener('hashchange', restore);
+    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
+    // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
+    form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });
+    window.addEventListener('hashchange', restore);
+    // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
+    window.addEventListener('popstate', () => { if (location.pathname !== lastPath) restore(); });
+
+    root.addEventListener('click', event => {
+      const a = event.target.closest?.('[data-format-view]');
+      if (!a || !formatRoutes[''] || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const f = a.dataset.formatView, own = boxes.filter(b => b.dataset.facet === 'formato');
+      if (!own.some(b => b.value === f)) return;
+      event.preventDefault();
+      const on = a.getAttribute('aria-pressed') === 'true';
+      for (const b of own) b.checked = !on && b.value === f;
+      const pf = priceField(); if (pf) pf.value = '';
+      fitMode(); currentPage = 1; pushNext = true; apply(); pushNext = false;
+      a.focus({preventScroll: true});
+    });
 
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-catalogue-view]'), select = root.querySelector('[data-filter="estado"]');
@@ -1175,7 +1307,8 @@ const readingOffers = (() => {
     let renderedDay = today();
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
     setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
-    if (touched && !location.hash.slice(1)) { currentPage = 1; apply(); } else restore();
+    // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
+    if (touched && !location.hash.slice(1)) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeFor(formatMode(values())) !== before; apply(); pushNext = false; } else restore();
   }
   setupQuiz();
 
