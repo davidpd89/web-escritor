@@ -7,7 +7,7 @@ exige que CADA selector de CADA zona de guia-web.js case con algo en alguna pág
 
 Los selectores que dependen de los datos o del ancho (no tienen que estar en todas las páginas) se listan en
 OPCIONALES con el motivo: lo que no esté ahí y no exista, falla con la zona y el selector.
-Se usa un comprobador mínimo propio (clase, id, atributo, :not, descendiente): sin dependencias que CI no tiene.
+Se usa un comprobador mínimo propio (clase, id, atributo, :not, :has de un compuesto, descendiente): sin dependencias que CI no tiene.
 Un selector con sintaxis que no entiende falla en alto; no se da por bueno.
 """
 import importlib.util
@@ -57,6 +57,9 @@ VACIOS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'm
 class Nodo:
     def __init__(self, etiqueta, attrs, padre):
         self.etiqueta, self.attrs, self.padre = etiqueta, dict(attrs), padre
+        self.hijos = []
+        if padre is not None:
+            padre.hijos.append(self)
 
 
 class Arbol(HTMLParser):
@@ -87,7 +90,18 @@ COMPUESTO = re.compile(r'''
   | \.(?P<clase>[\w-]+)
   | \[(?P<attr>[\w-]+)(?:(?P<op>\^=|=)"(?P<val>[^"]*)")?\]
   | :not\((?P<no>[^()]*)\)
+  | :has\((?P<tiene>[^()\s]*)\)
 ''', re.X)
+
+
+def _algun_descendiente(nodo, condiciones):
+    pila = list(nodo.hijos)
+    while pila:
+        d = pila.pop()
+        if all(c(d) for c in condiciones):
+            return True
+        pila.extend(d.hijos)
+    return False
 
 
 def analizar_compuesto(texto):
@@ -111,6 +125,9 @@ def analizar_compuesto(texto):
                 condiciones.append(lambda n, a=a, v=v: n.attrs.get(a) == v)
             else:
                 condiciones.append(lambda n, a=a, v=v: a in n.attrs and n.attrs[a].startswith(v))
+        elif m['tiene']:
+            dentro = analizar_compuesto(m['tiene'])
+            condiciones.append(lambda n, d=dentro: _algun_descendiente(n, d))
         else:
             dentro = analizar_compuesto(m['no'])
             condiciones.append(lambda n, d=dentro: not all(c(n) for c in d))
@@ -218,10 +235,12 @@ class MiniSelectoresTest(unittest.TestCase):
                   '</section><ul class="atlas-grid"><li></li></ul><div data-filter="q" aria-labelledby="week-2026"></div>'
                   '<img src="a.png"><nav class="section-context" id="n"></nav></main>')
         for vivo in ('main h1', 'ul.atlas-grid', '[data-filter="q"]', 'section.tool-panel:not(.tool-caveat)',
-                     'section.tool-caveat', '[aria-labelledby^="week-20"]', 'nav#n.section-context', 'nav.section-context'):
+                     'section.tool-caveat', '[aria-labelledby^="week-20"]', 'nav#n.section-context', 'nav.section-context',
+                     'ul:has(li)', 'main:has(nav#n)'):
             self.assertTrue(existe(a, vivo), vivo)
         for muerto in ('main h2', 'ul.atlas-list', '[data-filter="estado"]', 'section.tool-panel.otra',
-                       'header.catalogue-hero', '#sagas', '[aria-labelledby^="semana"]', 'li section'):
+                       'header.catalogue-hero', '#sagas', '[aria-labelledby^="semana"]', 'li section',
+                       'section:has(li)', 'nav:has(main)'):
             self.assertFalse(existe(a, muerto), muerto)
         with self.assertRaises(ValueError):
             existe(a, 'a > b')
