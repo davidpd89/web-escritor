@@ -66,12 +66,19 @@ def _rutas_escritas(ruta):
             texto = _texto_constante(nodo.value)
             if texto and RUTA_DATOS.fullmatch(texto):
                 constantes[nodo.targets[0].id] = texto
+    funciones = [n for n in ast.walk(arbol) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))]
+    # También escribe la función que llama a un ayudante local que escribe: 20/12 (run 50567045622),
+    # normalize-reading-authors.record_retirements guardaba con `write(RETIREMENTS, …)` y el control no lo veía.
+    escritoras = {f.name for f in funciones if ESCRITURA.search(ast.get_source_segment(fuente, f) or '')}
+    while True:
+        nuevas = {f.name for f in funciones if f.name not in escritoras and any(
+            isinstance(c, ast.Call) and isinstance(c.func, ast.Name) and c.func.id in escritoras for c in ast.walk(f))}
+        if not nuevas:
+            break
+        escritoras |= nuevas
     escritas = set()
-    for nodo in ast.walk(arbol):
-        if not isinstance(nodo, (ast.FunctionDef, ast.AsyncFunctionDef)):
-            continue
-        cuerpo = ast.get_source_segment(fuente, nodo) or ''
-        if not ESCRITURA.search(cuerpo):
+    for nodo in funciones:
+        if nodo.name not in escritoras:
             continue
         usados = {n.id for n in ast.walk(nodo) if isinstance(n, ast.Name)}
         escritas |= {constantes[c] for c in usados & constantes.keys()}
