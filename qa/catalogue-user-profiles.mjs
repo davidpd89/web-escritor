@@ -36,7 +36,7 @@ const snap = page => page.evaluate(() => {
     count: document.querySelector('[data-catalogue-count]')?.textContent.trim(), hash: location.hash, path: location.pathname,
     grupo: facet('grupo'), genero: facet('genero'), formato: facet('formato'),
     ids: cards.slice(0, 12).map(c => c.dataset.bookId).join(','),
-    checked: [...document.querySelectorAll('input[data-facet]:checked')].map(i => i.dataset.facet + '=' + i.value).sort().join(' '),
+    checked: [...document.querySelectorAll('input[data-facet]:checked')].map(i => i.dataset.facet + '=' + i.value).sort((a, b) => a.localeCompare(b)).join(' '),
     enabledZero: [...document.querySelectorAll('input[data-facet]')].filter(i => !i.disabled && !i.checked && !i.closest('label').hidden && /\(0\)/.test(i.closest('label').textContent)).map(i => i.value),
   };
 });
