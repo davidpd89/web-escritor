@@ -82,6 +82,25 @@ class GenreCoherenceTest(unittest.TestCase):
                 return
         self.skipTest('ningún género con libros solo de mes/año futuro en los datos')
 
+    def test_catalogue_genres_are_the_catalogue_with_the_genre_checked(self):
+        """GENRE_CATALOGUE (A+, 20/12): la página del género es el catálogo con ese género marcado y su URL; el JS
+        conoce la ruta para que marcar solo ese género en /recomendaciones/ lleve a ella."""
+        ctx = builder.hub_context(self.data, self.books)
+        seen = 0
+        for c, selected in self.hubs:
+            if c['id'] not in builder.GENRE_CATALOGUE or c['tipo'] != 'genero':
+                continue
+            seen += 1
+            html = builder.render_genre(c, selected, self.data, self.books, self.template, self.hubs, (), ctx)
+            box = f'id="genero={c["id"]}" name="genero" value="{c["id"]}" data-facet="genero" checked>'
+            self.assertIn(box, html, c['id'] + ': sin la casilla del género marcada')
+            self.assertIn('data-catalogue-format-page="genero"', html)
+            self.assertIn('data-route-extra="genero:' + c['id'] + '"', html)
+            self.assertIn('genero:' + c['id'], ctx['genre_routes'])
+            self.assertEqual(html.count('application/ld+json'), 1, c['id'] + ': un solo JSON-LD (@graph)')
+            self.assertNotIn('class="catalogue-pager', html)
+        self.assertGreater(seen, 0)
+
 
 if __name__ == '__main__':
     unittest.main()

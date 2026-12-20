@@ -7,7 +7,7 @@ import { chromium } from 'playwright';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const CHANNEL = process.env.QA_BROWSER_CHANNEL || undefined;
 const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
-const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/'];
+const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/', '/recomendaciones/generos/fantasia/'];
 let fails = 0;
 const ok = (cond, msg, extra = '') => { if (!cond) fails++; console.log((cond ? '  OK  ' : '  MAL ') + msg + (extra ? '  ' + extra : '')); };
 const num = t => Number(String(t || '').replace(/[^\d]/g, '')) || 0;
@@ -148,7 +148,7 @@ for (const mobile of [false, true]) {
       }
       await reloadSame(page, name);
       const clear = page.locator('[data-catalogue-clear]').first();
-      if (await clear.isVisible()) { await tap(page, clear); await ready(page); const c = await snap(page); ok(c.count === base0 && !c.checked && !/kindle|audiolibros/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`); }
+      if (await clear.isVisible()) { await tap(page, clear); await ready(page); const c = await snap(page); ok(c.count === base0 && !c.checked && !/kindle|audiolibros|generos/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`); }
       else ok(false, 'botón «Eliminar filtros» no visible');
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
@@ -170,6 +170,32 @@ for (const mobile of [false, true]) {
       const c = await snap(page); ok(!c.checked.includes('formato='), `${f}: volver a pulsar el botón quita el formato`, `${c.path} [${c.checked}]`);
       await box(page, mobile, 'genero', 'misterio-y-thriller'); const d = await snap(page);
       ok(!d.checked, 'quitar el género deja el catálogo sin filtros', `${d.count} [${d.checked}]`);
+      await browser.close();
+    }
+  }
+
+  if (!ONLY || ONLY === 'generos') {
+    // 3b) Página de género = catálogo con ese género marcado: marcar solo ese género en el catálogo lleva a su URL con
+    // el mismo recuento; lo editorial solo se ve en su ruta; desmarcarlo vuelve al catálogo entero.
+    for (const g of ['fantasia', 'romantasy', 'terror', 'misterio-y-thriller', 'ciencia-ficcion']) {
+      let { browser, page } = await open(mobile, `/recomendaciones/generos/${g}/`);
+      await ready(page); const a = await snap(page);
+      const extra = () => page.evaluate(() => { const e = document.querySelector('[data-route-extra]'); return e ? !e.hidden : null; });
+      console.log(`\n${tagv} Género ${g}: página ${a.count} (${a.path})`);
+      ok(a.checked === 'genero=' + g, `${g}: la página llega con el género marcado`, a.checked);
+      ok(await extra() === true, `${g}: lo editorial se ve en su página`);
+      await box(page, mobile, 'formato', 'ebook'); const k = await snap(page);
+      ok(k.path === `/recomendaciones/generos/${g}/` && /formato=ebook/.test(k.hash), `${g}+Kindle: sigue en la página del género`, k.path + k.hash);
+      await reloadSame(page, `${g}+Kindle`);
+      await box(page, mobile, 'formato', 'ebook'); await box(page, mobile, 'genero', g); const c = await snap(page);
+      ok(c.path === '/recomendaciones/' && !c.checked, `${g}: desmarcar el género vuelve al catálogo`, `${c.path} [${c.checked}]`);
+      ok(await extra() !== true, `${g}: lo editorial no se ve fuera de su ruta`);
+      ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
+      await browser.close();
+      ({ browser, page } = await open(mobile, '/recomendaciones/'));
+      const badge = await box(page, mobile, 'genero', g); const b = await snap(page);
+      ok(b.path === `/recomendaciones/generos/${g}/` && b.count === a.count && num(b.count) === badge, `${g}: marcarlo en el catálogo da su página con el mismo recuento`, `${b.path} ${b.count} / ${a.count} / ${badge}`);
+      ok(b.ids === a.ids, `${g}: mismas primeras tarjetas por los dos caminos`);
       await browser.close();
     }
   }

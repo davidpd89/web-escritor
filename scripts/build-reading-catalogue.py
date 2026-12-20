@@ -2591,7 +2591,12 @@ def hub_context(data, books):
     groups = {}
     for group in group_of.values():
         groups[group] = groups.get(group, 0) + 1
-    return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups, 'group_of': group_of,
+    genre_routes = {}
+    for c, selected in genre_hubs(data, books):
+        if c['id'] in GENRE_CATALOGUE:
+            heading, title = genre_heading(c, genre_picks(c, selected)[0])
+            genre_routes['genero:' + c['id']] = {'url': genre_url(c), 'title': title, 'h1': heading}
+    return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups, 'group_of': group_of, 'genre_routes': genre_routes,
             'page_count': max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)),
             'version': hashlib.sha256(json.dumps(books, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16],
             'modified': max((b['fecha_actualizacion'] for b in books), default='2026-10-20')}
@@ -2621,10 +2626,14 @@ def catalogue_index(data, ctx):
                        'cols': CATALOGUE_INDEX_COLS, 'rows': rows}, ensure_ascii=False, separators=(',', ':')) + '\n'
 
 
-def format_routes():
-    """Rutas de las vistas: el JS cambia URL, título y h1 al filtrar solo Kindle o solo audiolibros (misma vista)."""
+def format_routes(genre_routes=None):
+    """Rutas de las vistas: el JS cambia URL, título y h1 al filtrar solo Kindle o solo audiolibros (misma vista).
+
+    Con un solo género marcado que tiene página-catálogo (GENRE_CATALOGUE), la ruta es la de ese género
+    («genero:<id>»), que manda sobre la del formato: /generos/fantasia/#formato=ebook."""
     routes = {'': {'url': '/recomendaciones/', 'title': 'Libros recomendados | David Porto Díaz', 'h1': 'Catálogo'}}
     routes.update({f: {'url': m['url'], 'title': m['title'] + ' | David Porto Díaz', 'h1': m['heading']} for f, m in FORMAT_PAGES.items()})
+    routes.update(genre_routes or {})
     return json.dumps(routes, ensure_ascii=False, separators=(',', ':'))
 
 
@@ -2650,9 +2659,12 @@ def format_intro(f, current):
             'Después, renovación automática de pago salvo cancelación.</small></p></div>')
 
 
-def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
+def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=None):
     """Una página del catálogo. Con `fmt` (ebook o audiolibro), la vista Kindle o Audiolibros: el mismo catálogo con el
-    filtro de formato marcado y su URL propia; filtrar ese formato en el panel da exactamente esta misma vista."""
+    filtro de formato marcado y su URL propia; filtrar ese formato en el panel da exactamente esta misma vista.
+
+    Con `genre` (lo prepara render_genre), la página de un género de GENRE_CATALOGUE: el catálogo con ese género marcado,
+    su URL, título y h1, y debajo lo editorial del género (por dónde empezar, próximos, contexto y preguntas)."""
     template = template.replace('{{reading_channels}}', esc(json.dumps(catalogue_channels(), ensure_ascii=False)))
     ctx = ctx or hub_context(data, books)
     cards = []
@@ -2660,10 +2672,12 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     page_count, version = ctx['page_count'], ctx['version']
     require(type(page_number) is int and 1 <= page_number <= page_count, 'Página de catálogo fuera de rango')
     require(fmt is None or (fmt in FORMAT_PAGES and page_number == 1), 'Vista de formato desconocida')
+    require(genre is None or (fmt is None and page_number == 1), 'Vista de género con formato o página')
     offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
-    pool = [b for b in books if fmt in book_formats(b)] if fmt else books
+    pool = [b for b in books if fmt in book_formats(b)] if fmt else [b for b in books if b['id'] in genre['ids']] if genre else books
     visible_books = pool[offset:offset + CATALOGUE_PAGE_SIZE]
-    canonical = SITE + (FORMAT_PAGES[fmt]['url'] if fmt else catalogue_page_url(page_number))
+    canonical = SITE + (FORMAT_PAGES[fmt]['url'] if fmt else genre['url'] if genre else catalogue_page_url(page_number))
+    subset = fmt or genre
     for i,b in enumerate(visible_books):
         cats = categories(data,b,index)
         attrs = card_attrs(card_attr_pairs(b, cats, anchor))
@@ -2705,41 +2719,54 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     counts = None
     if page_number == 1:
         counts = facet_counts(data, books, anchor)
-        if fmt:
-            counts = {k: n for k, n in counts.items() if k[0] == 'formato'} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != 'formato'}
+        if subset:
+            own = 'formato' if fmt else 'genero'
+            counts = {k: n for k, n in counts.items() if k[0] == own} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != own}
     filters = render_filters(data, group_options(groups), counts, [(c, len(bs)) for c, bs in genre_hubs(data, books)], APART_GROUPS).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if fmt:
         checkbox = f'id="formato={fmt}" name="formato" value="{fmt}" data-facet="formato">'
         require(filters.count(checkbox) == 1, 'Falta la casilla del formato de la vista')
         filters = filters.replace(checkbox, checkbox[:-1] + ' checked>')
+    if genre:
+        gid = esc(genre['id'])
+        checkbox = f'id="genero={gid}" name="genero" value="{gid}" data-facet="genero">'
+        require(filters.count(checkbox) == 1, 'Falta la casilla del género de la vista')
+        filters = filters.replace(checkbox, checkbox[:-1] + ' checked>')
     if page_number > 1:
         show = sort = upcoming = views = ''
     # Página 1: el recuento de la vista por defecto, el mismo que da el JS al cargar; las demás son el listado completo.
     static_count = f'{(sum(in_default_view(b, anchor, ctx["group_of"][b["id"]]) for b in pool) if page_number == 1 else len(pool)):,} libros'.replace(',', '.')
-    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
+    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if subset else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     # Las vistas pertenecen a la barra de resultados, junto al contador y al orden.
     catalogue = catalogue.replace('<div class="catalogue-results-head">', '<div class="catalogue-results-head">' + views, 1)
     toolbar = ''
     notice = '<p class="catalogue-daily" data-catalogue-daily hidden>Cada mañana, las novedades en tu móvil: ' + catalogue_channel_links() + '</p>'
-    page = template.replace('{{catalogue_shortcuts}}', upcoming).replace('{{catalogue}}', toolbar + notice + catalogue)
+    page = template.replace('{{catalogue_shortcuts}}', upcoming).replace('{{catalogue}}', toolbar + notice + catalogue + (genre['editorial'] if genre else ''))
     if page_number == 1:
         # Sin fijar la ?v= de reading-catalogue.css: al subirla, un replace literal dejaba de inyectar en silencio.
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
                       r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=3">', page, count=1)
-    mode = f' data-format-mode="{fmt}" data-catalogue-format-page="{fmt}" data-catalogue-page-count="{page_count}"' if fmt else ''
-    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-apart="{" ".join(APART_GROUPS)}" data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{esc(format_routes())}"{mode} data-family=')
+    mode = (f' data-format-mode="{fmt}" data-catalogue-format-page="{fmt}" data-catalogue-page-count="{page_count}"' if fmt
+            else f' data-catalogue-format-page="genero" data-catalogue-page-count="{page_count}"' if genre else '')
+    routes_attr = esc(format_routes(ctx.get('genre_routes')))
+    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-apart="{" ".join(APART_GROUPS)}" data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
-    if books:
+    if books and not genre:
         schema={'@context':'https://schema.org','@type':'ItemList','@id':canonical+'#catalogo','name':'Libros recomendados','numberOfItems':len(visible_books),'itemListElement':[{'@type':'ListItem','position':i+1,'item':{'@type':'Book','@id':SITE+url(b)+'#book','name':display_title(b['titulo']),'url':SITE+url(b),'image':SITE+b['portada_local']}} for i,b in enumerate(visible_books)]}
         page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>\n</head>')
     crumbs = [('Inicio','/'),('Libros recomendados','/recomendaciones/')] + ([(f'Página {page_number}', catalogue_page_url(page_number))] if page_number > 1 else []) + ([(FORMAT_PAGES[fmt]['name'], FORMAT_PAGES[fmt]['url'])] if fmt else [])
     breadcrumb={'@context':'https://schema.org',**_breadcrumb_schema(crumbs)}
-    page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(breadcrumb,ensure_ascii=False)+'</script>\n</head>',1)
-    if page_number > 1 or fmt:
-        if fmt:
+    if not genre:
+        page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(breadcrumb,ensure_ascii=False)+'</script>\n</head>',1)
+    if page_number > 1 or subset:
+        if genre:
+            title, description = genre['title'], genre['description']
+            page = page.replace('<h1>Catálogo</h1>', '<h1>' + esc(genre['heading']) + '</h1>')
+            page = page.replace('<li aria-current="page">Libros recomendados</li>', '<li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(genre['name']) + '</li>')
+        elif fmt:
             meta = FORMAT_PAGES[fmt]
             title = meta['title'] + ' | David Porto Díaz'
             description = (f'{len(pool):,}'.replace(',', '.') + ' libros en ' + meta['thing'] + ' con precio en Amazon: novedades y próximos lanzamientos. '
@@ -2757,11 +2784,13 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
             page = re.sub(r'(<meta (?:name|property)="'+re.escape(key)+r'" content=")[^"]*', lambda m:m[1]+esc(value), page)
         page = page.replace('href="'+SITE+'/recomendaciones/"', 'href="'+canonical+'"')
         def collection(match):
+            if genre:  # el primer ld+json pasa a ser el @graph del género: CollectionPage, ItemList y migas
+                return '<script type="application/ld+json">' + json.dumps(genre['schema'](visible_books), ensure_ascii=False).replace('<', '\\u003c') + '</script>'
             node = json.loads(match[1])
             node.update({'@id':canonical,'url':canonical,'name':title,'description':description})
             return '<script type="application/ld+json">'+json.dumps(node, ensure_ascii=False)+'</script>'
         page = re.sub(r'<script type="application/ld\+json">(.*?)</script>', collection, page, count=1, flags=re.S)
-    page = page.replace('</head>', '<link rel="alternate" type="application/rss+xml" title="Novedades de libros" href="/' + NEWS_FEED_PATH + '">\n</head>', 1)
+    page = page.replace('</head>', (genre['feed'] if genre else '') + '<link rel="alternate" type="application/rss+xml" title="Novedades de libros" href="/' + NEWS_FEED_PATH + '">\n</head>', 1)
     return inject_shell_auto(page)
 
 
@@ -4043,6 +4072,22 @@ def genre_url(c):
     return GENRES_BASE + c['slug'] + '/'
 
 
+# Géneros cuya página es el catálogo con el género marcado (A+, GPT High 20/12): filtrar solo ese género en el panel
+# lleva a su URL y su página es la misma vista con lo editorial debajo. Piloto: los cinco con más búsqueda.
+GENRE_CATALOGUE = frozenset({'fantasia', 'romantasy', 'terror', 'misterio-y-thriller', 'ciencia-ficcion'})
+
+
+def genre_heading(c, picks):
+    """H1 y title de la página de un género (también la ruta del JS al marcarlo en el catálogo)."""
+    label = _genre_label(c)
+    heading = ('Libros de ' + label + ' recomendados: por dónde empezar, novedades y próximos lanzamientos' if picks
+               else 'Libros de ' + label + ': novedades y próximos lanzamientos')
+    title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos') + ' | David Porto Díaz'
+    if len(title) > 75:
+        title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos')
+    return heading, title
+
+
 def genre_hubs(data, books):
     """Géneros públicos y activos con al menos GENRE_HUB_MIN libros publicados: [(categoría, libros)], por tamaño."""
     index = category_index(data)
@@ -4125,8 +4170,11 @@ def genre_modified(selected, anchor):
     return max(stamps)
 
 
-def render_genre(c, selected, data, books, template, hubs, authors=()):
-    """Página de un género: próximos lanzamientos, novedades, lo más reciente, autores, editoriales y géneros cercanos."""
+def render_genre(c, selected, data, books, template, hubs, authors=(), ctx=None):
+    """Página de un género: próximos lanzamientos, novedades, lo más reciente, autores, editoriales y géneros cercanos.
+
+    Los de GENRE_CATALOGUE son el catálogo con el género marcado (render_hub) y esto mismo debajo, sin las listas de
+    novedades y recientes, que ya son la rejilla."""
     anchor = data_anchor(books)
     canonical = SITE + genre_url(c)
     label = _genre_label(c)
@@ -4205,8 +4253,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         actions.append(('/recomendaciones/#genero=' + esc(c['id']), 'Todos los libros'))
     genre_actions = '<nav class="genre-actions" aria-label="Explorar ' + esc(label) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
     # Intención de búsqueda (GPT UX r4 P1): con selección editorial la página responde también a «libros de X recomendados».
-    heading = ('Libros de ' + label + ' recomendados: por dónde empezar, novedades y próximos lanzamientos' if picks
-               else 'Libros de ' + label + ': novedades y próximos lanzamientos')
+    heading, title = genre_heading(c, picks)
     faq_html = '<section aria-labelledby="genre-faq"><h2 id="genre-faq">Preguntas frecuentes sobre ' + esc(label) + '</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(c['nombre']) + '</li></ol></nav>'
             '<header class="catalogue-author-hero"' + genre_attr([c]) + '><p class="eyebrow">Géneros · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p>'
@@ -4228,11 +4275,32 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
          'mainEntity': {'@id': canonical + '#lista'}, 'isPartOf': {'@id': SITE + GENRES_BASE}},
         item_list,
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE), (c['nombre'], genre_url(c))])]}
-    title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos') + ' | David Porto Díaz'
-    if len(title) > 75:
-        title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos')
-    page = render_detail_page(template, main, canonical, title, summary, schema, (listed or selected)[0])
     feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de ' + esc(label) + '" href="' + genre_url(c) + 'feed.xml">'
+    if c['id'] in GENRE_CATALOGUE and not season:
+        here = '/recomendaciones/#genero=' + esc(c['id'])
+        catalogue_actions = genre_actions.replace('<a href="' + here + '">', '<a href="#catalogo">')
+        editorial = ('<div class="catalogue-genre-editorial catalogue-author-page" data-route-extra="genero:' + esc(c['id']) + '"><p>' + esc(summary) + '</p>' + catalogue_actions
+                     + section('start', 'Por dónde empezar con ' + label, 'Una selección fija para entrar en el género, con el motivo de cada libro.', picks, pick_notes)
+                     + genre_channel_cta(genre_channel([c]), 'genre')
+                     + section('upcoming', 'Próximos lanzamientos de ' + label, 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
+                     + context.replace('<a href="' + here + '">', '<a href="#catalogo">') + faq_html
+                     + '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Todos los géneros</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></div>')
+
+        def graph(grid):
+            seen_ids, items = set(), []
+            for b in picks + shown_upcoming + grid:
+                if b['id'] not in seen_ids:
+                    seen_ids.add(b['id'])
+                    items.append(b)
+            return {'@context': 'https://schema.org', '@graph': [
+                schema['@graph'][0],
+                {**item_list, 'numberOfItems': len(items),
+                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(items)]},
+                schema['@graph'][2]]}
+        return render_hub(data, books, template, 1, ctx, genre={'id': c['id'], 'name': c['nombre'], 'url': genre_url(c), 'ids': {b['id'] for b in selected},
+                                                                 'heading': heading, 'title': title, 'description': summary, 'editorial': editorial,
+                                                                 'schema': graph, 'feed': feed})
+    page = render_detail_page(template, main, canonical, title, summary, schema, (listed or selected)[0])
     return with_community_css(page.replace('</head>', feed + '\n</head>', 1))
 
 
@@ -5110,7 +5178,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'índice de sellos ({publisher_index_pages} páginas)')
     hubs = genre_hubs(data, books)
     for c, selected in hubs:
-        outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)
+        outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors, hub_ctx)
     seasons = [(c, selected) for c, selected in season_hubs(data, books) if c['slug'] not in {h['slug'] for h, _ in hubs}]
     for c, selected in seasons:
         outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)
