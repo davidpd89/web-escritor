@@ -44,6 +44,18 @@ class RestauradosReparados(unittest.TestCase):
         self.assertEqual(titulos[:2], ['Cherry Baby', 'Losing Hope: Buscando la redención'])
         self.assertEqual(titulos[2], OTRO['titulo'], 'lo no restaurado no se toca aquí (ya pasó por REPAIRS)')
 
+    def test_el_restaurado_limpio_que_repite_otra_edicion_se_reune(self):
+        # 20/12, carga 50558766153: «Cherry Baby» sin la etiqueta es la misma obra que la edición española publicada
+        # (no restaurada); sin mirar todo el catálogo, validate daba «obra duplicada» y el restaurado seguía sucio.
+        espanola = libro('isbn-9788491299837', 'Cherry Baby', autores=['Anna Todd'])
+        cherry = dict(CHERRY, autores=['Anna Todd'])
+        clean = {'libros': [dict(cherry), dict(espanola)], 'libro_categorias': []}
+        with mock.patch.object(q, 'REPAIRS', (q.repair_normalizar, q.repair_reunir_ediciones)):
+            cambiados = q.repair_restored(clean, [apartado(cherry)], {'libros': [cherry, espanola]}, ROOT, '2026-12-20')
+        self.assertEqual(cambiados, [CHERRY['id']])
+        self.assertEqual([(b['titulo'], b['estado']) for b in clean['libros']],
+                         [('Cherry Baby', 'borrador'), ('Cherry Baby', 'publicado')], 'queda la edición española')
+
     def test_si_no_valida_se_queda_como_estaba(self):
         clean = {'libros': [dict(CHERRY)], 'libro_categorias': []}
 
