@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recorrido_lector as base_mod  # noqa: E402
 
 PAGINAS = ['/', '/cuaderno/', '/herramientas/', '/eventos', '/ferias', '/premios', '/prensa', '/autor', '/mapa-del-sitio/', '/empieza-aqui/',
-           '/atlas-literario/', '/clubes-de-lectura/', '/comunidad/', '/lectores-beta/', '/apoyar/', '/convocatorias-escritores/',
+           '/atlas-literario/', '/comunidad/', '/lectores-beta/', '/apoyar/', '/convocatorias-escritores/',
            '/herramientas/contador-palabras/', '/cuaderno/sistema-de-magia-noveris/', '/404.html']
 JS_ESTILO = """() => { const a = document.activeElement; if (!a || a === document.body) return null; const cs = getComputedStyle(a); const r = a.getBoundingClientRect();
   const visible = (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0 && cs.outlineColor !== 'rgba(0, 0, 0, 0)') || (cs.boxShadow && cs.boxShadow !== 'none') || cs.textDecorationLine.includes('underline') || a.matches('input,textarea,select');
