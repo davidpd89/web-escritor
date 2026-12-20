@@ -21,6 +21,7 @@ import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 EXCLUDED = {".git", ".preview-dist", "node_modules", "artifacts", "tests", "qa", "docs"}
+AUDIBLE_ACTION_CODE = "AMSTM1450129210001"  # promoción de afiliados de Audible (bonus por alta)
 ASIN_RE = re.compile(r"/(?:[^/]+/)?(?:dp|gp/product)/([A-Z0-9]{10})(?:/|$)", re.I)
 
 
@@ -115,7 +116,18 @@ def audit(root: Path, expected: str) -> dict:
             return
 
         params = parse_qs(p.query, keep_blank_values=True)
-        if asin_of(url):
+        # Pruebas de suscripción (20/12): Audible paga el bonus solo con el actionCode de la promoción y Kindle
+        # Unlimited solo por su página de alta; sin tag ninguna cobra (antes caían en «informativo» sin aviso).
+        trial = p.path.startswith(("/hz/audible/", "/kindle-dbs/"))
+        if trial and p.path.startswith("/hz/audible/") and params.get("actionCode") != [AUDIBLE_ACTION_CODE]:
+            errors.append({"source": source, "type": "audible_without_action_code", "url": url})
+        elif trial and p.path.startswith("/kindle-dbs/") and p.path != "/kindle-dbs/hz/signup":
+            errors.append({"source": source, "type": "kindle_unlimited_not_signup", "url": url})
+        elif not trial and "actionCode" in params:
+            errors.append({"source": source, "type": "action_code_outside_audible", "url": url})
+        if trial:
+            kind = "subscription_trial"
+        elif asin_of(url):
             kind = "product"
         elif p.path == "/s":
             kind = "isbn_search"

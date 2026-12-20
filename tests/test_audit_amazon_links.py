@@ -103,6 +103,26 @@ class AuditAmazonLinksTest(unittest.TestCase):
             self.assertEqual(len(result["errors"]), 1)
             self.assertEqual(result["errors"][0]["type"], "missing_or_wrong_tag")
 
+    def test_pruebas_audible_y_kindle_unlimited_exigen_tag_y_codigo(self):
+        # 20/12: antes, una prueba de Audible o KU sin tag caía en «informativo» y nadie avisaba.
+        bueno = ("https://www.amazon.es/hz/audible/mlp/mfpdp/B0DMPTBTCD?actionCode=AMSTM1450129210001&tag=davidporto-21",
+                 "https://www.amazon.es/hz/audible/mlp/mdp/discovery?actionCode=AMSTM1450129210001&tag=davidporto-21",
+                 "https://www.amazon.es/kindle-dbs/hz/signup?tag=davidporto-21")
+        malos = {"https://www.amazon.es/hz/audible/mlp/mdp/discovery?actionCode=AMSTM1450129210001": "missing_or_wrong_tag",
+                 "https://www.amazon.es/hz/audible/mlp/mdp/discovery?tag=davidporto-21": "audible_without_action_code",
+                 "https://www.amazon.es/kindle-dbs/hz/subscribe/ku?tag=davidporto-21": "kindle_unlimited_not_signup",
+                 "https://www.amazon.es/kindle-dbs/hz/signup": "missing_or_wrong_tag",
+                 "https://www.amazon.es/dp/B0GB6LGQFH?actionCode=AMSTM1450129210001&tag=davidporto-21": "action_code_outside_audible"}
+        for url, esperado in [(u, None) for u in bueno] + list(malos.items()):
+            with self.subTest(url=url), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder)
+                (root / "data").mkdir()
+                (root / "index.html").write_text(f'<a href="{url}">Prueba</a>', encoding="utf-8")
+                (root / "data/reading-catalogue.json").write_text('{"libros":[]}', encoding="utf-8")
+                result = audit_module.audit(root, "davidporto-21")
+                self.assertEqual([e["type"] for e in result["errors"]], [esperado] if esperado else [])
+                self.assertEqual(result["counts"].get("subscription_trial", 0), 0 if "/dp/" in url else 1)
+
     def test_un_fallo_al_materializar_no_da_un_inventario_parcial_limpio(self):
         """Codex #1969: dentro de un repo, si materializar falla, el auditor no cae al disco en silencio."""
         import subprocess
